@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:19:24Z",
+ "generated_at": "2026-12-25T07:19:52Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -32,8 +32,8 @@
    "views": 692,
    "avg_views": 17.3,
    "median_views_per_day": 1.0,
-   "likes": 32,
-   "like_rate": 0.0462
+   "likes": 30,
+   "like_rate": 0.0434
   },
   "long": {
    "count": 3,
@@ -114,7 +114,7 @@
    "duration_s": 37,
    "is_short": true,
    "views": 1,
-   "likes": 1,
+   "likes": 0,
    "comments": 0,
    "tags": [
     "neem karoli baba temples",
@@ -533,7 +533,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/mP4tL7krTho/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -987,7 +987,7 @@
    "duration_s": 45,
    "is_short": true,
    "views": 27,
-   "likes": 1,
+   "likes": 0,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1022,7 +1022,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 40.0,
    "gain_24h": null,
    "gain_7d": 40,

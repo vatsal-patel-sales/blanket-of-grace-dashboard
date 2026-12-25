@@ -32,7 +32,7 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 | [Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.](https://youtu.be/xr54uEB4l_w) | Short | 41 | 41 | 1 |
 | [The Train That Would Not Move: How Neem Karoli Baba Got His Name](https://youtu.be/C_BV7v8RQUQ) | Short | 40 | 40 | 2 |
 | [Chant Ram Naam and Leave the Rest to Him](https://youtu.be/qSqvonKtk8M) | Short | 35 | 35 | 3 |
-| [The Saint Who Sent a Doctor to End Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 27 | 27 | 1 |
+| [The Saint Who Sent a Doctor to End Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 27 | 27 | 0 |
 | [She Died of Spleen: How Ram Dass Met Neem Karoli Baba](https://youtu.be/OGv18pJs7ao) | Short | 24 | 24 | 3 |
 | [The Professor Who Hosted Neem Karoli Baba for 15 Winters](https://youtu.be/LUMbjjp3h7M) | Short | 22 | 22 | 1 |
 | [So, How Will You Serve Me in America? Krishna Das and Maharaj-ji](https://youtu.be/mc2Jj9BDPXc) | Short | 16 | 16 | 1 |
