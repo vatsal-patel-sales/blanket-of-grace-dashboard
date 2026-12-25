@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:43:31Z",
+ "generated_at": "2026-12-25T06:44:02Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 645,
+  "views": 646,
   "video_count": 43,
   "views_reported": 52
  },
@@ -32,13 +32,13 @@
    "views": 635,
    "avg_views": 15.9,
    "median_views_per_day": 1.0,
-   "likes": 31,
-   "like_rate": 0.0488
+   "likes": 30,
+   "like_rate": 0.0472
   },
   "long": {
    "count": 3,
-   "views": 10,
-   "avg_views": 3.3,
+   "views": 11,
+   "avg_views": 3.7,
    "median_views_per_day": 4.0,
    "likes": 0,
    "like_rate": 0.0
@@ -114,7 +114,7 @@
    "duration_s": 37,
    "is_short": true,
    "views": 1,
-   "likes": 1,
+   "likes": 0,
    "comments": 0,
    "tags": [
     "neem karoli baba temples",
@@ -1084,7 +1084,7 @@
    "published": "2026-12-25T02:46:08Z",
    "duration_s": 1812,
    "is_short": false,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -1099,10 +1099,10 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/BrHnBDZqOfU/mqdefault.jpg",
-   "age_days": 0.16,
-   "views_per_day": 5.0,
+   "age_days": 0.17,
+   "views_per_day": 6.0,
    "gain_24h": null,
-   "gain_7d": 5,
+   "gain_7d": 6,
    "gain_7d_known": true
   }
  ],
