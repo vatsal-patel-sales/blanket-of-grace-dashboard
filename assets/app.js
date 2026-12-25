@@ -133,6 +133,40 @@
     $("#ypp-note").textContent = "Each tier needs the subscribers, plus either the watch hours or the Shorts views. Thresholds from YouTube Help.";
   }
 
+  // YouTube API quota: our own count of the units each update spends (the API never reports what's left).
+  function renderQuota(Q, live) {
+    const box = $("#quota-grid");
+    const sec = $("#quota");
+    if (!Q || !Q.days) {
+      box.innerHTML = `<div class="card"><p class="muted">The count starts with the next automatic update.</p></div>`;
+      $("#quota-note").textContent = "";
+      sec.hidden = false;
+      return;
+    }
+    const limit = Q.limit || 10000;
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
+    const d = Q.days[today] || { workflow_units: 0, runs: 0, failed_runs: 0 };
+    const liveUnits = live && live.day === today && live.units_today != null ? live.units_today : 0;
+    const used = d.workflow_units + liveUnits;
+    const pct = Math.min(100, (used / limit) * 100);
+    const perRun = d.runs ? Math.round(d.workflow_units / d.runs) : Q.last_run_units;
+    const days = Object.keys(Q.days).sort().slice(-7);
+    const peak = Math.max(1, ...days.map((k) => Q.days[k].workflow_units));
+    box.innerHTML = `<div class="card tier"><h3>Used today</h3>
+        <div class="sub">Resets at midnight Pacific time (3 AM Toronto)</div>
+        <div class="rings"><div class="ring">${ringSvg(pct, "Units used today")}
+          <div><b>${num(used)} <small class="muted">/ ${num(limit)}</small></b><span>${num(limit - used)} units left</span></div></div></div>
+        <div class="req"><div class="row"><span>Automatic updates</span><span><b>${num(d.workflow_units)}</b> units · ${num(d.runs)} run${d.runs === 1 ? "" : "s"}</span></div></div>
+        <div class="req"><div class="row"><span>Refresh button</span><span>${live && live.cap ? `<b>${num(liveUnits)}</b> of its own ${num(live.cap)} cap` : "not set up yet"}</span></div></div>
+        <div class="src">About ${num(perRun)} units per update, so you're using well under 1% of the daily limit.</div></div>
+      <div class="card tier"><h3>Last 7 days</h3><div class="sub">Units spent by the automatic updates</div>
+        ${days.map((k) => `<div class="req"><div class="row"><span>${esc(new Date(k + "T12:00:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }))}</span>
+          <span><b>${num(Q.days[k].workflow_units)}</b>${Q.days[k].failed_runs ? ` · ${Q.days[k].failed_runs} failed` : ""}</span></div>
+          <div class="bar-t"><i style="width:${(Q.days[k].workflow_units / peak) * 100}%"></i></div></div>`).join("")}</div>`;
+    $("#quota-note").textContent = "This is our own count of what the site spends. YouTube doesn't show what's left, so Google Cloud > APIs > YouTube Data API > Quotas has the official number.";
+    sec.hidden = false;
+  }
+
   function ideaChips(i, v) {
     return `<div class="chips"><span class="chip">${esc(i.format)}</span><span class="chip">${esc(KIND[i.kind] || i.kind)}</span>
       ${i.already_planned ? `<span class="chip plan">Already in your plan</span>` : ""}
@@ -205,26 +239,110 @@
       || `<tr><td colspan="7" class="muted">No videos match.</td></tr>`;
   }
 
-  // Where "Get brand-new numbers" sends you: the workflow's Run button on GitHub.
-  // Running it needs your GitHub sign-in there; this page never holds a key or token.
+  // Refresh data: with a live helper set up (config.json "live_url", see worker/README.md), one press
+  // fetches live numbers from YouTube through that helper, which holds the key. Without it, the button
+  // loads the newest numbers GitHub saved and points to the update page. This page never holds a key or token.
   const WORKFLOW = "https://github.com/vatsal-patel-sales/blanket-of-grace-dashboard/actions/workflows/update.yml";
-  let CUR = null, polling = null;
+  let CUR = null, polling = null, SAVED = {}, LIVE = null, CFG = null;
 
-  function render(status, L, I, H) {
+  async function config() {
+    if (CFG) return CFG;
+    try { const r = await fetch(`config.json?v=${Date.now()}`); CFG = r.ok ? await r.json() : {}; } catch (e) { CFG = {}; }
+    return CFG;
+  }
+  const liveUrl = (c) => (/^https:\/\/[a-z0-9.-]+\.workers\.dev(\/[\w\/-]*)?$/i.test((c && c.live_url) || "") ? c.live_url : "");
+
+  // Put live counts on top of the saved data, so the page shows them everywhere.
+  function withLive(L, H, live) {
+    if (!L || !live || !live.channel) return [L, H];
+    const L2 = JSON.parse(JSON.stringify(L));
+    const by = new Map((live.videos || []).map((v) => [v.id, v]));
+    for (const v of L2.videos || []) {
+      const n = by.get(v.id);
+      if (!n) continue;
+      if (v.age_days > 0 && n.views >= v.views) v.views_per_day = n.views / v.age_days;
+      v.views = n.views; if (n.likes != null) v.likes = n.likes; if (n.comments != null) v.comments = n.comments;
+    }
+    const vs = (L2.videos || []).reduce((t, v) => t + (v.views || 0), 0);
+    if (live.channel.subscribers != null) L2.channel.subscribers = live.channel.subscribers;
+    L2.channel.views = Math.max(live.channel.views || 0, vs);
+    L2.ypp.subscribers = L2.channel.subscribers;
+    L2.generated_at = live.at;
+    const H2 = H ? { ...H, channel: [...(H.channel || []), { t: live.at, subs: L2.channel.subscribers, views: L2.channel.views }] } : H;
+    return [L2, H2];
+  }
+
+  // Watch next, subscriber goal and Coming soon (settings in config.json).
+  const vid = (id) => (/^[\w-]{11}$/.test(id || "") ? id : "");
+  // Put a player in place only when the video changes, so a reload of the numbers never stops playback.
+  const setPlayer = (sel, id, title) => { const el = $(sel); if (el.dataset.id === id) return; el.dataset.id = id || ""; el.innerHTML = embed(id, title); };
+  const embed = (id, title) => vid(id) ? `<iframe src="https://www.youtube-nocookie.com/embed/${vid(id)}?rel=0" title="${esc(title)}" loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` : "";
+  const words = (t) => new Set(String(t || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 2));
+  const alike = (a, b) => { const A = words(a), B = words(b); let n = 0; A.forEach((w) => B.has(w) && n++); return n / Math.max(1, new Set([...A, ...B]).size); };
+
+  function renderWatch(L, C) {
+    const vs = L.videos || [];
+    const shorts = vs.filter((v) => v.is_short && v.views > 0).sort((a, b) => rate(b) - rate(a));
+    const s = shorts[0];
+    const longId = vid(C.featured_long_id) || ((vs.filter((v) => !v.is_short).sort((a, b) => b.views - a.views)[0]) || {}).id;
+    const lv = vs.find((v) => v.id === longId);
+    if (!s && !longId) return;
+    $("#watch").hidden = false;
+    if (s) {
+      setPlayer("#w-short", s.id, s.title);
+      $("#w-short-cap").innerHTML = `<b>${esc(s.title)}</b><span>Strongest Short right now · about ${num(Math.round(rate(s)))} views a day</span>`;
+    } else $(".short-player").hidden = true;
+    setPlayer("#w-long", longId, lv ? lv.title : "Full documentary");
+    $("#w-long-cap").innerHTML = `<b>${esc(lv ? lv.title : "Full documentary")}</b><span>The full documentary, in two parts</span>`;
+  }
+
+  function renderGoal(L, C) {
+    const c = L.channel, subs = c.subscribers;
+    const goals = (C.subscriber_goals || [100, 500, 1000]).filter((g) => g > 0).sort((a, b) => a - b);
+    const next = goals.find((g) => subs == null || g > subs) || goals[goals.length - 1];
+    const pct = subs == null ? 0 : Math.min(100, (subs / next) * 100);
+    const subUrl = `https://www.youtube.com/${/^@[\w.-]+$/.test(c.handle || "") ? c.handle : "@BlanketofGrace"}?sub_confirmation=1`;
+    $("#goal").innerHTML = `<h3>Help us reach ${num(next)} subscribers</h3>
+      <div class="big">${subs == null ? "–" : num(subs)} <small>of ${num(next)}</small></div>
+      <div class="bar-t"><i style="width:${pct}%"></i></div>
+      <div class="steps">${goals.map((g) => `<span class="${subs != null && subs >= g ? "hit" : ""}">${num(g)}${subs != null && subs >= g ? " ✓" : ""}</span>`).join("")}</div>
+      <a class="sub-btn" href="${subUrl}" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 15.5v-7l6 3.5-6 3.5zM21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8z"/></svg>
+        Subscribe on YouTube</a>
+      <p>${num(Math.max(0, next - (subs || 0)))} more to the next goal. ${next >= 500 ? "500 opens YouTube's early monetization tier." : ""}</p>`;
+  }
+
+  function renderSoon(L, C) {
+    const up = (L.videos || []).map((v) => v.title);
+    const soon = (C.coming_soon || []).filter((t) => !up.some((u) => alike(t, u) >= 0.6)).slice(0, 12);
+    if (!soon.length && !C.weekly_promise) return;
+    $("#soon").hidden = false;
+    $("#promise").innerHTML = C.weekly_promise ? `<span class="day">Every Saturday</span><p>${esc(C.weekly_promise.replace(/^Every Saturday:\s*/i, ""))}</p>` : "";
+    $("#promise").hidden = !C.weekly_promise;
+    $("#soon-list").innerHTML = soon.map((t, i) => `<div class="soon-card"><span class="chip">${i === 0 && /famous|documentary/i.test(t) ? "New film" : "Short"}</span><b>${esc(t)}</b></div>`).join("");
+    $("#soon-note").textContent = soon.length ? `${soon.length} videos in the works. Subscribe to see them first.` : "";
+  }
+
+  function render(status, L, I, H, Q) {
     const b = $("#banner"); b.hidden = true; b.innerHTML = "";
     if (status && !status.ok) banner(status.at ? `<b>The last update didn't work</b> (${esc(ago(status.at))}): ${esc(status.message)}` : esc(status.message));
     if (status && status.sample) banner(`<b>Sample data.</b> ${esc(status.message)}`);
+    renderQuota(Q, LIVE);
     if (!L) {
       $("#updated").textContent = "No data yet";
       $("#headline").textContent = "Waiting for the first update";
       if (!status) banner("No data yet. Follow SETUP.md, then run the <b>Update channel stats</b> workflow once.");
       return;
     }
+    [L, H] = withLive(L, H, LIVE);
     CUR = L;
+    const C = CFG || {};
+    renderWatch(L, C); renderGoal(L, C); renderSoon(L, C);
     const c = L.channel, g = L.gains, f = L.formats;
     document.title = `${c.title} · Channel Dashboard`;
     $("#brand").textContent = c.title;
-    $("#updated").textContent = "Updated " + ago(L.generated_at);
+    $("#updated").textContent = (LIVE && LIVE.at === L.generated_at ? "Live, " : "Updated ") + ago(L.generated_at);
     $("#updated").title = new Date(L.generated_at).toLocaleString();
     const av = $("#avatar"), au = safeImg(c.avatar);
     if (au) av.style.backgroundImage = `url("${au}")`; else av.textContent = (c.title || "?").slice(0, 1);
@@ -264,8 +382,12 @@
   }
 
   async function load() {
-    const [status, L, I, H] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json")]);
-    render(status, L, I, H);
+    await config();
+    const [status, L, I, H, Q] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json"), get("quota.json")]);
+    // Drop live numbers once a saved update is newer than them.
+    if (LIVE && L && Date.parse(L.generated_at) >= Date.parse(LIVE.at)) LIVE = null;
+    SAVED = { status, L, I, H, Q };
+    render(status, L, I, H, Q);
     return L ? L.generated_at : null;
   }
 
@@ -275,6 +397,22 @@
   // one-click way to make GitHub fetch brand-new numbers, then keep checking until they land.
   async function refresh() {
     const btn = $("#refresh"); btn.disabled = true; btn.classList.add("spin");
+    const url = liveUrl(await config());
+    if (url) {
+      try {
+        const r = await fetch(url, { cache: "no-store" });
+        const j = await r.json();
+        if (j && j.channel && j.at) {
+          LIVE = j;
+          await load();
+          btn.disabled = false; btn.classList.remove("spin");
+          refreshMsg(j.capped ? `Today's live limit is reached, so these are the last live numbers, from ${esc(ago(j.at))}. Automatic updates carry on.`
+            : `Live from YouTube, ${esc(ago(j.at))}.`);
+          setTimeout(() => refreshMsg(""), 6000);
+          return;
+        }
+      } catch (e) { /* fall through to the saved numbers */ }
+    }
     const before = CUR && CUR.generated_at;
     const now = await load();
     btn.disabled = false; btn.classList.remove("spin");
