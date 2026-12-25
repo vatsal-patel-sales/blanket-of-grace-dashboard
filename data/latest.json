@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T04:46:02Z",
+ "generated_at": "2026-12-25T04:48:01Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,8 +8,9 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/9Xrnz8V-m20u9nqLWQJETYOaBzcizNmTPodYHjdhrm2I5UXEDg2uy2h5PmMmNWejx4XFJ5I40A=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 52,
-  "video_count": 32
+  "views": 296,
+  "video_count": 32,
+  "views_reported": 52
  },
  "gains": {
   "subscribers": {
@@ -28,11 +29,11 @@
  "formats": {
   "shorts": {
    "count": 30,
-   "views": 291,
-   "avg_views": 9.7,
+   "views": 293,
+   "avg_views": 9.8,
    "median_views_per_day": 1.0,
    "likes": 21,
-   "like_rate": 0.0722
+   "like_rate": 0.0717
   },
   "long": {
    "count": 2,
@@ -47,7 +48,7 @@
   "subscribers": 2,
   "uploads_90_days": 32,
   "shorts_views_90_days": {
-   "value": 291,
+   "value": 293,
    "method": "lower_bound"
   },
   "studio": {
@@ -181,15 +182,15 @@
    "published": "2026-12-25T04:19:05Z",
    "duration_s": 32,
    "is_short": true,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/vvLrNDP985g/mqdefault.jpg",
    "age_days": 0.04,
-   "views_per_day": 0.0,
+   "views_per_day": 1.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 1,
    "gain_7d_known": true
   },
   {
@@ -478,7 +479,7 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 88,
+   "views": 89,
    "likes": 4,
    "comments": 0,
    "tags": [
@@ -491,9 +492,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
    "age_days": 0.06,
-   "views_per_day": 88.0,
+   "views_per_day": 89.0,
    "gain_24h": null,
-   "gain_7d": 88,
+   "gain_7d": 89,
    "gain_7d_known": true
   },
   {
