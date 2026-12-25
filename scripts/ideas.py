@@ -150,7 +150,8 @@ def generate(latest, cfg, now):
 
     rate_unit = lambda v: "Shorts" if v["is_short"] else "long videos"  # noqa: E731
 
-    # 1. Double down on what is working now.
+    # 1. Double down on what is working now (one card per hit video).
+    hits = set()
     ranked = sorted([v for v in vids if v["views"] >= 5], key=lambda v: (v["_lift"], v["views"]), reverse=True)
     for v in ranked[:3]:
         if v["_lift"] < 1.05:
@@ -159,22 +160,17 @@ def generate(latest, cfg, now):
               f"against a usual {fnum(round(base[v['is_short']], 1))} a day for your {rate_unit(v)}.")
         kt = key_terms(v["title"])
         if v["is_short"]:
-            add("double_down", f"Long video: the full story behind “{v['title']}”", "Long video",
-                score_from_lift(v["_lift"], 8),
-                ev + " A long version turns that interest into watch hours, which count toward YPP.",
-                v["id"], kt)
-            add("double_down", f"Follow-up Short on the same subject as “{v['title']}”", "Short",
-                score_from_lift(v["_lift"], 2),
-                ev + " Same subject, new angle, while viewers are still finding it.", v["id"], kt)
+            add("double_down", f"Build on “{v['title']}”: a long version, then a follow-up Short",
+                "Long video + Short", score_from_lift(v["_lift"], 8),
+                ev + " A long version turns that interest into watch hours, which count toward YPP, "
+                "and a follow-up Short on a new angle keeps new viewers coming.", v["id"], kt)
         else:
             m = re.search(r"part\s*(\d+)", v["title"], re.I)
-            if m:
-                add("double_down", f"Part {int(m.group(1)) + 1} of “{v['title']}”", "Long video",
-                    score_from_lift(v["_lift"], 6), ev + " A next part gives these viewers somewhere to go.",
-                    v["id"], kt)
-            add("double_down", f"Cut 3 Shorts from “{v['title']}”", "Short",
-                score_from_lift(v["_lift"], 4),
-                ev + " Shorts from its strongest moments can bring new viewers back to it.", v["id"], kt)
+            nxt = f" and make Part {int(m.group(1)) + 1}" if m else ""
+            add("double_down", f"Cut 3 Shorts from “{v['title']}”{nxt}", "Shorts" + (" + long video" if m else ""),
+                score_from_lift(v["_lift"], 6),
+                ev + " Shorts from its strongest moments bring new viewers back to it.", v["id"], kt)
+        hits.add(v["id"])
 
     # 2. Topics that beat the channel's usual.
     topic = {}
@@ -203,6 +199,8 @@ def generate(latest, cfg, now):
             break
         views = sum(v["views"] for v in vs)
         best = max(vs, key=lambda v: v["_lift"])
+        if best["id"] in hits:
+            continue  # already covered by a "build on a hit" card
         add("topic", f"More about “{t}”", "Short or long",
             score_from_lift(rel, 0),
             f"{len(vs)} videos mention “{t}” and do {rel:.1f}x your usual, with {fnum(views)} views together. "

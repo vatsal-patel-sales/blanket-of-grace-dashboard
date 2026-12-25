@@ -266,6 +266,11 @@ def update_history(hist, now, channel, videos):
         "long_views": long_views,
     })
     hist["channel"] = hist["channel"][-MAX_CHANNEL_POINTS:]
+    # YouTube's channel total lags behind the per-video counts; never chart less than their sum.
+    for p in hist["channel"]:
+        total = (p.get("shorts_views") or 0) + (p.get("long_views") or 0)
+        if p.get("views") is not None and p["views"] < total:
+            p["views"] = total
     day = now.strftime("%Y-%m-%d")
     vh = hist.setdefault("videos", {})
     for v in videos:
