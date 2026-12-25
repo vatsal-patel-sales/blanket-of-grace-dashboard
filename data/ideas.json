@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T07:29:05Z",
+ "generated_at": "2026-12-25T07:57:14Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 8.8,
-  "long_views_per_day": 4.0
+  "shorts_views_per_day": 8.61,
+  "long_views_per_day": 5.0
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 306 views, about 306 a day, against a usual 8.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 321 views, about 321 a day, against a usual 8.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -19,8 +19,8 @@
    "kind": "double_down",
    "title": "Build on “How Kainchi Dham Began”: a long version, then a follow-up Short",
    "format": "Long video + Short",
-   "score": 93,
-   "why": "“How Kainchi Dham Began” has 97 views, about 97 a day, against a usual 8.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "score": 94,
+   "why": "“How Kainchi Dham Began” has 99 views, about 99 a day, against a usual 8.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "IUw4Sk7LPeI",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 81,
-   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 48 views, about 48 a day, against a usual 8.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 48 views, about 48 a day, against a usual 8.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "5puzeNxUbqU",
    "already_planned": null
   },
@@ -38,7 +38,7 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 704 views and your long videos 11. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 723 views and your long videos 12. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
@@ -47,7 +47,7 @@
    "title": "Title style that works for you: titles that have a number in them",
    "format": "Any",
    "score": 58,
-   "why": "Your 11 titles that have a number in them average 3.4x the views per day of the other 32. Try it on the next upload.",
+   "why": "Your 12 titles that have a number in them average 3.3x the views per day of the other 33. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   },
@@ -62,12 +62,12 @@
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 2.8,
+  "subs_per_1000_views": 2.72,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 2.8 subscribers per 1,000 views (2 subs, 715 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 2.7 subscribers per 1,000 views (2 subs, 735 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -76,7 +76,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”",
-    "why": "It has 306 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 321 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
@@ -112,7 +112,7 @@
    {
     "score": 70,
     "title": "Keep a steady upload rhythm",
-    "why": "You've posted 43 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
+    "why": "You've posted 45 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
     "how": [
      "Pick a rhythm you can keep: for example 1 long video a week and 1 Short a day.",
      "Schedule them ahead in Studio so the rhythm doesn't depend on a busy day."
