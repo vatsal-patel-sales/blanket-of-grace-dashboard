@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T10:00:22Z",
+ "generated_at": "2026-12-25T13:11:08Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 8.21,
-  "long_views_per_day": 3.0
+  "shorts_views_per_day": 18.49,
+  "long_views_per_day": 7.0
  },
  "ideas": [
   {
@@ -11,26 +11,26 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 384 views, about 384 a day, against a usual 8.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 431 views, about 431 a day, against a usual 18.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
   {
    "kind": "double_down",
-   "title": "Build on “How Kainchi Dham Began”: a long version, then a follow-up Short",
+   "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“How Kainchi Dham Began” has 104 views, about 104 a day, against a usual 8.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
-   "based_on": "IUw4Sk7LPeI",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 251 views, about 251 a day, against a usual 18.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
   {
    "kind": "double_down",
-   "title": "Build on “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”: a long version, then a follow-up Short",
+   "title": "Build on “Neem Karoli Baba and Ram Dass: “She Died of Spleen””: a long version, then a follow-up Short",
    "format": "Long video + Short",
-   "score": 84,
-   "why": "“Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.” has 54 views, about 54 a day, against a usual 8.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
-   "based_on": "xr54uEB4l_w",
+   "score": 95,
+   "why": "“Neem Karoli Baba and Ram Dass: “She Died of Spleen”” has 244 views, about 244 a day, against a usual 18.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "based_on": "OGv18pJs7ao",
    "already_planned": null
   },
   {
@@ -38,27 +38,36 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 821 views and your long videos 21. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 1,849 views and your long videos 46. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
   {
+   "kind": "topic",
+   "title": "More about “baba krishna”",
+   "format": "Short or long",
+   "score": 52,
+   "why": "2 videos mention “baba krishna” and do 1.5x your usual, with 103 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.",
+   "based_on": "mc2Jj9BDPXc",
+   "already_planned": null
+  },
+  {
    "kind": "packaging",
-   "title": "Title style that works for you: titles that have a number in them",
+   "title": "Title style that works for you: titles that ask a question (end with ?)",
    "format": "Any",
-   "score": 61,
-   "why": "Your 14 titles that have a number in them average 4.0x the views per day of the other 43. Try it on the next upload.",
+   "score": 52,
+   "why": "Your 2 titles that ask a question (end with ?) average 2.4x the views per day of the other 55. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 4.75,
+  "subs_per_1000_views": 2.11,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 4.8 subscribers per 1,000 views (4 subs, 842 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 2.1 subscribers per 1,000 views (4 subs, 1,895 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -67,7 +76,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”",
-    "why": "It has 384 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 431 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."

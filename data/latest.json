@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:00:22Z",
+ "generated_at": "2026-12-25T13:11:08Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 4,
-  "views": 842,
+  "views": 1895,
   "video_count": 57,
   "views_reported": 52
  },
@@ -29,26 +29,26 @@
  "formats": {
   "shorts": {
    "count": 50,
-   "views": 821,
-   "avg_views": 16.4,
-   "median_views_per_day": 1.0,
-   "likes": 39,
-   "like_rate": 0.0475
+   "views": 1849,
+   "avg_views": 37.0,
+   "median_views_per_day": 2.0,
+   "likes": 65,
+   "like_rate": 0.0352
   },
   "long": {
    "count": 7,
-   "views": 21,
-   "avg_views": 3.0,
-   "median_views_per_day": 3.0,
-   "likes": 0,
-   "like_rate": 0.0
+   "views": 46,
+   "avg_views": 6.6,
+   "median_views_per_day": 7.0,
+   "likes": 7,
+   "like_rate": 0.1522
   }
  },
  "ypp": {
   "subscribers": 4,
   "uploads_90_days": 57,
   "shorts_views_90_days": {
-   "value": 821,
+   "value": 1849,
    "method": "lower_bound"
   },
   "studio": {
@@ -76,12 +76,12 @@
  "videos": [
   {
    "id": "A1JBGKtT-84",
-   "title": "वह कंबल जिसने गोली रोकी | नीम करोली बाबा का बुलेटप्रूफ़ कंबल चमत्कार (1943)",
+   "title": "नीम करोली बाबा का कंबल और गोली: भक्तों की सुनाई कथा",
    "published": "2026-12-25T08:52:15Z",
    "duration_s": 997,
    "is_short": false,
-   "views": 4,
-   "likes": 0,
+   "views": 13,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "नीम करोली बाबा",
@@ -101,20 +101,20 @@
     "हनुमान जी"
    ],
    "thumb": "https://i.ytimg.com/vi/A1JBGKtT-84/mqdefault.jpg",
-   "age_days": 0.05,
-   "views_per_day": 4.0,
+   "age_days": 0.18,
+   "views_per_day": 13.0,
    "gain_24h": null,
-   "gain_7d": 4,
+   "gain_7d": 13,
    "gain_7d_known": true
   },
   {
    "id": "e0e77j5RsWo",
-   "title": "जिस दिन महाराज जी ने राम दास का मन पढ़ लिया | नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर",
+   "title": "नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी",
    "published": "2026-12-25T08:47:13Z",
    "duration_s": 1035,
    "is_short": false,
-   "views": 0,
-   "likes": 0,
+   "views": 4,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "राम दास",
@@ -134,20 +134,20 @@
     "हनुमान जी"
    ],
    "thumb": "https://i.ytimg.com/vi/e0e77j5RsWo/mqdefault.jpg",
-   "age_days": 0.05,
-   "views_per_day": 0.0,
+   "age_days": 0.18,
+   "views_per_day": 4.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 4,
    "gain_7d_known": true
   },
   {
    "id": "S5HLeyTAzug",
-   "title": "The Day Maharaj-ji Read Ram Dass's Mind | How a Harvard Psychologist Met Neem Karoli Baba",
+   "title": "Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It",
    "published": "2026-12-25T08:47:09Z",
    "duration_s": 958,
    "is_short": false,
-   "views": 0,
-   "likes": 0,
+   "views": 3,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "ram dass",
@@ -167,20 +167,20 @@
     "harvard psychologist india"
    ],
    "thumb": "https://i.ytimg.com/vi/S5HLeyTAzug/mqdefault.jpg",
-   "age_days": 0.05,
-   "views_per_day": 0.0,
+   "age_days": 0.18,
+   "views_per_day": 3.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
    "id": "LshuK2qveBU",
-   "title": "The Blanket That Caught a Bullet | Neem Karoli Baba's Bulletproof Blanket Story (1943)",
+   "title": "Devotees Tell of Neem Karoli Baba and the Bullet",
    "published": "2026-12-25T08:47:05Z",
    "duration_s": 926,
    "is_short": false,
-   "views": 1,
-   "likes": 0,
+   "views": 3,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -200,15 +200,15 @@
     "neem karoli baba documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/LshuK2qveBU/mqdefault.jpg",
-   "age_days": 0.05,
-   "views_per_day": 1.0,
+   "age_days": 0.18,
+   "views_per_day": 3.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
    "id": "VpTVebAkzLY",
-   "title": "He Wrote No Books, So His Devotees Wrote This One",
+   "title": "Neem Karoli Baba Wrote No Books. His Devotees Did.",
    "published": "2026-12-25T08:00:33Z",
    "duration_s": 42,
    "is_short": true,
@@ -233,7 +233,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/VpTVebAkzLY/mqdefault.jpg",
-   "age_days": 0.08,
+   "age_days": 0.22,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -241,7 +241,7 @@
   },
   {
    "id": "1AWFucp5NIM",
-   "title": "The Silent Saint of Kainchi: Sri Siddhi Ma",
+   "title": "Kainchi Dham and Its Silent Saint, Sri Siddhi Ma",
    "published": "2026-12-25T08:00:10Z",
    "duration_s": 44,
    "is_short": true,
@@ -266,7 +266,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/1AWFucp5NIM/mqdefault.jpg",
-   "age_days": 0.08,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -274,7 +274,7 @@
   },
   {
    "id": "nmoZUJIzmFk",
-   "title": "Ram Dass Called His Stroke Grace. Fierce Grace.",
+   "title": "Neem Karoli Baba, Ram Dass and a Stroke Called Grace",
    "published": "2026-12-25T07:59:45Z",
    "duration_s": 45,
    "is_short": true,
@@ -299,7 +299,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/nmoZUJIzmFk/mqdefault.jpg",
-   "age_days": 0.08,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -307,11 +307,11 @@
   },
   {
    "id": "VZR_vHrzVYA",
-   "title": "Ram Dass Threw His Food in Anger. Maharaj-ji Gave Him Milk.",
+   "title": "Neem Karoli Baba Gave Milk to an Angry Ram Dass",
    "published": "2026-12-25T07:59:20Z",
    "duration_s": 38,
    "is_short": true,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -332,15 +332,15 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/VZR_vHrzVYA/mqdefault.jpg",
-   "age_days": 0.08,
-   "views_per_day": 0.0,
+   "age_days": 0.22,
+   "views_per_day": 1.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 1,
    "gain_7d_known": true
   },
   {
    "id": "orGZsCar9Ws",
-   "title": "Maharaj-ji Was Asked How to Meditate. He Said: Like Christ.",
+   "title": "Neem Karoli Baba on Meditation: “Meditate Like Christ”",
    "published": "2026-12-25T07:58:57Z",
    "duration_s": 41,
    "is_short": true,
@@ -365,7 +365,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/orGZsCar9Ws/mqdefault.jpg",
-   "age_days": 0.08,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -373,7 +373,7 @@
   },
   {
    "id": "IK7ux7EbvW8",
-   "title": "Before He Was Neem Karoli Baba, Gujarat Called Him Talaiya Baba",
+   "title": "Neem Karoli Baba’s Gujarat Name: Talaiya Baba",
    "published": "2026-12-25T07:58:34Z",
    "duration_s": 39,
    "is_short": true,
@@ -398,7 +398,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/IK7ux7EbvW8/mqdefault.jpg",
-   "age_days": 0.08,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -406,11 +406,11 @@
   },
   {
    "id": "VhaT0PvJpCk",
-   "title": "The Shimla Temple That Began With His Days in a Forest",
+   "title": "Neem Karoli Baba’s Forest Days and a Shimla Temple",
    "published": "2026-12-25T07:58:10Z",
    "duration_s": 45,
    "is_short": true,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -431,15 +431,15 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/VhaT0PvJpCk/mqdefault.jpg",
-   "age_days": 0.08,
-   "views_per_day": 1.0,
+   "age_days": 0.22,
+   "views_per_day": 2.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 2,
    "gain_7d_known": true
   },
   {
    "id": "SZcM5NlViTA",
-   "title": "The Flood That Could Not Take His Hanuman Temple",
+   "title": "Neem Karoli Baba, a Flood and the Hanuman That Stayed",
    "published": "2026-12-25T07:57:37Z",
    "duration_s": 40,
    "is_short": true,
@@ -464,7 +464,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/SZcM5NlViTA/mqdefault.jpg",
-   "age_days": 0.09,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -472,7 +472,7 @@
   },
   {
    "id": "ht0kpy3yYq0",
-   "title": "The Nainital Temple Built Where No One Would Go",
+   "title": "Neem Karoli Baba’s Temple Where No One Would Go",
    "published": "2026-12-25T07:57:11Z",
    "duration_s": 40,
    "is_short": true,
@@ -497,7 +497,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/ht0kpy3yYq0/mqdefault.jpg",
-   "age_days": 0.09,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -505,7 +505,7 @@
   },
   {
    "id": "HKBWq6j7RZM",
-   "title": "How a 1,600-Pound Hanuman Reached New Mexico",
+   "title": "Neem Karoli Baba’s 1,600-Pound Hanuman in New Mexico",
    "published": "2026-12-25T07:54:58Z",
    "duration_s": 41,
    "is_short": true,
@@ -530,7 +530,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/HKBWq6j7RZM/mqdefault.jpg",
-   "age_days": 0.09,
+   "age_days": 0.22,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -538,12 +538,12 @@
   },
   {
    "id": "BaocMUgcv1k",
-   "title": "Why the World's Most Famous People Went Looking for Neem Karoli Baba | Full Documentary",
+   "title": "Neem Karoli Baba: Why Famous People Went Looking for Him",
    "published": "2026-12-25T05:54:23Z",
    "duration_s": 945,
    "is_short": false,
-   "views": 3,
-   "likes": 0,
+   "views": 8,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -563,15 +563,15 @@
     "daniel goleman"
    ],
    "thumb": "https://i.ytimg.com/vi/BaocMUgcv1k/mqdefault.jpg",
-   "age_days": 0.17,
-   "views_per_day": 3.0,
+   "age_days": 0.3,
+   "views_per_day": 8.0,
    "gain_24h": null,
-   "gain_7d": 3,
+   "gain_7d": 8,
    "gain_7d_known": true
   },
   {
    "id": "aPuqXWReUGI",
-   "title": "One Saint in a Blanket. Over 100 Temples.",
+   "title": "Neem Karoli Baba: One Blanket, Over 100 Temples",
    "published": "2026-12-25T05:42:45Z",
    "duration_s": 37,
    "is_short": true,
@@ -596,7 +596,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/aPuqXWReUGI/mqdefault.jpg",
-   "age_days": 0.18,
+   "age_days": 0.31,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -604,11 +604,11 @@
   },
   {
    "id": "Oi7Vj4VxgJE",
-   "title": "Why Young Indians Are Flocking to Neem Karoli Baba",
+   "title": "Neem Karoli Baba: Why Young Indians Flock to Kainchi",
    "published": "2026-12-25T05:38:41Z",
    "duration_s": 38,
    "is_short": true,
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -629,19 +629,19 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/Oi7Vj4VxgJE/mqdefault.jpg",
-   "age_days": 0.18,
-   "views_per_day": 1.0,
+   "age_days": 0.31,
+   "views_per_day": 3.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
    "id": "Qg61JpmyM5o",
-   "title": "Kainchi Dham May Limit Daily Visitors",
+   "title": "Kainchi Dham May Limit Daily Visitors to 25,000",
    "published": "2026-12-25T05:38:32Z",
    "duration_s": 38,
    "is_short": true,
-   "views": 1,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -662,19 +662,19 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/Qg61JpmyM5o/mqdefault.jpg",
-   "age_days": 0.18,
-   "views_per_day": 1.0,
+   "age_days": 0.31,
+   "views_per_day": 3.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
    "id": "vJOvVUMqamc",
-   "title": "Kainchi Dham Has No Phone Number. Beware of Scams.",
+   "title": "Kainchi Dham Has No Public Phone. Beware of Scams.",
    "published": "2026-12-25T05:38:26Z",
    "duration_s": 37,
    "is_short": true,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -695,15 +695,15 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/vJOvVUMqamc/mqdefault.jpg",
-   "age_days": 0.18,
-   "views_per_day": 0.0,
+   "age_days": 0.31,
+   "views_per_day": 1.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 1,
    "gain_7d_known": true
   },
   {
    "id": "a9WvUT2VrP4",
-   "title": "The Himalayan Ashram You Can Only Enter by One Bridge",
+   "title": "Kainchi Dham: The Ashram With Only One Bridge In",
    "published": "2026-12-25T05:38:20Z",
    "duration_s": 41,
    "is_short": true,
@@ -728,7 +728,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/a9WvUT2VrP4/mqdefault.jpg",
-   "age_days": 0.18,
+   "age_days": 0.31,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -736,11 +736,11 @@
   },
   {
    "id": "coMlpODHHI0",
-   "title": "The Prasad Every Kainchi Dham Visitor Receives",
+   "title": "Kainchi Dham Prasad: What Visitors Are Given",
    "published": "2026-12-25T05:38:16Z",
    "duration_s": 37,
    "is_short": true,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -761,19 +761,19 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/coMlpODHHI0/mqdefault.jpg",
-   "age_days": 0.18,
-   "views_per_day": 0.0,
+   "age_days": 0.31,
+   "views_per_day": 1.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 1,
    "gain_7d_known": true
   },
   {
    "id": "wAdNA7yLblc",
-   "title": "Why Huge Crowds Come to Kainchi Dham Every June 15",
+   "title": "Kainchi Dham, June 15: Why Huge Crowds Come",
    "published": "2026-12-25T05:38:08Z",
    "duration_s": 42,
    "is_short": true,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -794,15 +794,15 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/wAdNA7yLblc/mqdefault.jpg",
-   "age_days": 0.18,
-   "views_per_day": 0.0,
+   "age_days": 0.31,
+   "views_per_day": 1.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 1,
    "gain_7d_known": true
   },
   {
    "id": "nUsLO0jhc0g",
-   "title": "From an Ashram to 3 Million People Seeing Again",
+   "title": "From Neem Karoli Baba's Ashram to 3 Million Seeing Again",
    "published": "2026-12-25T05:37:12Z",
    "duration_s": 36,
    "is_short": true,
@@ -827,7 +827,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/nUsLO0jhc0g/mqdefault.jpg",
-   "age_days": 0.18,
+   "age_days": 0.32,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -835,12 +835,12 @@
   },
   {
    "id": "L1bIgkFNzh8",
-   "title": "What Is Inside Neem Karoli Baba's Temple at Kainchi",
+   "title": "Inside Kainchi Dham: Neem Karoli Baba's Temple",
    "published": "2026-12-25T05:36:56Z",
    "duration_s": 40,
    "is_short": true,
-   "views": 5,
-   "likes": 0,
+   "views": 15,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba samadhi",
@@ -860,15 +860,15 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/L1bIgkFNzh8/mqdefault.jpg",
-   "age_days": 0.18,
-   "views_per_day": 5.0,
+   "age_days": 0.32,
+   "views_per_day": 15.0,
    "gain_24h": null,
-   "gain_7d": 5,
+   "gain_7d": 15,
    "gain_7d_known": true
   },
   {
    "id": "_gCMRgg7AoU",
-   "title": "The Film About Neem Karoli Baba That Grew to 2,000 Screens",
+   "title": "Neem Karoli Baba Film: From 250 Screens to 2,000",
    "published": "2026-12-25T05:34:42Z",
    "duration_s": 40,
    "is_short": true,
@@ -893,7 +893,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/_gCMRgg7AoU/mqdefault.jpg",
-   "age_days": 0.18,
+   "age_days": 0.32,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -901,19 +901,19 @@
   },
   {
    "id": "a9yhCzJMC3w",
-   "title": "Singer Vishal Mishra Sang at Kainchi Dham",
+   "title": "Kainchi Dham: When Singer Vishal Mishra Sang There",
    "published": "2026-12-25T04:23:49Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 2,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/a9yhCzJMC3w/mqdefault.jpg",
-   "age_days": 0.23,
-   "views_per_day": 2.0,
+   "age_days": 0.37,
+   "views_per_day": 13.0,
    "gain_24h": null,
-   "gain_7d": 2,
+   "gain_7d": 13,
    "gain_7d_known": true
   },
   {
@@ -922,20 +922,20 @@
    "published": "2026-12-25T04:23:26Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 5,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/kqBMf2OauNM/mqdefault.jpg",
-   "age_days": 0.23,
-   "views_per_day": 5.0,
+   "age_days": 0.37,
+   "views_per_day": 7.0,
    "gain_24h": null,
-   "gain_7d": 5,
+   "gain_7d": 7,
    "gain_7d_known": true
   },
   {
    "id": "2lQPrq41LIw",
-   "title": "The Grammy-Nominated Musician Whose Guru Was Neem Karoli Baba",
+   "title": "Neem Karoli Baba Was the Guru of Grammy Nominee Jai Uttal",
    "published": "2026-12-25T04:23:02Z",
    "duration_s": 31,
    "is_short": true,
@@ -944,7 +944,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/2lQPrq41LIw/mqdefault.jpg",
-   "age_days": 0.23,
+   "age_days": 0.37,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -952,24 +952,24 @@
   },
   {
    "id": "q5KAutmvsVY",
-   "title": "The Professor Who Hosted Neem Karoli Baba for 15 Winters",
+   "title": "Neem Karoli Baba and Dada Mukerjee: 15 Winters",
    "published": "2026-12-25T04:22:29Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 4,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/q5KAutmvsVY/mqdefault.jpg",
-   "age_days": 0.23,
-   "views_per_day": 4.0,
+   "age_days": 0.37,
+   "views_per_day": 7.0,
    "gain_24h": null,
-   "gain_7d": 4,
+   "gain_7d": 7,
    "gain_7d_known": true
   },
   {
    "id": "qCN3-CQdoyk",
-   "title": "Apple Employee Number 12 Went to Kainchi With Steve Jobs",
+   "title": "Kainchi Dham, Steve Jobs and Apple Employee No. 12",
    "published": "2026-12-25T04:20:34Z",
    "duration_s": 31,
    "is_short": true,
@@ -978,7 +978,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/qCN3-CQdoyk/mqdefault.jpg",
-   "age_days": 0.24,
+   "age_days": 0.37,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -986,7 +986,7 @@
   },
   {
    "id": "mP4tL7krTho",
-   "title": "The Author of Emotional Intelligence Met Neem Karoli Baba",
+   "title": "Neem Karoli Baba and the Author of Emotional Intelligence",
    "published": "2026-12-25T04:19:29Z",
    "duration_s": 31,
    "is_short": true,
@@ -995,7 +995,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/mP4tL7krTho/mqdefault.jpg",
-   "age_days": 0.24,
+   "age_days": 0.37,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -1003,7 +1003,7 @@
   },
   {
    "id": "vvLrNDP985g",
-   "title": "The Saint Who Sent a Doctor to End Smallpox",
+   "title": "Neem Karoli Baba's Advice to a Young Doctor",
    "published": "2026-12-25T04:19:05Z",
    "duration_s": 32,
    "is_short": true,
@@ -1012,7 +1012,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/vvLrNDP985g/mqdefault.jpg",
-   "age_days": 0.24,
+   "age_days": 0.37,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -1020,87 +1020,87 @@
   },
   {
    "id": "ydzLWvbFdkQ",
-   "title": "The Californian Who Introduced Ram Dass to Neem Karoli Baba",
+   "title": "Neem Karoli Baba: The Man Who Brought Him Ram Dass",
    "published": "2026-12-25T04:18:38Z",
    "duration_s": 32,
    "is_short": true,
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/ydzLWvbFdkQ/mqdefault.jpg",
-   "age_days": 0.24,
-   "views_per_day": 3.0,
+   "age_days": 0.37,
+   "views_per_day": 5.0,
    "gain_24h": null,
-   "gain_7d": 3,
+   "gain_7d": 5,
    "gain_7d_known": true
   },
   {
    "id": "F_dtBalKjW0",
-   "title": "The Harvard Professor Who Became Ram Dass",
+   "title": "Neem Karoli Baba Named This Harvard Professor Ram Dass",
    "published": "2026-12-25T04:18:25Z",
+   "duration_s": 31,
+   "is_short": true,
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "tags": [],
+   "thumb": "https://i.ytimg.com/vi/F_dtBalKjW0/mqdefault.jpg",
+   "age_days": 0.37,
+   "views_per_day": 9.0,
+   "gain_24h": null,
+   "gain_7d": 9,
+   "gain_7d_known": true
+  },
+  {
+   "id": "UvxBN123kNQ",
+   "title": "Neem Karoli Baba and Krishna Das: The Promise to Sing",
+   "published": "2026-12-25T04:17:43Z",
    "duration_s": 31,
    "is_short": true,
    "views": 2,
    "likes": 0,
    "comments": 0,
    "tags": [],
-   "thumb": "https://i.ytimg.com/vi/F_dtBalKjW0/mqdefault.jpg",
-   "age_days": 0.24,
+   "thumb": "https://i.ytimg.com/vi/UvxBN123kNQ/mqdefault.jpg",
+   "age_days": 0.37,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
    "gain_7d_known": true
   },
   {
-   "id": "UvxBN123kNQ",
-   "title": "So, How Will You Serve Me in America? The Promise of Krishna Das",
-   "published": "2026-12-25T04:17:43Z",
-   "duration_s": 31,
-   "is_short": true,
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "tags": [],
-   "thumb": "https://i.ytimg.com/vi/UvxBN123kNQ/mqdefault.jpg",
-   "age_days": 0.24,
-   "views_per_day": 0.0,
-   "gain_24h": null,
-   "gain_7d": 0,
-   "gain_7d_known": true
-  },
-  {
    "id": "w_NhO0A-lGw",
-   "title": "Julia Roberts Saw One Photo of Neem Karoli Baba",
+   "title": "Neem Karoli Baba: The Photo Julia Roberts Saw",
    "published": "2026-12-25T04:17:30Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 6,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/w_NhO0A-lGw/mqdefault.jpg",
-   "age_days": 0.24,
-   "views_per_day": 6.0,
+   "age_days": 0.37,
+   "views_per_day": 11.0,
    "gain_24h": null,
-   "gain_7d": 6,
+   "gain_7d": 11,
    "gain_7d_known": true
   },
   {
    "id": "n3wPLlqtWNw",
-   "title": "Anushka Sharma's Family and Neem Karoli Baba",
+   "title": "Neem Karoli Baba and Anushka Sharma's Family",
    "published": "2026-12-25T04:17:17Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/n3wPLlqtWNw/mqdefault.jpg",
-   "age_days": 0.24,
-   "views_per_day": 1.0,
+   "age_days": 0.37,
+   "views_per_day": 4.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 4,
    "gain_7d_known": true
   },
   {
@@ -1114,7 +1114,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/zbwrsq4kb3k/mqdefault.jpg",
-   "age_days": 0.24,
+   "age_days": 0.37,
    "views_per_day": 4.0,
    "gain_24h": null,
    "gain_7d": 4,
@@ -1122,7 +1122,7 @@
   },
   {
    "id": "3fLq3iN_RWg",
-   "title": "Why Steve Jobs Sent Mark Zuckerberg to an Indian Temple",
+   "title": "Kainchi Dham: Why Steve Jobs Sent Zuckerberg to a Temple",
    "published": "2026-12-25T04:16:41Z",
    "duration_s": 31,
    "is_short": true,
@@ -1131,7 +1131,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/3fLq3iN_RWg/mqdefault.jpg",
-   "age_days": 0.24,
+   "age_days": 0.37,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -1139,7 +1139,7 @@
   },
   {
    "id": "hc0jdaBidwY",
-   "title": "Steve Jobs Went to Kainchi Dham. He Was Too Late.",
+   "title": "Kainchi Dham, 1974: What Steve Jobs Found There",
    "published": "2026-12-25T04:16:12Z",
    "duration_s": 31,
    "is_short": true,
@@ -1148,7 +1148,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/hc0jdaBidwY/mqdefault.jpg",
-   "age_days": 0.24,
+   "age_days": 0.37,
    "views_per_day": 3.0,
    "gain_24h": null,
    "gain_7d": 3,
@@ -1156,7 +1156,7 @@
   },
   {
    "id": "aZto6jKIaj0",
-   "title": "Love Everyone, Serve Everyone, Remember God",
+   "title": "Neem Karoli Baba: Love Everyone, Serve Everyone",
    "published": "2026-12-25T03:19:16Z",
    "duration_s": 30,
    "is_short": true,
@@ -1172,7 +1172,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/aZto6jKIaj0/mqdefault.jpg",
-   "age_days": 0.28,
+   "age_days": 0.41,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -1180,7 +1180,7 @@
   },
   {
    "id": "dg8ydzlvQ4w",
-   "title": "The Saint in the Checked Blanket",
+   "title": "Neem Karoli Baba: The Saint in the Checked Blanket",
    "published": "2026-12-25T03:18:55Z",
    "duration_s": 31,
    "is_short": true,
@@ -1196,7 +1196,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/dg8ydzlvQ4w/mqdefault.jpg",
-   "age_days": 0.28,
+   "age_days": 0.41,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -1208,7 +1208,7 @@
    "published": "2026-12-25T03:17:11Z",
    "duration_s": 36,
    "is_short": true,
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -1220,10 +1220,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/yv7UW-XuJvU/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 2.0,
+   "age_days": 0.41,
+   "views_per_day": 4.0,
    "gain_24h": null,
-   "gain_7d": 2,
+   "gain_7d": 4,
    "gain_7d_known": true
   },
   {
@@ -1232,7 +1232,7 @@
    "published": "2026-12-25T03:16:32Z",
    "duration_s": 40,
    "is_short": true,
-   "views": 3,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -1244,15 +1244,15 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/t0NNzoL_32U/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 3.0,
+   "age_days": 0.41,
+   "views_per_day": 6.0,
    "gain_24h": null,
-   "gain_7d": 3,
+   "gain_7d": 6,
    "gain_7d_known": true
   },
   {
    "id": "yYxx9UR1zfE",
-   "title": "Why Maharaj-ji's Devotees Recite the Hanuman Chalisa",
+   "title": "Why Neem Karoli Baba's Devotees Recite Hanuman Chalisa",
    "published": "2026-12-25T03:16:27Z",
    "duration_s": 38,
    "is_short": true,
@@ -1268,7 +1268,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/yYxx9UR1zfE/mqdefault.jpg",
-   "age_days": 0.28,
+   "age_days": 0.41,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -1276,12 +1276,12 @@
   },
   {
    "id": "qSqvonKtk8M",
-   "title": "Chant Ram Naam and Leave the Rest to Him",
+   "title": "Ram Naam: What Neem Karoli Baba Devotees Practise",
    "published": "2026-12-25T03:16:24Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 44,
-   "likes": 7,
+   "views": 251,
+   "likes": 16,
    "comments": 1,
    "tags": [
     "ram naam",
@@ -1292,10 +1292,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/qSqvonKtk8M/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 44.0,
+   "age_days": 0.41,
+   "views_per_day": 251.0,
    "gain_24h": null,
-   "gain_7d": 44,
+   "gain_7d": 251,
    "gain_7d_known": true
   },
   {
@@ -1304,8 +1304,8 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 384,
-   "likes": 9,
+   "views": 431,
+   "likes": 10,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1316,10 +1316,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 384.0,
+   "age_days": 0.41,
+   "views_per_day": 431.0,
    "gain_24h": null,
-   "gain_7d": 384,
+   "gain_7d": 431,
    "gain_7d_known": true
   },
   {
@@ -1328,8 +1328,8 @@
    "published": "2026-12-25T03:16:17Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 104,
-   "likes": 8,
+   "views": 138,
+   "likes": 11,
    "comments": 0,
    "tags": [
     "kainchi dham",
@@ -1340,20 +1340,20 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/IUw4Sk7LPeI/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 104.0,
+   "age_days": 0.41,
+   "views_per_day": 138.0,
    "gain_24h": null,
-   "gain_7d": 104,
+   "gain_7d": 138,
    "gain_7d_known": true
   },
   {
    "id": "LUMbjjp3h7M",
-   "title": "The Professor Who Hosted Neem Karoli Baba for 15 Winters",
+   "title": "Neem Karoli Baba's 15 Winters in a Professor's Home",
    "published": "2026-12-25T03:16:13Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 28,
-   "likes": 1,
+   "views": 188,
+   "likes": 3,
    "comments": 0,
    "tags": [
     "dada mukerjee",
@@ -1364,10 +1364,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/LUMbjjp3h7M/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 28.0,
+   "age_days": 0.41,
+   "views_per_day": 188.0,
    "gain_24h": null,
-   "gain_7d": 28,
+   "gain_7d": 188,
    "gain_7d_known": true
   },
   {
@@ -1376,8 +1376,8 @@
    "published": "2026-12-25T03:11:22Z",
    "duration_s": 35,
    "is_short": true,
-   "views": 54,
-   "likes": 2,
+   "views": 59,
+   "likes": 4,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1388,10 +1388,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/xr54uEB4l_w/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 54.0,
+   "age_days": 0.42,
+   "views_per_day": 59.0,
    "gain_24h": null,
-   "gain_7d": 54,
+   "gain_7d": 59,
    "gain_7d_known": true
   },
   {
@@ -1400,7 +1400,7 @@
    "published": "2026-12-25T03:10:19Z",
    "duration_s": 44,
    "is_short": true,
-   "views": 48,
+   "views": 61,
    "likes": 4,
    "comments": 0,
    "tags": [
@@ -1412,20 +1412,20 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/5puzeNxUbqU/mqdefault.jpg",
-   "age_days": 0.28,
-   "views_per_day": 48.0,
+   "age_days": 0.42,
+   "views_per_day": 61.0,
    "gain_24h": null,
-   "gain_7d": 48,
+   "gain_7d": 61,
    "gain_7d_known": true
   },
   {
    "id": "mc2Jj9BDPXc",
-   "title": "So, How Will You Serve Me in America? Krishna Das and Maharaj-ji",
+   "title": "Neem Karoli Baba to Krishna Das: How Will You Serve Me?",
    "published": "2026-12-25T03:09:27Z",
    "duration_s": 43,
    "is_short": true,
-   "views": 16,
-   "likes": 1,
+   "views": 101,
+   "likes": 3,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1436,20 +1436,20 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/mc2Jj9BDPXc/mqdefault.jpg",
-   "age_days": 0.29,
-   "views_per_day": 16.0,
+   "age_days": 0.42,
+   "views_per_day": 101.0,
    "gain_24h": null,
-   "gain_7d": 16,
+   "gain_7d": 101,
    "gain_7d_known": true
   },
   {
    "id": "ehcsjrScXLg",
-   "title": "The Saint Who Sent a Doctor to End Smallpox",
+   "title": "Neem Karoli Baba and the Doctor Who Fought Smallpox",
    "published": "2026-12-25T03:08:21Z",
    "duration_s": 45,
    "is_short": true,
-   "views": 27,
-   "likes": 1,
+   "views": 192,
+   "likes": 5,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1460,10 +1460,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/ehcsjrScXLg/mqdefault.jpg",
-   "age_days": 0.29,
-   "views_per_day": 27.0,
+   "age_days": 0.42,
+   "views_per_day": 192.0,
    "gain_24h": null,
-   "gain_7d": 27,
+   "gain_7d": 192,
    "gain_7d_known": true
   },
   {
@@ -1472,7 +1472,7 @@
    "published": "2026-12-25T03:07:43Z",
    "duration_s": 42,
    "is_short": true,
-   "views": 40,
+   "views": 73,
    "likes": 2,
    "comments": 0,
    "tags": [
@@ -1484,20 +1484,20 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
-   "age_days": 0.29,
-   "views_per_day": 40.0,
+   "age_days": 0.42,
+   "views_per_day": 73.0,
    "gain_24h": null,
-   "gain_7d": 40,
+   "gain_7d": 73,
    "gain_7d_known": true
   },
   {
    "id": "OGv18pJs7ao",
-   "title": "She Died of Spleen: How Ram Dass Met Neem Karoli Baba",
+   "title": "Neem Karoli Baba and Ram Dass: “She Died of Spleen”",
    "published": "2026-12-25T03:07:07Z",
    "duration_s": 46,
    "is_short": true,
-   "views": 24,
-   "likes": 3,
+   "views": 244,
+   "likes": 5,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1508,10 +1508,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/OGv18pJs7ao/mqdefault.jpg",
-   "age_days": 0.29,
-   "views_per_day": 24.0,
+   "age_days": 0.42,
+   "views_per_day": 244.0,
    "gain_24h": null,
-   "gain_7d": 24,
+   "gain_7d": 244,
    "gain_7d_known": true
   },
   {
@@ -1520,8 +1520,8 @@
    "published": "2026-12-25T02:46:45Z",
    "duration_s": 1805,
    "is_short": false,
-   "views": 5,
-   "likes": 0,
+   "views": 7,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1534,10 +1534,10 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/E_jH2R-Du2M/mqdefault.jpg",
-   "age_days": 0.3,
-   "views_per_day": 5.0,
+   "age_days": 0.43,
+   "views_per_day": 7.0,
    "gain_24h": null,
-   "gain_7d": 5,
+   "gain_7d": 7,
    "gain_7d_known": true
   },
   {
@@ -1547,7 +1547,7 @@
    "duration_s": 1812,
    "is_short": false,
    "views": 8,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1561,7 +1561,7 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/BrHnBDZqOfU/mqdefault.jpg",
-   "age_days": 0.3,
+   "age_days": 0.43,
    "views_per_day": 8.0,
    "gain_24h": null,
    "gain_7d": 8,
@@ -1571,7 +1571,7 @@
  "comments": [
   {
    "video_id": "qSqvonKtk8M",
-   "video_title": "Chant Ram Naam and Leave the Rest to Him",
+   "video_title": "Ram Naam: What Neem Karoli Baba Devotees Practise",
    "text": "Jai shree Ram vandematram.",
    "likes": 1,
    "published": "2026-12-25T03:27:34Z"
