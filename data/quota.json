@@ -1,12 +1,12 @@
 {
  "limit": 10000,
  "resets": "midnight Pacific time",
- "updated_at": "2026-12-25T05:53:14Z",
+ "updated_at": "2026-12-25T05:56:56Z",
  "last_run_units": 4,
  "days": {
   "2026-12-24": {
-   "workflow_units": 8,
-   "runs": 2,
+   "workflow_units": 12,
+   "runs": 3,
    "failed_runs": 0
   }
  }

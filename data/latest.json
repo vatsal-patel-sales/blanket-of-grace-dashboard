@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:53:14Z",
+ "generated_at": "2026-12-25T05:56:56Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,8 +8,8 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 483,
-  "video_count": 42,
+  "views": 522,
+  "video_count": 43,
   "views_reported": 52
  },
  "gains": {
@@ -29,26 +29,26 @@
  "formats": {
   "shorts": {
    "count": 40,
-   "views": 474,
-   "avg_views": 11.8,
+   "views": 513,
+   "avg_views": 12.8,
    "median_views_per_day": 1.0,
    "likes": 26,
-   "like_rate": 0.0549
+   "like_rate": 0.0507
   },
   "long": {
-   "count": 2,
+   "count": 3,
    "views": 9,
-   "avg_views": 4.5,
-   "median_views_per_day": 4.5,
+   "avg_views": 3.0,
+   "median_views_per_day": 4.0,
    "likes": 0,
    "like_rate": 0.0
   }
  },
  "ypp": {
   "subscribers": 2,
-  "uploads_90_days": 42,
+  "uploads_90_days": 43,
   "shorts_views_90_days": {
-   "value": 474,
+   "value": 513,
    "method": "lower_bound"
   },
   "studio": {
@@ -72,8 +72,41 @@
    }
   }
  },
- "last_upload": "2026-12-25T05:42:45Z",
+ "last_upload": "2026-12-25T05:54:23Z",
  "videos": [
+  {
+   "id": "BaocMUgcv1k",
+   "title": "Why the World's Most Famous People Went Looking for Neem Karoli Baba | Full Documentary",
+   "published": "2026-12-25T05:54:23Z",
+   "duration_s": 945,
+   "is_short": false,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "tags": [
+    "neem karoli baba",
+    "maharaj ji",
+    "kainchi dham",
+    "steve jobs india",
+    "steve jobs neem karoli baba",
+    "mark zuckerberg kainchi dham",
+    "mark zuckerberg temple",
+    "virat kohli neem karoli baba",
+    "anushka sharma kainchi dham",
+    "julia roberts hindu",
+    "julia roberts neem karoli baba",
+    "ram dass",
+    "krishna das",
+    "larry brilliant",
+    "daniel goleman"
+   ],
+   "thumb": "https://i.ytimg.com/vi/BaocMUgcv1k/mqdefault.jpg",
+   "age_days": 0.04,
+   "views_per_day": 0.0,
+   "gain_24h": null,
+   "gain_7d": 0,
+   "gain_7d_known": true
+  },
   {
    "id": "aPuqXWReUGI",
    "title": "One Saint in a Blanket. Over 100 Temples.",
@@ -449,7 +482,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/2lQPrq41LIw/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -466,7 +499,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/q5KAutmvsVY/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -483,7 +516,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/qCN3-CQdoyk/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -809,7 +842,7 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 202,
+   "views": 220,
    "likes": 7,
    "comments": 0,
    "tags": [
@@ -822,9 +855,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
    "age_days": 0.11,
-   "views_per_day": 202.0,
+   "views_per_day": 220.0,
    "gain_24h": null,
-   "gain_7d": 202,
+   "gain_7d": 220,
    "gain_7d_known": true
   },
   {
@@ -833,7 +866,7 @@
    "published": "2026-12-25T03:16:17Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 48,
+   "views": 50,
    "likes": 4,
    "comments": 0,
    "tags": [
@@ -846,9 +879,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/IUw4Sk7LPeI/mqdefault.jpg",
    "age_days": 0.11,
-   "views_per_day": 48.0,
+   "views_per_day": 50.0,
    "gain_24h": null,
-   "gain_7d": 48,
+   "gain_7d": 50,
    "gain_7d_known": true
   },
   {
@@ -905,7 +938,7 @@
    "published": "2026-12-25T03:10:19Z",
    "duration_s": 44,
    "is_short": true,
-   "views": 44,
+   "views": 48,
    "likes": 4,
    "comments": 0,
    "tags": [
@@ -917,10 +950,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/5puzeNxUbqU/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 44.0,
+   "age_days": 0.12,
+   "views_per_day": 48.0,
    "gain_24h": null,
-   "gain_7d": 44,
+   "gain_7d": 48,
    "gain_7d_known": true
   },
   {
@@ -929,7 +962,7 @@
    "published": "2026-12-25T03:09:27Z",
    "duration_s": 43,
    "is_short": true,
-   "views": 8,
+   "views": 16,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -941,10 +974,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/mc2Jj9BDPXc/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 8.0,
+   "age_days": 0.12,
+   "views_per_day": 16.0,
    "gain_24h": null,
-   "gain_7d": 8,
+   "gain_7d": 16,
    "gain_7d_known": true
   },
   {
@@ -965,7 +998,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/ehcsjrScXLg/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 17.0,
    "gain_24h": null,
    "gain_7d": 17,
@@ -989,7 +1022,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 40.0,
    "gain_24h": null,
    "gain_7d": 40,
@@ -1001,7 +1034,7 @@
    "published": "2026-12-25T03:07:07Z",
    "duration_s": 46,
    "is_short": true,
-   "views": 17,
+   "views": 24,
    "likes": 3,
    "comments": 0,
    "tags": [
@@ -1014,9 +1047,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/OGv18pJs7ao/mqdefault.jpg",
    "age_days": 0.12,
-   "views_per_day": 17.0,
+   "views_per_day": 24.0,
    "gain_24h": null,
-   "gain_7d": 17,
+   "gain_7d": 24,
    "gain_7d_known": true
   },
   {
