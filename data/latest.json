@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:21:59Z",
+ "generated_at": "2026-12-25T07:28:41Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 704,
+  "views": 715,
   "video_count": 43,
   "views_reported": 52
  },
@@ -29,11 +29,11 @@
  "formats": {
   "shorts": {
    "count": 40,
-   "views": 693,
-   "avg_views": 17.3,
+   "views": 704,
+   "avg_views": 17.6,
    "median_views_per_day": 1.5,
-   "likes": 30,
-   "like_rate": 0.0433
+   "likes": 32,
+   "like_rate": 0.0455
   },
   "long": {
    "count": 3,
@@ -48,7 +48,7 @@
   "subscribers": 2,
   "uploads_90_days": 43,
   "shorts_views_90_days": {
-   "value": 693,
+   "value": 704,
    "method": "lower_bound"
   },
   "studio": {
@@ -101,7 +101,7 @@
     "daniel goleman"
    ],
    "thumb": "https://i.ytimg.com/vi/BaocMUgcv1k/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -114,7 +114,7 @@
    "duration_s": 37,
    "is_short": true,
    "views": 1,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba temples",
@@ -167,7 +167,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/Oi7Vj4VxgJE/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -200,7 +200,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/Qg61JpmyM5o/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -233,7 +233,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/vJOvVUMqamc/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -266,7 +266,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/a9WvUT2VrP4/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -299,7 +299,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/coMlpODHHI0/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -332,7 +332,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/wAdNA7yLblc/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -365,7 +365,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/nUsLO0jhc0g/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -377,7 +377,7 @@
    "published": "2026-12-25T05:36:56Z",
    "duration_s": 40,
    "is_short": true,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -398,10 +398,10 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/L1bIgkFNzh8/mqdefault.jpg",
-   "age_days": 0.07,
-   "views_per_day": 2.0,
+   "age_days": 0.08,
+   "views_per_day": 3.0,
    "gain_24h": null,
-   "gain_7d": 2,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
@@ -431,7 +431,7 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/_gCMRgg7AoU/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -448,7 +448,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/a9yhCzJMC3w/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -465,7 +465,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/kqBMf2OauNM/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 5.0,
    "gain_24h": null,
    "gain_7d": 5,
@@ -482,7 +482,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/2lQPrq41LIw/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -499,7 +499,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/q5KAutmvsVY/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 4.0,
    "gain_24h": null,
    "gain_7d": 4,
@@ -613,15 +613,15 @@
    "published": "2026-12-25T04:17:30Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/w_NhO0A-lGw/mqdefault.jpg",
    "age_days": 0.13,
-   "views_per_day": 5.0,
+   "views_per_day": 6.0,
    "gain_24h": null,
-   "gain_7d": 5,
+   "gain_7d": 6,
    "gain_7d_known": true
   },
   {
@@ -782,7 +782,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/t0NNzoL_32U/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 3.0,
    "gain_24h": null,
    "gain_7d": 3,
@@ -806,7 +806,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/yYxx9UR1zfE/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -830,7 +830,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/qSqvonKtk8M/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 35.0,
    "gain_24h": null,
    "gain_7d": 35,
@@ -854,7 +854,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 306.0,
    "gain_24h": null,
    "gain_7d": 306,
@@ -878,7 +878,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/IUw4Sk7LPeI/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 97.0,
    "gain_24h": null,
    "gain_7d": 97,
@@ -890,7 +890,7 @@
    "published": "2026-12-25T03:16:13Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 22,
+   "views": 25,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -902,10 +902,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/LUMbjjp3h7M/mqdefault.jpg",
-   "age_days": 0.17,
-   "views_per_day": 22.0,
+   "age_days": 0.18,
+   "views_per_day": 25.0,
    "gain_24h": null,
-   "gain_7d": 22,
+   "gain_7d": 25,
    "gain_7d_known": true
   },
   {
@@ -914,7 +914,7 @@
    "published": "2026-12-25T03:11:22Z",
    "duration_s": 35,
    "is_short": true,
-   "views": 41,
+   "views": 47,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -926,10 +926,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/xr54uEB4l_w/mqdefault.jpg",
-   "age_days": 0.17,
-   "views_per_day": 41.0,
+   "age_days": 0.18,
+   "views_per_day": 47.0,
    "gain_24h": null,
-   "gain_7d": 41,
+   "gain_7d": 47,
    "gain_7d_known": true
   },
   {
@@ -950,7 +950,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/5puzeNxUbqU/mqdefault.jpg",
-   "age_days": 0.17,
+   "age_days": 0.18,
    "views_per_day": 48.0,
    "gain_24h": null,
    "gain_7d": 48,
@@ -987,7 +987,7 @@
    "duration_s": 45,
    "is_short": true,
    "views": 27,
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -1072,7 +1072,7 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/E_jH2R-Du2M/mqdefault.jpg",
-   "age_days": 0.19,
+   "age_days": 0.2,
    "views_per_day": 4.0,
    "gain_24h": null,
    "gain_7d": 4,
@@ -1099,7 +1099,7 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/BrHnBDZqOfU/mqdefault.jpg",
-   "age_days": 0.19,
+   "age_days": 0.2,
    "views_per_day": 6.0,
    "gain_24h": null,
    "gain_7d": 6,
