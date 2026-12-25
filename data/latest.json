@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:16:25Z",
+ "generated_at": "2026-12-25T05:16:58Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 360,
+  "views": 340,
   "video_count": 32,
   "views_reported": 52
  },
@@ -29,11 +29,11 @@
  "formats": {
   "shorts": {
    "count": 30,
-   "views": 355,
-   "avg_views": 11.8,
+   "views": 335,
+   "avg_views": 11.2,
    "median_views_per_day": 1.0,
-   "likes": 25,
-   "like_rate": 0.0704
+   "likes": 23,
+   "like_rate": 0.0687
   },
   "long": {
    "count": 2,
@@ -48,7 +48,7 @@
   "subscribers": 2,
   "uploads_90_days": 32,
   "shorts_views_90_days": {
-   "value": 355,
+   "value": 335,
    "method": "lower_bound"
   },
   "studio": {
@@ -97,15 +97,15 @@
    "published": "2026-12-25T04:23:26Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/kqBMf2OauNM/mqdefault.jpg",
    "age_days": 0.04,
-   "views_per_day": 1.0,
+   "views_per_day": 0.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 0,
    "gain_7d_known": true
   },
   {
@@ -161,19 +161,19 @@
   },
   {
    "id": "mP4tL7krTho",
-   "title": "The Author of Emotional Intelligence Met Neem Karoli Baba",
+   "title": "short25 daniel goleman",
    "published": "2026-12-25T04:19:29Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/mP4tL7krTho/mqdefault.jpg",
    "age_days": 0.04,
-   "views_per_day": 1.0,
+   "views_per_day": 0.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 0,
    "gain_7d_known": true
   },
   {
@@ -199,15 +199,15 @@
    "published": "2026-12-25T04:18:38Z",
    "duration_s": 32,
    "is_short": true,
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/ydzLWvbFdkQ/mqdefault.jpg",
    "age_days": 0.04,
-   "views_per_day": 1.0,
+   "views_per_day": 0.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 0,
    "gain_7d_known": true
   },
   {
@@ -216,15 +216,15 @@
    "published": "2026-12-25T04:18:25Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 2,
+   "views": 0,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/F_dtBalKjW0/mqdefault.jpg",
    "age_days": 0.04,
-   "views_per_day": 2.0,
+   "views_per_day": 0.0,
    "gain_24h": null,
-   "gain_7d": 2,
+   "gain_7d": 0,
    "gain_7d_known": true
   },
   {
@@ -455,8 +455,8 @@
    "published": "2026-12-25T03:16:24Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 27,
-   "likes": 3,
+   "views": 21,
+   "likes": 2,
    "comments": 1,
    "tags": [
     "ram naam",
@@ -468,9 +468,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/qSqvonKtk8M/mqdefault.jpg",
    "age_days": 0.08,
-   "views_per_day": 27.0,
+   "views_per_day": 21.0,
    "gain_24h": null,
-   "gain_7d": 27,
+   "gain_7d": 21,
    "gain_7d_known": true
   },
   {
@@ -479,7 +479,7 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 114,
+   "views": 115,
    "likes": 6,
    "comments": 0,
    "tags": [
@@ -492,9 +492,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
    "age_days": 0.08,
-   "views_per_day": 114.0,
+   "views_per_day": 115.0,
    "gain_24h": null,
-   "gain_7d": 114,
+   "gain_7d": 115,
    "gain_7d_known": true
   },
   {
@@ -527,7 +527,7 @@
    "published": "2026-12-25T03:16:13Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 19,
+   "views": 15,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -540,9 +540,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/LUMbjjp3h7M/mqdefault.jpg",
    "age_days": 0.08,
-   "views_per_day": 19.0,
+   "views_per_day": 15.0,
    "gain_24h": null,
-   "gain_7d": 19,
+   "gain_7d": 15,
    "gain_7d_known": true
   },
   {
@@ -551,7 +551,7 @@
    "published": "2026-12-25T03:11:22Z",
    "duration_s": 35,
    "is_short": true,
-   "views": 33,
+   "views": 30,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -564,9 +564,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/xr54uEB4l_w/mqdefault.jpg",
    "age_days": 0.09,
-   "views_per_day": 33.0,
+   "views_per_day": 30.0,
    "gain_24h": null,
-   "gain_7d": 33,
+   "gain_7d": 30,
    "gain_7d_known": true
   },
   {
@@ -599,8 +599,8 @@
    "published": "2026-12-25T03:09:27Z",
    "duration_s": 43,
    "is_short": true,
-   "views": 8,
-   "likes": 1,
+   "views": 5,
+   "likes": 0,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -612,9 +612,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/mc2Jj9BDPXc/mqdefault.jpg",
    "age_days": 0.09,
-   "views_per_day": 8.0,
+   "views_per_day": 5.0,
    "gain_24h": null,
-   "gain_7d": 8,
+   "gain_7d": 5,
    "gain_7d_known": true
   },
   {
@@ -647,7 +647,7 @@
    "published": "2026-12-25T03:07:43Z",
    "duration_s": 42,
    "is_short": true,
-   "views": 33,
+   "views": 34,
    "likes": 2,
    "comments": 0,
    "tags": [
@@ -660,9 +660,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
    "age_days": 0.09,
-   "views_per_day": 33.0,
+   "views_per_day": 34.0,
    "gain_24h": null,
-   "gain_7d": 33,
+   "gain_7d": 34,
    "gain_7d_known": true
   },
   {
@@ -671,7 +671,7 @@
    "published": "2026-12-25T03:07:07Z",
    "duration_s": 46,
    "is_short": true,
-   "views": 17,
+   "views": 16,
    "likes": 3,
    "comments": 0,
    "tags": [
@@ -684,9 +684,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/OGv18pJs7ao/mqdefault.jpg",
    "age_days": 0.09,
-   "views_per_day": 17.0,
+   "views_per_day": 16.0,
    "gain_24h": null,
-   "gain_7d": 17,
+   "gain_7d": 16,
    "gain_7d_known": true
   },
   {
