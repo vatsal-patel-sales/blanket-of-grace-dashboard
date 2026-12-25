@@ -37,11 +37,17 @@ jobs:
       - name: Get the latest numbers from YouTube
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
         run: python3 scripts/update.py
 
       - name: Save the numbers (keeps the history for the charts)
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -65,7 +71,7 @@ jobs:
       - name: Build the website folder
         run: |
           mkdir -p _site
-          cp -r index.html maharajji.html assets config.json data _site/
+          cp -r *.html assets config.json data _site/
 
       # The website part only runs once GitHub Pages is on (it needs a public repository).
       # While the repository is private, the numbers are still saved, and data/README.md shows them.
