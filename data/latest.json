@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:44:31Z",
+ "generated_at": "2026-12-25T06:44:58Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 646,
+  "views": 651,
   "video_count": 43,
   "views_reported": 52
  },
@@ -29,11 +29,11 @@
  "formats": {
   "shorts": {
    "count": 40,
-   "views": 635,
-   "avg_views": 15.9,
+   "views": 640,
+   "avg_views": 16.0,
    "median_views_per_day": 1.0,
    "likes": 30,
-   "like_rate": 0.0472
+   "like_rate": 0.0469
   },
   "long": {
    "count": 3,
@@ -48,7 +48,7 @@
   "subscribers": 2,
   "uploads_90_days": 43,
   "shorts_views_90_days": {
-   "value": 635,
+   "value": 640,
    "method": "lower_bound"
   },
   "studio": {
@@ -613,15 +613,15 @@
    "published": "2026-12-25T04:17:30Z",
    "duration_s": 31,
    "is_short": true,
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/w_NhO0A-lGw/mqdefault.jpg",
    "age_days": 0.1,
-   "views_per_day": 1.0,
+   "views_per_day": 4.0,
    "gain_24h": null,
-   "gain_7d": 1,
+   "gain_7d": 4,
    "gain_7d_known": true
   },
   {
@@ -770,7 +770,7 @@
    "published": "2026-12-25T03:16:32Z",
    "duration_s": 40,
    "is_short": true,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -783,9 +783,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/t0NNzoL_32U/mqdefault.jpg",
    "age_days": 0.14,
-   "views_per_day": 2.0,
+   "views_per_day": 3.0,
    "gain_24h": null,
-   "gain_7d": 2,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
@@ -842,7 +842,7 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 288,
+   "views": 289,
    "likes": 8,
    "comments": 0,
    "tags": [
@@ -855,9 +855,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
    "age_days": 0.14,
-   "views_per_day": 288.0,
+   "views_per_day": 289.0,
    "gain_24h": null,
-   "gain_7d": 288,
+   "gain_7d": 289,
    "gain_7d_known": true
   },
   {
