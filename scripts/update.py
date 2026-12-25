@@ -352,6 +352,87 @@ def build_latest(now, cfg, channel, videos, comments, hist):
     }
 
 
+def fmt(n):
+    return "–" if n is None else f"{n:,}"
+
+
+def gain_txt(g):
+    if g is None:
+        return "not enough history yet"
+    return f"{'+' if g >= 0 else ''}{g:,}"
+
+
+def pct(cur, goal):
+    if cur is None or not goal:
+        return "?"
+    p = cur / goal * 100
+    return "done" if p >= 100 else ("under 0.01%" if 0 < p < 0.01 else f"{p:.2f}%" if p < 1 else f"{p:.0f}%")
+
+
+def write_report(path, latest, ideas, tz_name):
+    """A Markdown page GitHub shows when you open the data folder, so the numbers
+    can be read even while the repository is private and the website is off."""
+    try:
+        from zoneinfo import ZoneInfo
+        local = parse_time(latest["generated_at"]).astimezone(ZoneInfo(tz_name or "UTC"))
+        when = local.strftime("%b %d, %Y at %I:%M %p ") + (tz_name or "UTC")
+    except Exception:
+        when = latest["generated_at"]
+    ch, g, y = latest["channel"], latest["gains"], latest["ypp"]
+    th, st = y.get("thresholds", {}), y.get("studio", {}) or {}
+    sh, lo = latest["formats"]["shorts"], latest["formats"]["long"]
+    sv = y["shorts_views_90_days"]["value"] if st.get("shorts_views_90_days") is None else st["shorts_views_90_days"]
+    wh = st.get("watch_hours_12_months")
+    L = [f"# {ch['title']}: channel report", "", f"Updated {when}. This page refreshes every 3 hours.", "",
+         "## Channel", "",
+         "| | Now | Last 24 h | Last 7 days |", "|---|---|---|---|",
+         f"| Subscribers | {fmt(ch['subscribers'])} | {gain_txt(g['subscribers']['24h'])} | {gain_txt(g['subscribers']['7d'])} |",
+         f"| Views | {fmt(ch['views'])} | {gain_txt(g['views']['24h'])} | {gain_txt(g['views']['7d'])} |",
+         "", f"{sh['count']} Shorts ({fmt(sh['views'])} views) and {lo['count']} long videos ({fmt(lo['views'])} views). "
+         f"{y['uploads_90_days']} public uploads in the last 90 days.", ""]
+    e, f = th.get("early", {}), th.get("full", {})
+    if e:
+        L += ["## Road to monetization", "",
+              "| Need | You | Early tier | Full tier |", "|---|---|---|---|",
+              f"| Subscribers | {fmt(ch['subscribers'])} | {fmt(e.get('subscribers'))} ({pct(ch['subscribers'], e.get('subscribers'))}) | "
+              f"{fmt(f.get('subscribers'))} ({pct(ch['subscribers'], f.get('subscribers'))}) |",
+              f"| Uploads, last 90 days | {y['uploads_90_days']} | {e.get('uploads_90_days')} ({pct(y['uploads_90_days'], e.get('uploads_90_days'))}) | – |",
+              f"| Watch hours, 12 months | {fmt(wh) if wh is not None else 'in Studio'} | {fmt(e.get('watch_hours_12_months'))} | {fmt(f.get('watch_hours_12_months'))} |",
+              f"| or Shorts views, 90 days | {fmt(sv)} | {fmt(e.get('shorts_views_90_days'))} ({pct(sv, e.get('shorts_views_90_days'))}) | "
+              f"{fmt(f.get('shorts_views_90_days'))} |", "",
+              "Watch hours only show in YouTube Studio; type them into config.json to see them here.", ""]
+    vids = sorted(latest["videos"], key=lambda v: v["views"], reverse=True)[:10]
+    L += ["## Top 10 videos", "", "| Video | Type | Views | +7 days | Likes |", "|---|---|---|---|---|"]
+    for v in vids:
+        t = v["title"].replace("|", "/")
+        L.append(f"| [{t}](https://youtu.be/{v['id']}) | {'Short' if v['is_short'] else 'Long'} | {fmt(v['views'])} | "
+                 f"{'–' if v['gain_7d'] is None else fmt(v['gain_7d'])} | {fmt(v['likes'])} |")
+    L += ["", "## Next video ideas", ""]
+    if ideas.get("note"):
+        L += [f"_{ideas['note']}_", ""]
+    for i, idea in enumerate(ideas["ideas"][:8], 1):
+        plan = f" (in your plan: {idea['already_planned']})" if idea.get("already_planned") else ""
+        L.append(f"{i}. **{idea['title']}** · {idea['format']} · score {idea['score']}{plan}  ")
+        L.append(f"   {idea['why']}")
+    subs = ideas.get("subscribers") or {}
+    if subs.get("tips"):
+        L += ["", "## Turn viewers into subscribers", ""]
+        if subs.get("subs_per_1000_views") is not None:
+            L += [f"About {subs['subs_per_1000_views']} subscribers per 1,000 views right now.", ""]
+        for t in subs["tips"][:5]:
+            L.append(f"- **{t['title']}**: {t['why']}")
+            for h in t["how"]:
+                L.append(f"  - {h}")
+    qs = [c for c in latest.get("comments", []) if "?" in c["text"]][:5]
+    if qs:
+        L += ["", "## What viewers are asking", ""]
+        for c in qs:
+            txt = re.sub(r"[\[\]<>`*_#|!]", "", " ".join(c["text"].split()))[:200]
+            L.append(f"- \"{txt}\" (on {c['video_title'].replace('|', '/')})")
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(L) + "\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=os.path.join(ROOT, "data"))
@@ -395,6 +476,7 @@ def main():
     save_json(os.path.join(a.data, "history.json"), hist, compact=True)
     save_json(os.path.join(a.data, "latest.json"), latest)
     save_json(os.path.join(a.data, "ideas.json"), ideas)
+    write_report(os.path.join(a.data, "README.md"), latest, ideas, cfg.get("timezone"))
     save_json(status_path, {"ok": True, "at": iso(now), "api_calls": api.calls,
                             "sample": bool(a.fixture),
                             "message": "Sample data for testing, not live numbers." if a.fixture else "Updated."})
