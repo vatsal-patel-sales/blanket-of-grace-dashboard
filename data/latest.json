@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T05:13:02Z",
+ "generated_at": "2026-12-25T05:16:25Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
   "title": "Blanket of Grace",
   "handle": "@blanketofgrace",
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
-  "avatar": "https://yt3.ggpht.com/9Xrnz8V-m20u9nqLWQJETYOaBzcizNmTPodYHjdhrm2I5UXEDg2uy2h5PmMmNWejx4XFJ5I40A=s240-c-k-c0x00ffffff-no-rj",
+  "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 339,
+  "views": 360,
   "video_count": 32,
   "views_reported": 52
  },
@@ -29,11 +29,11 @@
  "formats": {
   "shorts": {
    "count": 30,
-   "views": 334,
-   "avg_views": 11.1,
+   "views": 355,
+   "avg_views": 11.8,
    "median_views_per_day": 1.0,
-   "likes": 24,
-   "like_rate": 0.0719
+   "likes": 25,
+   "like_rate": 0.0704
   },
   "long": {
    "count": 2,
@@ -48,7 +48,7 @@
   "subscribers": 2,
   "uploads_90_days": 32,
   "shorts_views_90_days": {
-   "value": 334,
+   "value": 355,
    "method": "lower_bound"
   },
   "studio": {
@@ -479,7 +479,7 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 110,
+   "views": 114,
    "likes": 6,
    "comments": 0,
    "tags": [
@@ -492,9 +492,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
    "age_days": 0.08,
-   "views_per_day": 110.0,
+   "views_per_day": 114.0,
    "gain_24h": null,
-   "gain_7d": 110,
+   "gain_7d": 114,
    "gain_7d_known": true
   },
   {
@@ -563,7 +563,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/xr54uEB4l_w/mqdefault.jpg",
-   "age_days": 0.08,
+   "age_days": 0.09,
    "views_per_day": 33.0,
    "gain_24h": null,
    "gain_7d": 33,
@@ -623,7 +623,7 @@
    "published": "2026-12-25T03:08:21Z",
    "duration_s": 45,
    "is_short": true,
-   "views": 10,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -636,9 +636,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/ehcsjrScXLg/mqdefault.jpg",
    "age_days": 0.09,
-   "views_per_day": 10.0,
+   "views_per_day": 16.0,
    "gain_24h": null,
-   "gain_7d": 10,
+   "gain_7d": 16,
    "gain_7d_known": true
   },
   {
@@ -647,8 +647,8 @@
    "published": "2026-12-25T03:07:43Z",
    "duration_s": 42,
    "is_short": true,
-   "views": 22,
-   "likes": 1,
+   "views": 33,
+   "likes": 2,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -660,9 +660,9 @@
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
    "age_days": 0.09,
-   "views_per_day": 22.0,
+   "views_per_day": 33.0,
    "gain_24h": null,
-   "gain_7d": 22,
+   "gain_7d": 33,
    "gain_7d_known": true
   },
   {
