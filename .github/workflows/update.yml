@@ -50,9 +50,15 @@ jobs:
           mkdir -p _site
           cp -r index.html assets config.json data _site/
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # The website part only runs once GitHub Pages is on (it needs a public repository).
+      # While the repository is private, the numbers are still saved, and data/README.md shows them.
+      - id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+      - if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deploy
+        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
