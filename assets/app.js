@@ -90,16 +90,18 @@
       `Thresholds from YouTube Help (support.google.com/youtube/answer/13429240); check there if YouTube changes them.`;
   }
 
+  const KIND = { double_down: "Build on a hit", topic: "Topic that works", packaging: "Title style",
+    viewer_question: "Viewer question", repackage: "Refresh an old video", rhythm: "Upload rhythm", funnel: "Shorts to long" };
   function renderIdeas(I, L) {
     $("#ideas-note").textContent = I.note || "Ranked by how strongly your own numbers back each one.";
     const byId = Object.fromEntries((L.videos || []).map((v) => [v.id, v]));
-    $("#idea-list").innerHTML = (I.ideas || []).map((i) => {
+    $("#idea-list").innerHTML = (I.ideas || []).slice(0, 8).map((i) => {
       const v = i.based_on && byId[i.based_on];
       return `<div class="idea"><div class="score" title="Score out of 100">${i.score}</div><div>
         <h4>${esc(i.title)}</h4>
-        <div class="chips"><span class="chip">${esc(i.format)}</span><span class="chip">${esc(i.kind.replace("_", " "))}</span>
+        <div class="chips"><span class="chip">${esc(i.format)}</span><span class="chip">${esc(KIND[i.kind] || i.kind)}</span>
         ${i.already_planned ? `<span class="chip plan">In your plan: ${esc(i.already_planned)}</span>` : ""}
-        ${v ? `<a class="chip" href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">open source video</a>` : ""}</div>
+        ${v ? `<a class="chip" href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">watch the video</a>` : ""}</div>
         <p>${esc(i.why)}</p></div></div>`;
     }).join("") || `<p class="muted">No ideas yet. They appear once videos have views.</p>`;
   }
@@ -110,7 +112,7 @@
     $("#subs-note").textContent = S.subs_per_1000_views != null
       ? `You get about ${num(S.subs_per_1000_views)} subscribers per 1,000 views. Which video brought each subscriber is in Studio > Analytics > Audience.`
       : "";
-    $("#sub-tips").innerHTML = S.tips.map((t) => `<div class="card tip"><h4>${esc(t.title)}</h4><p>${esc(t.why)}</p>
+    $("#sub-tips").innerHTML = S.tips.slice(0, 6).map((t) => `<div class="card tip"><h4>${esc(t.title)}</h4><p>${esc(t.why)}</p>
       <ul>${t.how.map((h) => `<li>${esc(h)}</li>`).join("")}</ul></div>`).join("");
   }
 
