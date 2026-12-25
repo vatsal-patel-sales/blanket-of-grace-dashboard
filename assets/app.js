@@ -324,11 +324,51 @@
     $("#soon-note").textContent = soon.length ? `${soon.length} videos in the works. Subscribe to see them first.` : "";
   }
 
-  function render(status, L, I, H, Q) {
+  // Where viewers watch from (YouTube Analytics, saved in data/audience.json by the update).
+  const flag = (cc) => /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0))) : "🌐";
+  const cname = (() => { let dn = null; try { dn = new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) {}
+    return (cc) => { try { return (dn && dn.of(cc)) || cc; } catch (e) { return cc; } }; })();
+  // Suggestions for reaching each community. They are ideas to test, not facts about the viewers.
+  const COMMUNITY = {
+    IN: "India: try Hindi titles or Hindi captions on your best Shorts, and post when it's evening in India (about 8 AM Toronto).",
+    NP: "Nepal: Hindi captions reach many viewers there too.",
+    US: "United States: English titles work; evening posts (6 to 9 PM Eastern) catch both the US and Canada.",
+    CA: "Canada: Toronto evenings are a good time to post, and Indian-Canadian communities follow Maharaj-ji closely.",
+    GB: "United Kingdom: posting around 2 PM Toronto lands in UK evening.",
+    AU: "Australia: posting around 5 AM Toronto lands in Australian evening.",
+  };
+  let WHERE = "countries_90_days";
+  function renderWhere(A) {
+    const grid = $("#where-grid");
+    if (!A || !(A.countries_90_days || A.countries_lifetime)) {
+      grid.innerHTML = `<div class="card"><h3>Turns on after a one-time Google sign-in</h3>
+        <p class="muted">Viewer countries come from YouTube Analytics, which needs your read-only Google sign-in saved in GitHub's locked settings. The steps are in SETUP.md under "Viewer countries".</p></div>`;
+      $("#where-period").hidden = true; $("#where-note").textContent = "";
+      return;
+    }
+    $("#where-period").hidden = false;
+    const list = (A[WHERE] || []).filter((c) => c.views > 0);
+    const total = list.reduce((t, c) => t + c.views, 0);
+    const top = list.slice(0, 10), max = Math.max(1, ...top.map((c) => c.views));
+    const top3 = list.slice(0, 3), share3 = total ? Math.round(top3.reduce((t, c) => t + c.views, 0) / total * 100) : 0;
+    const tips = top3.map((c) => COMMUNITY[c.code]).filter(Boolean);
+    grid.innerHTML = `<div class="card">${top.length ? `<ul class="clist">${top.map((c) => `<li>
+        <span class="flag" aria-hidden="true">${flag(c.code)}</span><span class="name">${esc(cname(c.code))}</span>
+        <span class="num">${num(c.views)} views · ${total ? Math.round(c.views / total * 100) : 0}%</span>
+        <div class="bar-t"><i style="width:${(c.views / max) * 100}%"></i></div></li>`).join("")}</ul>`
+        : `<p class="muted">YouTube hasn't reported countries for this period yet. It leaves out countries with very few views.</p>`}</div>
+      <div class="card focus"><h3>Who to focus on</h3>
+        ${top3.length ? `<div class="big">${share3}%</div><p class="muted">of views come from ${esc(top3.map((c) => cname(c.code)).join(", "))}.</p>` : ""}
+        <ul>${(tips.length ? tips : ["Keep titles simple English, and add Hindi captions to the Shorts that do best."]).map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`;
+    $("#where-note").textContent = `From YouTube Analytics, ${ago(A.at)}. YouTube groups countries with very few views, so small ones may be missing.`;
+  }
+
+  function render(status, L, I, H, Q, A) {
     const b = $("#banner"); b.hidden = true; b.innerHTML = "";
     if (status && !status.ok) banner(status.at ? `<b>The last update didn't work</b> (${esc(ago(status.at))}): ${esc(status.message)}` : esc(status.message));
     if (status && status.sample) banner(`<b>Sample data.</b> ${esc(status.message)}`);
     renderQuota(Q, LIVE);
+    renderWhere(A);
     if (!L) {
       $("#updated").textContent = "No data yet";
       $("#headline").textContent = "Waiting for the first update";
@@ -383,11 +423,11 @@
 
   async function load() {
     await config();
-    const [status, L, I, H, Q] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json"), get("quota.json")]);
+    const [status, L, I, H, Q, A] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json"), get("quota.json"), get("audience.json")]);
     // Drop live numbers once a saved update is newer than them.
     if (LIVE && L && Date.parse(L.generated_at) >= Date.parse(LIVE.at)) LIVE = null;
-    SAVED = { status, L, I, H, Q };
-    render(status, L, I, H, Q);
+    SAVED = { status, L, I, H, Q, A };
+    render(status, L, I, H, Q, A);
     return L ? L.generated_at : null;
   }
 
@@ -441,12 +481,16 @@
       th.addEventListener("click", go);
       th.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
     });
-    document.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
-      document.querySelectorAll(".filters button").forEach((x) => x.classList.toggle("on", x === b));
+    document.querySelectorAll("#vfilters button").forEach((b) => b.addEventListener("click", () => {
+      document.querySelectorAll("#vfilters button").forEach((x) => x.classList.toggle("on", x === b));
       filt = b.dataset.f; if (CUR) renderTable(CUR);
     }));
     $("#search").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); if (CUR) renderTable(CUR); });
     $("#refresh").addEventListener("click", refresh);
+    document.querySelectorAll("#where-period button").forEach((b) => b.addEventListener("click", () => {
+      document.querySelectorAll("#where-period button").forEach((x) => x.classList.toggle("on", x === b));
+      WHERE = b.dataset.p; renderWhere(SAVED.A);
+    }));
     // Quietly pick up the scheduled updates while the page stays open.
     setInterval(() => { if (!document.hidden) load(); }, 10 * 60 * 1000);
   }
