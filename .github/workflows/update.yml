@@ -42,13 +42,16 @@ jobs:
           git add data
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git commit -m "Update channel stats"
-          git pull --rebase --autostash || true
-          git push
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 5
+          done
+          exit 1
 
       - name: Build the website folder
         run: |
           mkdir -p _site
-          cp -r index.html assets config.json data _site/
+          cp -r index.html maharajji.html assets config.json data _site/
 
       # The website part only runs once GitHub Pages is on (it needs a public repository).
       # While the repository is private, the numbers are still saved, and data/README.md shows them.
