@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:53:18Z",
+ "generated_at": "2026-12-25T23:56:06Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -9,7 +9,7 @@
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 5,
   "views": 3223,
-  "video_count": 81,
+  "video_count": 82,
   "views_reported": 1453
  },
  "gains": {
@@ -28,10 +28,10 @@
  },
  "formats": {
   "shorts": {
-   "count": 68,
+   "count": 69,
    "views": 2979,
-   "avg_views": 43.8,
-   "median_views_per_day": 2.5,
+   "avg_views": 43.2,
+   "median_views_per_day": 2.0,
    "likes": 98,
    "like_rate": 0.0329
   },
@@ -46,7 +46,7 @@
  },
  "ypp": {
   "subscribers": 5,
-  "uploads_90_days": 81,
+  "uploads_90_days": 82,
   "shorts_views_90_days": {
    "value": 2979,
    "method": "lower_bound"
@@ -72,8 +72,41 @@
    }
   }
  },
- "last_upload": "2026-12-25T23:46:31Z",
+ "last_upload": "2026-12-25T23:53:36Z",
  "videos": [
+  {
+   "id": "XVWkNLd3Ckw",
+   "title": "नीम करौली बाबा ने कहा, \"मैंने तुझे ढूंढ लिया\" | वृंदावन, 1965",
+   "published": "2026-12-25T23:53:36Z",
+   "duration_s": 46,
+   "is_short": true,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "tags": [
+    "नीम करौली बाबा",
+    "नीम करोली बाबा",
+    "नीब करौरी बाबा",
+    "neem karoli baba",
+    "neeb karori baba",
+    "neem karoli baba story in hindi",
+    "कैंची धाम",
+    "kainchi dham",
+    "हनुमान जी",
+    "hanuman ji",
+    "neem karoli baba shorts",
+    "नीम करौली बाबा वृंदावन",
+    "neem karoli baba vrindavan",
+    "प्रभु दयाल शर्मा",
+    "विनय चालीसा"
+   ],
+   "thumb": "https://i.ytimg.com/vi/XVWkNLd3Ckw/mqdefault.jpg",
+   "age_days": 0.04,
+   "views_per_day": 0.0,
+   "gain_24h": null,
+   "gain_7d": 0,
+   "gain_7d_known": true
+  },
   {
    "id": "lMGBwqlvDms",
    "title": "नीम करौली बाबा और हनुमान जी: कैंची धाम, 15 जून 1968 | दादा मुखर्जी की कथा",
@@ -530,7 +563,7 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/mmZ6z83uz4E/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -563,7 +596,7 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/T52QVlFrB9E/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -596,7 +629,7 @@
     "kainchi dham neem karoli baba"
    ],
    "thumb": "https://i.ytimg.com/vi/kB0AqP1N83k/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -629,7 +662,7 @@
     "kainchi dham neem karoli baba"
    ],
    "thumb": "https://i.ytimg.com/vi/7mAjwN_YWCA/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -761,7 +794,7 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/YC_JsH9RBj8/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -794,7 +827,7 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/lQYP61zT3Ew/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -1223,7 +1256,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/VhaT0PvJpCk/mqdefault.jpg",
-   "age_days": 0.66,
+   "age_days": 0.67,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -1256,7 +1289,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/SZcM5NlViTA/mqdefault.jpg",
-   "age_days": 0.66,
+   "age_days": 0.67,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -1289,7 +1322,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/ht0kpy3yYq0/mqdefault.jpg",
-   "age_days": 0.66,
+   "age_days": 0.67,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -1817,7 +1850,7 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/q5KAutmvsVY/mqdefault.jpg",
-   "age_days": 0.81,
+   "age_days": 0.82,
    "views_per_day": 7.0,
    "gain_24h": null,
    "gain_7d": 7,
@@ -1850,7 +1883,7 @@
     "kainchi dham nainital"
    ],
    "thumb": "https://i.ytimg.com/vi/qCN3-CQdoyk/mqdefault.jpg",
-   "age_days": 0.81,
+   "age_days": 0.82,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -2489,7 +2522,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/5puzeNxUbqU/mqdefault.jpg",
-   "age_days": 0.86,
+   "age_days": 0.87,
    "views_per_day": 66.0,
    "gain_24h": null,
    "gain_7d": 66,
@@ -2513,7 +2546,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/mc2Jj9BDPXc/mqdefault.jpg",
-   "age_days": 0.86,
+   "age_days": 0.87,
    "views_per_day": 164.0,
    "gain_24h": null,
    "gain_7d": 164,
@@ -2537,7 +2570,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/ehcsjrScXLg/mqdefault.jpg",
-   "age_days": 0.86,
+   "age_days": 0.87,
    "views_per_day": 386.0,
    "gain_24h": null,
    "gain_7d": 386,
@@ -2561,7 +2594,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
-   "age_days": 0.86,
+   "age_days": 0.87,
    "views_per_day": 91.0,
    "gain_24h": null,
    "gain_7d": 91,
