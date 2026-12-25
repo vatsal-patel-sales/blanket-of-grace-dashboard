@@ -1,5 +1,5 @@
 {
  "ok": false,
- "at": "2026-12-25T04:23:01Z",
+ "at": "2026-12-25T04:23:22Z",
  "message": "No API key yet. Add a repository secret named YT_API_KEY (see SETUP.md), then run the workflow again."
 }
