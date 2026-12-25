@@ -25,6 +25,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ideas as ideas_engine  # noqa: E402
+import analytics  # noqa: E402
 
 API = "https://www.googleapis.com/youtube/v3/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -486,6 +487,35 @@ def update_quota(path, now, units, ok):
     return q
 
 
+def update_audience(data_dir, now, cfg):
+    """Viewer countries and real watch hours from YouTube Analytics, when the one-time Google
+    sign-in is set up (three GitHub secrets). Anything that fails is skipped, so the rest of the
+    update always goes on. Fills the monetization rings with YouTube's own numbers."""
+    creds = [os.environ.get(k, "").strip() for k in ("GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "GOOGLE_REFRESH_TOKEN")]
+    path = os.path.join(data_dir, "audience.json")
+    if not all(creds):
+        return load_json(path, None)
+    try:
+        res = analytics.fetch(analytics.Client(*creds), now.date())
+    except analytics.AnalyticsError as e:
+        res = {"errors": [str(e)]}
+    old = load_json(path, {}) or {}
+    for k in ("countries_90_days", "countries_lifetime", "watch_hours_12_months", "shorts_views_90_days"):
+        if k not in res and k in old:  # keep the last good numbers for anything that failed this time
+            res[k] = old[k]
+    res["at"] = iso(now)
+    save_json(path, res)
+    if res.get("errors"):
+        print("::warning::YouTube Analytics:", "; ".join(res["errors"]))
+    studio = dict(cfg.get("studio_numbers") or {})
+    if res.get("watch_hours_12_months") is not None and studio.get("watch_hours_12_months") is None:
+        studio["watch_hours_12_months"] = res["watch_hours_12_months"]
+        studio["shorts_views_90_days"] = res.get("shorts_views_90_days")
+        studio["as_of"] = "YouTube Analytics, " + now.strftime("%b %d, %Y")
+        cfg["studio_numbers"] = studio
+    return res
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=os.path.join(ROOT, "data"))
@@ -524,6 +554,7 @@ def main():
 
     hist = load_json(os.path.join(a.data, "history.json"), {"channel": [], "videos": {}})
     hist = update_history(hist, now, channel, videos)
+    audience = update_audience(a.data, now, cfg)
     latest = build_latest(now, cfg, channel, videos, comments, hist)
     ideas = ideas_engine.generate(latest, cfg, now)
     ideas["subscribers"] = ideas_engine.subscriber_tips(latest, now)
