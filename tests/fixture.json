@@ -1,0 +1,403 @@
+{
+ "_note": "SAMPLE for offline tests. View counts are the YouTube Studio numbers from Dec 25, 2026 (03:35 UTC); dates, likes and lengths are placeholders.",
+ "channel": {
+  "id": "UCSAMPLE000000000000000",
+  "snippet": {
+   "title": "Blanket of Grace",
+   "customUrl": "@blanketofgrace",
+   "description": "",
+   "thumbnails": {}
+  },
+  "statistics": {
+   "subscriberCount": "2",
+   "viewCount": "114",
+   "videoCount": "17",
+   "hiddenSubscriberCount": false
+  },
+  "contentDetails": {
+   "relatedPlaylists": {
+    "uploads": "UUSAMPLE"
+   }
+  }
+ },
+ "videos": [
+  {
+   "id": "SAMPLE00000x",
+   "snippet": {
+    "title": "NEEM KAROLI BABA: The Saint of Kainchi Dham (Part 1)",
+    "publishedAt": "2026-12-25T02:45:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT21M30S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00001x",
+   "snippet": {
+    "title": "NEEM KAROLI BABA: The Devotees and the Practice (Part 2)",
+    "publishedAt": "2026-12-25T02:45:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT21M30S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "2",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00002x",
+   "snippet": {
+    "title": "Steve Jobs Went to India to Meet Neem Karoli Baba",
+    "publishedAt": "2026-12-24T23:14:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "25",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00003x",
+   "snippet": {
+    "title": "24 Lakh Visitors in 6 Months",
+    "publishedAt": "2026-12-24T23:16:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "12",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00004x",
+   "snippet": {
+    "title": "Chant Ram Naam and Leave the Rest to Him",
+    "publishedAt": "2026-12-24T23:18:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "12",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00005x",
+   "snippet": {
+    "title": "How Kainchi Dham Began",
+    "publishedAt": "2026-12-24T23:20:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "12",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00006x",
+   "snippet": {
+    "title": "The Professor Who Hosted Neem Karoli Baba for 15 Winters",
+    "publishedAt": "2026-12-24T23:22:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "11",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00007x",
+   "snippet": {
+    "title": "The Saint Who Sent a Doctor to End Smallpox",
+    "publishedAt": "2026-12-24T23:24:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "11",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00008x",
+   "snippet": {
+    "title": "The Train That Would Not Move",
+    "publishedAt": "2026-12-24T23:26:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "10",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00009x",
+   "snippet": {
+    "title": "So, How Will You Serve Me in America?",
+    "publishedAt": "2026-12-24T23:28:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "8",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00010x",
+   "snippet": {
+    "title": "She Died of Spleen",
+    "publishedAt": "2026-12-24T23:30:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "7",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00011x",
+   "snippet": {
+    "title": "Married at 11",
+    "publishedAt": "2026-12-24T23:32:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "4",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00012x",
+   "snippet": {
+    "title": "The Last Words of Neem Karoli Baba",
+    "publishedAt": "2026-12-24T23:34:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00013x",
+   "snippet": {
+    "title": "Why Maharaj-ji's Devotees Recite the Hanuman Chalisa",
+    "publishedAt": "2026-12-24T23:36:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00014x",
+   "snippet": {
+    "title": "Visiting Kainchi Dham? Know This First",
+    "publishedAt": "2026-12-24T23:38:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00015x",
+   "snippet": {
+    "title": "The Saint in the Checked Blanket",
+    "publishedAt": "2026-12-24T23:40:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLE00016x",
+   "snippet": {
+    "title": "Love Everyone, Serve Everyone, Remember God",
+    "publishedAt": "2026-12-24T23:42:00Z",
+    "thumbnails": {},
+    "tags": []
+   },
+   "contentDetails": {
+    "duration": "PT58S"
+   },
+   "status": {
+    "privacyStatus": "public"
+   },
+   "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "SAMPLEPRIVx",
+   "snippet": {
+    "title": "Lost in Algonquin When the Sun Sets at 4:30",
+    "publishedAt": "2026-12-16T12:00:00Z",
+    "thumbnails": {}
+   },
+   "contentDetails": {
+    "duration": "PT9M"
+   },
+   "status": {
+    "privacyStatus": "private"
+   },
+   "statistics": {
+    "viewCount": "40"
+   }
+  }
+ ],
+ "shorts": {
+  "SAMPLE00000x": false,
+  "SAMPLE00001x": false,
+  "SAMPLE00002x": true,
+  "SAMPLE00003x": true,
+  "SAMPLE00004x": true,
+  "SAMPLE00005x": true,
+  "SAMPLE00006x": true,
+  "SAMPLE00007x": true,
+  "SAMPLE00008x": true,
+  "SAMPLE00009x": true,
+  "SAMPLE00010x": true,
+  "SAMPLE00011x": true,
+  "SAMPLE00012x": true,
+  "SAMPLE00013x": true,
+  "SAMPLE00014x": true,
+  "SAMPLE00015x": true,
+  "SAMPLE00016x": true,
+  "SAMPLEPRIVx": false
+ },
+ "comments": {}
+}
