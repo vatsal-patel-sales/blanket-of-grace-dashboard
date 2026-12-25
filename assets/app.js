@@ -340,6 +340,12 @@
   let WHERE = "countries_90_days";
   function renderWhere(A) {
     const grid = $("#where-grid");
+    if (A && A.sign_in_failed && !(A.countries_90_days || A.countries_lifetime)) {
+      grid.innerHTML = `<div class="card"><h3>The Google sign-in didn't work yet</h3>
+        <p class="muted">Google turned down the saved sign-in (${esc(ago(A.at))}). The client ID, client secret and refresh token in GitHub's secrets must all come from the same OAuth client. Fix them, then run the update again.</p></div>`;
+      $("#where-period").hidden = true; $("#where-note").textContent = "";
+      return;
+    }
     if (!A || !(A.countries_90_days || A.countries_lifetime)) {
       grid.innerHTML = `<div class="card"><h3>Turns on after a one-time Google sign-in</h3>
         <p class="muted">Viewer countries come from YouTube Analytics, which needs your read-only Google sign-in saved in GitHub's locked settings. The steps are in SETUP.md under "Viewer countries".</p></div>`;
