@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 25, 2026 at 12:52 AM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 25, 2026 at 12:53 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 2 | not enough history yet | not enough history yet |
-| Views | 477 | not enough history yet | not enough history yet |
+| Views | 483 | not enough history yet | not enough history yet |
 
-40 Shorts (468 views) and 2 long videos (9 views). 42 public uploads in the last 90 days.
+40 Shorts (474 views) and 2 long videos (9 views). 42 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 25, 2026 at 12:52 AM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 2 | 500 (0.40%) | 1,000 (0.20%) |
 | Uploads, last 90 days | 42 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 468 | 3,000,000 (0.02%) | 10,000,000 |
+| or Shorts views, 90 days | 474 | 3,000,000 (0.02%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -26,7 +26,7 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 
 | Video | Type | Views | +7 days | Likes |
 |---|---|---|---|---|
-| [Married at 11: The Early Life of Neem Karoli Baba](https://youtu.be/lnnFA-UloI4) | Short | 199 | 199 | 6 |
+| [Married at 11: The Early Life of Neem Karoli Baba](https://youtu.be/lnnFA-UloI4) | Short | 202 | 202 | 7 |
 | [How Kainchi Dham Began](https://youtu.be/IUw4Sk7LPeI) | Short | 48 | 48 | 4 |
 | [24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?](https://youtu.be/5puzeNxUbqU) | Short | 44 | 44 | 4 |
 | [The Train That Would Not Move: How Neem Karoli Baba Got His Name](https://youtu.be/C_BV7v8RQUQ) | Short | 40 | 40 | 2 |
@@ -42,26 +42,26 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 199 views, about 199 a day, against a usual 5.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 202 views, about 202 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “How Kainchi Dham Began”: a long version, then a follow-up Short** · Long video + Short · score 87  
-   “How Kainchi Dham Began” has 48 views, about 48 a day, against a usual 5.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
-3. **Build on “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”: a long version, then a follow-up Short** · Long video + Short · score 86  
-   “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 44 views, about 44 a day, against a usual 5.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “How Kainchi Dham Began” has 48 views, about 48 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+3. **Build on “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”: a long version, then a follow-up Short** · Long video + Short · score 85  
+   “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 44 views, about 44 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Link every Short to a long video (Related video)** · Setting on each Short · score 72  
-   Your Shorts have 468 views and your long videos 9. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.
-5. **Title style that works for you: titles that have a number in them** · Any · score 59  
+   Your Shorts have 474 views and your long videos 9. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.
+5. **Title style that works for you: titles that have a number in them** · Any · score 58  
    Your 11 titles that have a number in them average 3.5x the views per day of the other 31. Try it on the next upload.
 6. **More about “jobs went”** · Short or long · score 53  
    2 videos mention “jobs went” and do 1.6x your usual, with 36 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.
 
 ## Turn viewers into subscribers
 
-About 4.19 subscribers per 1,000 views right now.
+About 4.14 subscribers per 1,000 views right now.
 
-- **Send Shorts viewers to a long video**: Right now you get about 4.2 subscribers per 1,000 views (2 subs, 477 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
+- **Send Shorts viewers to a long video**: Right now you get about 4.1 subscribers per 1,000 views (2 subs, 483 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
   - In Studio, open each Short > Details > Related video, and pick the long video on the same story.
   - End each Short's narration with one line like: “The full story is in the documentary, linked above.”
-- **Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”**: It has 199 views, the most on the channel, so it's where the most people could subscribe.
+- **Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”**: It has 202 views, the most on the channel, so it's where the most people could subscribe.
   - Post a comment that points to the next story (for example the playlist) and pin it.
   - Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week.
 - **Ask once, at the right moment, in the video itself**: A subscribe request works best right after you've given the viewer something, not in the first seconds.
