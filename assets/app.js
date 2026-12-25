@@ -205,9 +205,13 @@
       || `<tr><td colspan="7" class="muted">No videos match.</td></tr>`;
   }
 
-  async function main() {
-    mandala();
-    const [status, L, I, H] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json")]);
+  // Where "Get brand-new numbers" sends you: the workflow's Run button on GitHub.
+  // Running it needs your GitHub sign-in there; this page never holds a key or token.
+  const WORKFLOW = "https://github.com/vatsal-patel-sales/blanket-of-grace-dashboard/actions/workflows/update.yml";
+  let CUR = null, polling = null;
+
+  function render(status, L, I, H) {
+    const b = $("#banner"); b.hidden = true; b.innerHTML = "";
     if (status && !status.ok) banner(status.at ? `<b>The last update didn't work</b> (${esc(ago(status.at))}): ${esc(status.message)}` : esc(status.message));
     if (status && status.sample) banner(`<b>Sample data.</b> ${esc(status.message)}`);
     if (!L) {
@@ -216,6 +220,7 @@
       if (!status) banner("No data yet. Follow SETUP.md, then run the <b>Update channel stats</b> workflow once.");
       return;
     }
+    CUR = L;
     const c = L.channel, g = L.gains, f = L.formats;
     document.title = `${c.title} · Channel Dashboard`;
     $("#brand").textContent = c.title;
@@ -240,6 +245,7 @@
       ["Last upload", lastUp == null ? "–" : lastUp === 0 ? "Today" : `${lastUp} day${lastUp === 1 ? "" : "s"} ago`, `${L.ypp.uploads_90_days} uploads in the last 90 days`],
     ].map(([l, v, d]) => `<div class="stat"><div class="label">${l}</div><div class="value">${v}</div><div class="delta">${d}</div></div>`).join("");
 
+    charts.splice(0).forEach((ro) => ro.disconnect());
     const pts = (H && H.channel) || [];
     $("#subs-now").textContent = num(c.subscribers) + " now";
     $("#views-now").textContent = num(c.views) + " now";
@@ -250,24 +256,62 @@
     renderWorking(L);
     $("#vcount").textContent = `${num(L.videos.length)} videos · click a column to sort`;
     renderTable(L);
+
+    const qs = (L.comments || []).filter((x) => (x.text || "").trim().length > 3).sort((a, b) => b.likes - a.likes).slice(0, 6);
+    $("#questions").hidden = !qs.length;
+    $("#qlist").innerHTML = qs.map((x) => `<div class="card quote">“${esc(x.text.trim())}”
+      <small>on ${esc(x.video_title)}${x.likes ? ` · ${x.likes} like${x.likes === 1 ? "" : "s"}` : ""}</small></div>`).join("");
+  }
+
+  async function load() {
+    const [status, L, I, H] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json")]);
+    render(status, L, I, H);
+    return L ? L.generated_at : null;
+  }
+
+  function refreshMsg(html) { const m = $("#refresh-msg"); m.innerHTML = html; m.hidden = !html; }
+
+  // Refresh: load the newest saved numbers now. If they're the same as before, offer a
+  // one-click way to make GitHub fetch brand-new numbers, then keep checking until they land.
+  async function refresh() {
+    const btn = $("#refresh"); btn.disabled = true; btn.classList.add("spin");
+    const before = CUR && CUR.generated_at;
+    const now = await load();
+    btn.disabled = false; btn.classList.remove("spin");
+    if (now && now !== before) { refreshMsg(`New numbers loaded, from ${esc(ago(now))}.`); setTimeout(() => refreshMsg(""), 6000); return; }
+    refreshMsg(`These are the newest saved numbers, from ${esc(ago(now))}. To fetch brand-new ones from YouTube,
+      <a href="${WORKFLOW}" target="_blank" rel="noopener">open the update on GitHub</a> and press <b>Run workflow</b>.
+      This page will load them by itself about 2 minutes later.`);
+    startPolling(now);
+  }
+  function startPolling(since) {
+    clearInterval(polling);
+    let tries = 0;
+    polling = setInterval(async () => {
+      tries += 1;
+      const now = await load();
+      if (now && now !== since) { clearInterval(polling); refreshMsg(`New numbers loaded, from ${esc(ago(now))}.`); setTimeout(() => refreshMsg(""), 8000); }
+      else if (tries >= 20) { clearInterval(polling); }
+    }, 30000);
+  }
+
+  function setup() {
+    mandala();
     document.querySelectorAll("#vtable th").forEach((th) => {
       th.tabIndex = 0;
-      const go = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === "title" ? 1 : -1); sortKey = k; renderTable(L); };
+      const go = () => { if (!CUR) return; const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === "title" ? 1 : -1); sortKey = k; renderTable(CUR); };
       th.addEventListener("click", go);
       th.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
     });
     document.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
       document.querySelectorAll(".filters button").forEach((x) => x.classList.toggle("on", x === b));
-      filt = b.dataset.f; renderTable(L);
+      filt = b.dataset.f; if (CUR) renderTable(CUR);
     }));
-    $("#search").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); renderTable(L); });
-
-    const qs = (L.comments || []).filter((x) => (x.text || "").trim().length > 3).sort((a, b) => b.likes - a.likes).slice(0, 6);
-    if (qs.length) {
-      $("#questions").hidden = false;
-      $("#qlist").innerHTML = qs.map((x) => `<div class="card quote">“${esc(x.text.trim())}”
-        <small>on ${esc(x.video_title)}${x.likes ? ` · ${x.likes} like${x.likes === 1 ? "" : "s"}` : ""}</small></div>`).join("");
-    }
+    $("#search").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); if (CUR) renderTable(CUR); });
+    $("#refresh").addEventListener("click", refresh);
+    // Quietly pick up the scheduled updates while the page stays open.
+    setInterval(() => { if (!document.hidden) load(); }, 10 * 60 * 1000);
   }
-  main();
+  setup();
+  load();
 }

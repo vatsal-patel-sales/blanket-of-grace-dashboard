@@ -41,7 +41,15 @@ a:hover { text-decoration: underline; }
 .links a:hover { color: var(--gold2); text-decoration: none; }
 .live { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
 .live i { width: 8px; height: 8px; border-radius: 50%; background: var(--good); box-shadow: 0 0 0 4px rgba(87, 201, 138, .18); }
-@media (max-width: 720px) { .links { display: none; } .live { margin-left: auto; } }
+.refresh { display: inline-flex; align-items: center; gap: 8px; font: 600 14px var(--sans); color: var(--on-gold); background: var(--gold);
+  border: 0; border-radius: 99px; padding: 0 16px; min-height: 40px; cursor: pointer; box-shadow: 0 0 18px var(--glow); }
+.refresh:hover { background: var(--gold2); }
+.refresh:disabled { opacity: .7; cursor: progress; }
+.refresh svg { width: 18px; height: 18px; }
+.refresh.spin svg { animation: turn 1s linear infinite; }
+.refresh-msg { flex-basis: 100%; font-size: 14px; color: var(--soft); background: var(--panel2); border: 1px solid var(--gold);
+  border-radius: 12px; padding: 10px 14px; }
+@media (max-width: 720px) { .links { display: none; } .live { margin-left: auto; } .refresh span { display: none; } .refresh { padding: 0 12px; } }
 
 /* Hero */
 .hero { position: relative; overflow: hidden; padding: clamp(40px, 7vw, 84px) clamp(16px, 4vw, 40px) clamp(32px, 5vw, 56px);
