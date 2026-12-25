@@ -42,3 +42,6 @@ Then open http://localhost:8000.
 ## Instant Refresh and API quota
 - The site shows how many YouTube API units it used today against the 10,000 a day limit (our own count, saved in `data/quota.json`).
 - For live numbers on one press of **Refresh data**, set up the free helper in `worker/README.md`. The API key stays in its secret storage, never in the page or this repo.
+
+## Copyright
+© 2026 Vatsal Patel. All rights reserved. See LICENSE.
