@@ -206,6 +206,13 @@ def fetch(api, cfg, previous):
         })
     videos.sort(key=lambda x: x["published"], reverse=True)
 
+    # YouTube's view counts wobble for a few minutes after views come in (different servers answer
+    # with slightly different numbers), so a count could go 360 -> 340 -> 367. Views never really go
+    # down, so keep the highest count already seen for each video.
+    seen = {v["id"]: v.get("views") or 0 for v in (previous or {}).get("videos", [])}
+    for v in videos:
+        v["views"] = max(v["views"], seen.get(v["id"], 0))
+
     st = ch.get("statistics", {})
     channel = {
         "id": ch["id"],
@@ -257,7 +264,12 @@ def point_before(points, when, key="t"):
 def update_history(hist, now, channel, videos):
     shorts_views = sum(v["views"] for v in videos if v["is_short"])
     long_views = sum(v["views"] for v in videos if not v["is_short"])
-    hist.setdefault("channel", []).append({
+    pts = hist.setdefault("channel", [])
+    # Several updates can run minutes apart (for example after each code change). Keep one chart
+    # point per 15 minutes by replacing a point that is newer than that.
+    if pts and (now - parse_time(pts[-1]["t"])) < dt.timedelta(minutes=15):
+        pts.pop()
+    pts.append({
         "t": iso(now),
         "subs": channel["subscribers"],
         "views": channel["views"],
@@ -271,6 +283,12 @@ def update_history(hist, now, channel, videos):
         total = (p.get("shorts_views") or 0) + (p.get("long_views") or 0)
         if p.get("views") is not None and p["views"] < total:
             p["views"] = total
+    # Smooth out wobble already saved: views on the chart never go down from one point to the next.
+    best = 0
+    for p in hist["channel"]:
+        if p.get("views") is not None:
+            best = max(best, p["views"])
+            p["views"] = best
     day = now.strftime("%Y-%m-%d")
     vh = hist.setdefault("videos", {})
     for v in videos:
@@ -438,6 +456,36 @@ def write_report(path, latest, ideas, tz_name):
         fh.write("\n".join(L) + "\n")
 
 
+QUOTA_LIMIT = 10_000  # YouTube Data API default daily quota, in units
+
+
+def pacific_day(now):
+    """YouTube's quota day starts at midnight Pacific time."""
+    try:
+        from zoneinfo import ZoneInfo
+        return now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:  # no tz database: Pacific is UTC-8 or UTC-7, so UTC-8 is close enough
+        return (now - dt.timedelta(hours=8)).date().isoformat()
+
+
+def update_quota(path, now, units, ok):
+    """Add this run's units to today's total. Every call this script makes (channels, playlistItems,
+    videos, commentThreads) costs 1 unit; the Shorts check is a plain web request and costs none.
+    This is our own count: the API does not tell anyone how much quota is left."""
+    q = load_json(path, {})
+    days = q.get("days", {})
+    d = days.setdefault(pacific_day(now), {"workflow_units": 0, "runs": 0, "failed_runs": 0})
+    d["workflow_units"] += units
+    d["runs"] += 1
+    if not ok:
+        d["failed_runs"] += 1
+    keep = sorted(days)[-30:]
+    q = {"limit": QUOTA_LIMIT, "resets": "midnight Pacific time", "updated_at": iso(now), "last_run_units": units,
+         "days": {k: days[k] for k in keep}}
+    save_json(path, q)
+    return q
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default=os.path.join(ROOT, "data"))
@@ -468,6 +516,8 @@ def main():
     except (ApiError, urllib.error.URLError, OSError) as e:
         # Keep the last good data on the site; just report the problem.
         save_json(status_path, {"ok": False, "at": iso(now), "message": str(e)})
+        if not a.fixture:
+            update_quota(os.path.join(a.data, "quota.json"), now, api.calls, ok=False)
         # An ::error:: line shows on the GitHub run page; the site still deploys with the old data.
         print("::error::Update failed:", e)
         return 0
@@ -482,6 +532,8 @@ def main():
     save_json(os.path.join(a.data, "latest.json"), latest)
     save_json(os.path.join(a.data, "ideas.json"), ideas)
     write_report(os.path.join(a.data, "README.md"), latest, ideas, cfg.get("timezone"))
+    if not a.fixture:
+        update_quota(os.path.join(a.data, "quota.json"), now, api.calls, ok=True)
     save_json(status_path, {"ok": True, "at": iso(now), "api_calls": api.calls,
                             "sample": bool(a.fixture),
                             "message": "Sample data for testing, not live numbers." if a.fixture else "Updated."})
