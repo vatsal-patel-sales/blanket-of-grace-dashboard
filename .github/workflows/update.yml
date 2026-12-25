@@ -1,0 +1,58 @@
+name: Update channel stats
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"   # every 3 hours (times are UTC)
+  workflow_dispatch:          # lets you press "Run workflow" by hand
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]
+
+permissions:
+  contents: write   # save the new numbers into data/
+  pages: write      # publish the website
+  id-token: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Get the latest numbers from YouTube
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 scripts/update.py
+
+      - name: Save the numbers (keeps the history for the charts)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Update channel stats"
+          git pull --rebase --autostash || true
+          git push
+
+      - name: Build the website folder
+        run: |
+          mkdir -p _site
+          cp -r index.html assets config.json data _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
