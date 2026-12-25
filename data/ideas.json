@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T04:50:46Z",
+ "generated_at": "2026-12-25T05:00:26Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 4.93,
-  "long_views_per_day": 1.5
+  "shorts_views_per_day": 5.28,
+  "long_views_per_day": 2.5
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Long video: the full story behind “Married at 11: The Early Life of Neem Karoli Baba”",
    "format": "Long video",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 92 views, about 92 a day, against a usual 4.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 101 views, about 101 a day, against a usual 5.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Follow-up Short on the same subject as “Married at 11: The Early Life of Neem Karoli Baba”",
    "format": "Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 92 views, about 92 a day, against a usual 4.9 a day for your Shorts. Same subject, new angle, while viewers are still finding it.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 101 views, about 101 a day, against a usual 5.3 a day for your Shorts. Same subject, new angle, while viewers are still finding it.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -28,8 +28,8 @@
    "kind": "double_down",
    "title": "Long video: the full story behind “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”",
    "format": "Long video",
-   "score": 87,
-   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 42 views, about 42 a day, against a usual 4.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP.",
+   "score": 86,
+   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 42 views, about 42 a day, against a usual 5.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP.",
    "based_on": "5puzeNxUbqU",
    "already_planned": null
   },
@@ -38,7 +38,7 @@
    "title": "Long video: the full story behind “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”",
    "format": "Long video",
    "score": 82,
-   "why": "“Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.” has 30 views, about 30 a day, against a usual 4.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP.",
+   "why": "“Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.” has 33 views, about 33 a day, against a usual 5.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP.",
    "based_on": "xr54uEB4l_w",
    "already_planned": null
   },
@@ -46,8 +46,8 @@
    "kind": "double_down",
    "title": "Follow-up Short on the same subject as “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”",
    "format": "Short",
-   "score": 81,
-   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 42 views, about 42 a day, against a usual 4.9 a day for your Shorts. Same subject, new angle, while viewers are still finding it.",
+   "score": 80,
+   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 42 views, about 42 a day, against a usual 5.3 a day for your Shorts. Same subject, new angle, while viewers are still finding it.",
    "based_on": "5puzeNxUbqU",
    "already_planned": null
   },
@@ -56,7 +56,7 @@
    "title": "Follow-up Short on the same subject as “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”",
    "format": "Short",
    "score": 76,
-   "why": "“Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.” has 30 views, about 30 a day, against a usual 4.9 a day for your Shorts. Same subject, new angle, while viewers are still finding it.",
+   "why": "“Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.” has 33 views, about 33 a day, against a usual 5.3 a day for your Shorts. Same subject, new angle, while viewers are still finding it.",
    "based_on": "xr54uEB4l_w",
    "already_planned": null
   },
@@ -65,7 +65,7 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 296 views and your long videos 3. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 317 views and your long videos 5. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
@@ -73,8 +73,8 @@
    "kind": "packaging",
    "title": "Title style that works for you: titles that have a number in them",
    "format": "Any",
-   "score": 59,
-   "why": "Your 7 titles that have a number in them average 3.5x the views per day of the other 25. Try it on the next upload.",
+   "score": 60,
+   "why": "Your 7 titles that have a number in them average 3.7x the views per day of the other 25. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   },
@@ -83,27 +83,18 @@
    "title": "More about “jobs went”",
    "format": "Short or long",
    "score": 53,
-   "why": "2 videos mention “jobs went” and do 1.6x your usual, with 30 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.",
+   "why": "2 videos mention “jobs went” and do 1.6x your usual, with 33 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.",
    "based_on": "xr54uEB4l_w",
-   "already_planned": null
-  },
-  {
-   "kind": "topic",
-   "title": "More about “kainchi dham”",
-   "format": "Short or long",
-   "score": 48,
-   "why": "7 videos mention “kainchi dham” and do 1.2x your usual, with 73 views together. Best one: “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”.",
-   "based_on": "5puzeNxUbqU",
    "already_planned": null
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 6.69,
+  "subs_per_1000_views": 6.21,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 6.7 subscribers per 1,000 views (2 subs, 299 views). 99% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 6.2 subscribers per 1,000 views (2 subs, 322 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -112,7 +103,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”",
-    "why": "It has 92 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 101 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
