@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T06:12:04Z",
+ "generated_at": "2026-12-25T06:43:31Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 7.24,
+  "shorts_views_per_day": 7.94,
   "long_views_per_day": 4.0
  },
  "ideas": [
@@ -11,7 +11,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 257 views, about 257 a day, against a usual 7.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 288 views, about 288 a day, against a usual 7.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -19,8 +19,8 @@
    "kind": "double_down",
    "title": "Build on “How Kainchi Dham Began”: a long version, then a follow-up Short",
    "format": "Long video + Short",
-   "score": 88,
-   "why": "“How Kainchi Dham Began” has 62 views, about 62 a day, against a usual 7.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "score": 92,
+   "why": "“How Kainchi Dham Began” has 84 views, about 84 a day, against a usual 7.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "IUw4Sk7LPeI",
    "already_planned": null
   },
@@ -28,8 +28,8 @@
    "kind": "double_down",
    "title": "Build on “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”: a long version, then a follow-up Short",
    "format": "Long video + Short",
-   "score": 84,
-   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 48 views, about 48 a day, against a usual 7.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "score": 82,
+   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 48 views, about 48 a day, against a usual 7.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "5puzeNxUbqU",
    "already_planned": null
   },
@@ -38,7 +38,7 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 579 views and your long videos 9. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 635 views and your long videos 10. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
@@ -55,19 +55,19 @@
    "kind": "topic",
    "title": "More about “jobs went”",
    "format": "Short or long",
-   "score": 53,
-   "why": "2 videos mention “jobs went” and do 1.6x your usual, with 44 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.",
+   "score": 51,
+   "why": "2 videos mention “jobs went” and do 1.4x your usual, with 44 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.",
    "based_on": "xr54uEB4l_w",
    "already_planned": null
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 3.4,
+  "subs_per_1000_views": 3.1,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 3.4 subscribers per 1,000 views (2 subs, 588 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 3.1 subscribers per 1,000 views (2 subs, 645 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -76,7 +76,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”",
-    "why": "It has 257 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 288 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
