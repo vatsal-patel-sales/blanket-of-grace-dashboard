@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T05:21:14Z",
+ "generated_at": "2026-12-25T05:45:09Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 5.73,
-  "long_views_per_day": 3.0
+  "shorts_views_per_day": 5.11,
+  "long_views_per_day": 4.5
  },
  "ideas": [
   {
@@ -11,26 +11,26 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 121 views, about 121 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 164 views, about 164 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
+   "already_planned": null
+  },
+  {
+   "kind": "double_down",
+   "title": "Build on “How Kainchi Dham Began”: a long version, then a follow-up Short",
+   "format": "Long video + Short",
+   "score": 88,
+   "why": "“How Kainchi Dham Began” has 45 views, about 45 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "based_on": "IUw4Sk7LPeI",
    "already_planned": null
   },
   {
    "kind": "double_down",
    "title": "Build on “24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?”: a long version, then a follow-up Short",
    "format": "Long video + Short",
-   "score": 86,
-   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 44 views, about 44 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "score": 88,
+   "why": "“24 Lakh Visitors in 6 Months: What Is Happening at Kainchi Dham?” has 44 views, about 44 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "5puzeNxUbqU",
-   "already_planned": null
-  },
-  {
-   "kind": "double_down",
-   "title": "Build on “The Train That Would Not Move: How Neem Karoli Baba Got His Name”: a long version, then a follow-up Short",
-   "format": "Long video + Short",
-   "score": 82,
-   "why": "“The Train That Would Not Move: How Neem Karoli Baba Got His Name” has 34 views, about 34 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
-   "based_on": "C_BV7v8RQUQ",
    "already_planned": null
   },
   {
@@ -38,7 +38,7 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 344 views and your long videos 6. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 409 views and your long videos 9. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
@@ -46,8 +46,8 @@
    "kind": "packaging",
    "title": "Title style that works for you: titles that have a number in them",
    "format": "Any",
-   "score": 58,
-   "why": "Your 8 titles that have a number in them average 3.3x the views per day of the other 24. Try it on the next upload.",
+   "score": 56,
+   "why": "Your 12 titles that have a number in them average 2.9x the views per day of the other 30. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   },
@@ -55,19 +55,19 @@
    "kind": "topic",
    "title": "More about “jobs went”",
    "format": "Short or long",
-   "score": 50,
-   "why": "2 videos mention “jobs went” and do 1.4x your usual, with 30 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.",
+   "score": 54,
+   "why": "2 videos mention “jobs went” and do 1.6x your usual, with 33 views together. Best one: “Steve Jobs Went to India to Meet Neem Karoli Baba. He Was Too Late.”.",
    "based_on": "xr54uEB4l_w",
    "already_planned": null
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 5.71,
+  "subs_per_1000_views": 4.78,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 5.7 subscribers per 1,000 views (2 subs, 350 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 4.8 subscribers per 1,000 views (2 subs, 418 views). 98% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -76,7 +76,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Married at 11: The Early Life of Neem Karoli Baba”",
-    "why": "It has 121 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 164 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
@@ -112,7 +112,7 @@
    {
     "score": 70,
     "title": "Keep a steady upload rhythm",
-    "why": "You've posted 32 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
+    "why": "You've posted 42 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
     "how": [
      "Pick a rhythm you can keep: for example 1 long video a week and 1 Short a day.",
      "Schedule them ahead in Studio so the rhythm doesn't depend on a busy day."
