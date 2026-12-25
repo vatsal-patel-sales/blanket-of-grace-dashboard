@@ -264,3 +264,5 @@ footer .om { font-family: var(--serif); font-size: 22px; color: var(--gold); }
 .person p { margin: 0 0 10px; font-size: 14px; color: var(--soft); }
 .watch-link { font-size: 13px; color: var(--gold2); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { .person { transition: none; } .person:hover { transform: none; } }
+
+footer .copy { margin-top: 14px; color: var(--soft); }
