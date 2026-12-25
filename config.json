@@ -28,7 +28,38 @@
   ],
   "ypp": {
     "_source": "YouTube Help: Overview of the expanded YouTube Partner Program, support.google.com/youtube/answer/13429240",
-    "early": {"subscribers": 500, "uploads_90_days": 3, "watch_hours_12_months": 3000, "shorts_views_90_days": 3000000},
-    "full": {"subscribers": 1000, "watch_hours_12_months": 4000, "shorts_views_90_days": 10000000}
-  }
+    "early": {
+      "subscribers": 500,
+      "uploads_90_days": 3,
+      "watch_hours_12_months": 3000,
+      "shorts_views_90_days": 3000000
+    },
+    "full": {
+      "subscribers": 1000,
+      "watch_hours_12_months": 4000,
+      "shorts_views_90_days": 10000000
+    }
+  },
+  "live_url": "",
+  "_live_url_help": "Paste your Cloudflare Worker address here (see worker/README.md) to make Refresh data fetch live numbers instantly. Leave empty to turn that off.",
+  "featured_long_id": "E_jH2R-Du2M",
+  "subscriber_goals": [
+    100,
+    500,
+    1000
+  ],
+  "weekly_promise": "Every Saturday: 10 new Shorts and 2 new videos on lesser-known stories of Neem Karoli Baba, only on Blanket of Grace.",
+  "coming_soon": [
+    "Why the World's Most Famous People Went Looking for Neem Karoli Baba",
+    "One Saint in a Blanket. Over 100 Temples.",
+    "Why Huge Crowds Come to Kainchi Dham Every June 15",
+    "The Prasad Every Kainchi Dham Visitor Receives",
+    "The Himalayan Ashram You Can Only Enter by One Bridge",
+    "Kainchi Dham Has No Phone Number. Beware of Scams.",
+    "Kainchi Dham May Limit Daily Visitors",
+    "Why Young Indians Are Flocking to Neem Karoli Baba",
+    "The Film About Neem Karoli Baba That Grew to 2,000 Screens",
+    "What Is Inside Neem Karoli Baba's Temple at Kainchi",
+    "From an Ashram to 3 Million People Seeing Again"
+  ]
 }

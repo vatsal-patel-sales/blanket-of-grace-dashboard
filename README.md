@@ -38,3 +38,7 @@ Then open http://localhost:8000.
 - Watch hours, revenue, impressions, click-through rate and where subscribers came from are not public; they're in YouTube Studio.
 - YouTube rounds subscriber counts above 1,000 (for example 1,234 shows as 1,230).
 - Shorts views "last 90 days" is worked out from public view counts; YouTube's own count for YPP (Studio > Earn) can be lower.
+
+## Instant Refresh and API quota
+- The site shows how many YouTube API units it used today against the 10,000 a day limit (our own count, saved in `data/quota.json`).
+- For live numbers on one press of **Refresh data**, set up the free helper in `worker/README.md`. The API key stays in its secret storage, never in the page or this repo.

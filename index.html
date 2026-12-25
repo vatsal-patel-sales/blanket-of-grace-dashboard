@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
 <header class="bar">
@@ -18,8 +18,9 @@
     <span class="brand-name" id="brand">Blanket of Grace</span>
   </a>
   <nav class="links">
-    <a href="#growth">Growth</a><a href="#ypp">Monetization</a><a href="#ideas">Next videos</a>
-    <a href="#subs">Subscribers</a><a href="#videos">Videos</a>
+    <a href="#growth">Growth</a><a href="#ypp">Monetization</a><a href="#quota">API quota</a>
+    <a href="#ideas">Next videos</a>
+    <a href="#subs">Subscribers</a><a href="#videos">Videos</a><a href="maharajji.html">Maharaj-ji</a>
   </nav>
   <span class="live"><i></i><span id="updated">Loading…</span></span>
   <button id="refresh" class="refresh" type="button" title="Load the newest numbers">
@@ -41,6 +42,21 @@
 <div id="banner" class="banner" hidden></div>
 
 <main>
+  <section id="watch" class="watch" hidden>
+    <div class="sec-head"><h2>Watch next</h2><p class="muted">Start here: the channel's strongest Short and the full documentary.</p></div>
+    <div class="watch-grid">
+      <div class="card player short-player"><div class="frame tall" id="w-short"></div><div class="cap" id="w-short-cap"></div></div>
+      <div class="card player"><div class="frame" id="w-long"></div><div class="cap" id="w-long-cap"></div></div>
+      <div class="card goal" id="goal"></div>
+    </div>
+  </section>
+
+  <section id="soon" hidden>
+    <div class="sec-head"><h2>Coming soon</h2><p class="muted" id="soon-note"></p></div>
+    <div class="promise" id="promise"></div>
+    <div class="soon-strip" id="soon-list"></div>
+  </section>
+
   <section id="growth">
     <div class="sec-head"><h2>Growth</h2><p class="muted">Each point is one automatic update, every 3 hours.</p></div>
     <div class="grid2">
@@ -52,6 +68,11 @@
   <section id="ypp">
     <div class="sec-head"><h2>Road to monetization</h2><p class="muted" id="ypp-note"></p></div>
     <div class="grid2" id="ypp-grid"></div>
+  </section>
+
+  <section id="quota" hidden>
+    <div class="sec-head"><h2>YouTube API quota today</h2><p class="muted" id="quota-note"></p></div>
+    <div class="grid2" id="quota-grid"></div>
   </section>
 
   <section id="ideas">
@@ -101,6 +122,6 @@
   <p>Numbers come from the public YouTube Data API and refresh every 3 hours. YouTube rounds subscriber counts above 1,000.
   Watch hours, revenue and where subscribers came from are only in YouTube Studio.</p>
 </footer>
-<script src="assets/app.js?v=4"></script>
+<script src="assets/app.js?v=6"></script>
 </body>
 </html>
