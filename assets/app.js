@@ -1,5 +1,6 @@
-// Channel dashboard: reads data/*.json (written by scripts/update.py) and draws the page.
-(function () {
+// Blanket of Grace dashboard: reads data/*.json (written by scripts/update.py) and draws the page.
+// No keys or secrets live here: the page only reads the public numbers saved in data/.
+{
   "use strict";
   const DATA = new URLSearchParams(location.search).get("data") || "data";
   const $ = (s) => document.querySelector(s);
@@ -10,12 +11,22 @@
     if (n == null) return "–";
     if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M";
     if (n >= 1e4) return Math.round(n / 1e3) + "K";
-    return num(n);
+    return num(Math.round(n));
   };
-  const delta = (d, label) => d == null ? `<span>${label}: not enough history yet</span>`
-    : `<span class="${d > 0 ? "up" : d < 0 ? "down" : ""}">${d > 0 ? "+" : ""}${num(d)}</span> ${label}`;
-  const when = (iso) => iso ? new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : "–";
   const day = (iso) => iso ? new Date(iso).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "–";
+  const ago = (iso) => {
+    if (!iso) return "–";
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 2) return "just now";
+    if (m < 60) return m + " min ago";
+    const h = Math.round(m / 60);
+    if (h < 24) return h + " h ago";
+    return Math.round(h / 24) + " days ago";
+  };
+  const safeImg = (u) => (/^https:\/\/[a-z0-9.-]+\.(ytimg|ggpht|googleusercontent)\.com\//i.test(u || "") ? u : "");
+  const KIND = { double_down: "Build on a hit", topic: "Topic that works", packaging: "Title style",
+    viewer_question: "Viewer question", repackage: "Refresh an old video", rhythm: "Upload rhythm", funnel: "Shorts to long" };
+  const rate = (v) => (v.gain_7d_known && v.age_days > 7 ? v.gain_7d / 7 : v.views_per_day);
 
   async function get(name) {
     try {
@@ -23,177 +34,240 @@
       return r.ok ? await r.json() : null;
     } catch (e) { return null; }
   }
-
   function banner(html) { const b = $("#banner"); b.innerHTML = html; b.hidden = false; }
 
-  function lineChart(el, pts, label) {
-    const box = $(el);
-    const ok = pts.filter((p) => p.y != null);
-    if (ok.length < 2) {
-      box.innerHTML = `<div class="empty">The line starts after the second update.${ok.length ? ` Now: ${num(ok[0].y)} ${label}.` : ""}</div>`;
-      return;
-    }
-    const W = 600, H = 170, L = 44, R = 10, T = 10, B = 24;
-    const xs = ok.map((p) => p.x), ys = ok.map((p) => p.y);
-    const x0 = Math.min(...xs), x1 = Math.max(...xs);
-    let y0 = Math.min(...ys), y1 = Math.max(...ys);
-    if (y0 === y1) { y0 -= 1; y1 += 1; }
-    const X = (x) => L + ((x - x0) / (x1 - x0 || 1)) * (W - L - R);
-    const Y = (y) => T + (1 - (y - y0) / (y1 - y0)) * (H - T - B);
-    const d = ok.map((p, i) => `${i ? "L" : "M"}${X(p.x).toFixed(1)},${Y(p.y).toFixed(1)}`).join("");
-    const area = d + `L${X(x1)},${H - B}L${X(x0)},${H - B}Z`;
-    const ticks = [y0, (y0 + y1) / 2, y1].map((v) =>
-      `<text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".6">${short(Math.round(v))}</text>
-       <line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".1"/>`).join("");
-    const last = ok[ok.length - 1];
-    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(label)} over time">
-      ${ticks}
-      <path d="${area}" fill="var(--accent)" opacity=".12"/>
-      <path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2.2" vector-effect="non-scaling-stroke"/>
-      <circle cx="${X(last.x)}" cy="${Y(last.y)}" r="3.5" fill="var(--accent)"/>
-      <text x="${L}" y="${H - 6}" font-size="11" fill="currentColor" opacity=".6">${day(new Date(x0).toISOString())}</text>
-      <text x="${W - R}" y="${H - 6}" text-anchor="end" font-size="11" fill="currentColor" opacity=".6">${day(new Date(x1).toISOString())}</text>
-    </svg>`;
+  // Decorative lotus-and-rays pattern for the hero, drawn once.
+  function mandala() {
+    const g = [];
+    for (let i = 0; i < 16; i++) g.push(`<ellipse rx="10" ry="34" cy="-44" transform="rotate(${i * 22.5})"/>`);
+    for (let i = 0; i < 8; i++) g.push(`<ellipse rx="7" ry="20" cy="-22" transform="rotate(${i * 45 + 22.5})"/>`);
+    for (let i = 0; i < 48; i++) g.push(`<line y1="-82" y2="-94" transform="rotate(${i * 7.5})"/>`);
+    $(".mandala").innerHTML = `<g fill="none" stroke="currentColor" stroke-width=".7">
+      <circle r="96"/><circle r="80"/><circle r="12"/><circle r="4" fill="currentColor"/>${g.join("")}</g>`;
   }
 
+  const charts = [];
+  function lineChart(sel, pts, label) {
+    const box = $(sel);
+    const ok = pts.filter((p) => p.y != null && !isNaN(p.x));
+    const draw = () => {
+      if (ok.length < 2) {
+        box.innerHTML = `<div class="empty">The line starts after the second update.${ok.length ? `<br>Now: ${num(ok[0].y)} ${esc(label)}.` : ""}</div>`;
+        return;
+      }
+      const W = Math.max(box.clientWidth, 260), H = box.clientHeight || 210, L = 46, R = 12, T = 14, B = 26;
+      const xs = ok.map((p) => p.x), ys = ok.map((p) => p.y);
+      const x0 = Math.min(...xs), x1 = Math.max(...xs);
+      let y0 = Math.min(...ys), y1 = Math.max(...ys);
+      if (y0 === y1) { y0 = Math.max(0, y0 - 1); y1 += 1; }
+      const pad = (y1 - y0) * 0.08; y0 = Math.max(0, y0 - pad); y1 += pad;
+      const X = (x) => L + ((x - x0) / (x1 - x0 || 1)) * (W - L - R);
+      const Y = (y) => T + (1 - (y - y0) / (y1 - y0)) * (H - T - B);
+      const d = ok.map((p, i) => `${i ? "L" : "M"}${X(p.x).toFixed(1)},${Y(p.y).toFixed(1)}`).join("");
+      const id = sel.slice(1) + "g";
+      const ticks = [y0, (y0 + y1) / 2, y1].map((v) =>
+        `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".08"/>
+         <text class="ax" x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${short(v)}</text>`).join("");
+      const last = ok[ok.length - 1];
+      box.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="${esc(label)} over time">
+        <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="var(--gold)" stop-opacity=".45"/><stop offset="1" stop-color="var(--gold)" stop-opacity="0"/></linearGradient></defs>
+        ${ticks}
+        <path d="${d}L${X(x1)},${H - B}L${X(x0)},${H - B}Z" fill="url(#${id})"/>
+        <path d="${d}" fill="none" stroke="var(--gold)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="${X(last.x)}" cy="${Y(last.y)}" r="5" fill="var(--gold2)" stroke="var(--panel)" stroke-width="2"/>
+        <text class="ax" x="${L}" y="${H - 6}">${day(new Date(x0).toISOString())}</text>
+        <text class="ax" x="${W - R}" y="${H - 6}" text-anchor="end">${day(new Date(x1).toISOString())}</text>
+        <line class="hov" y1="${T}" y2="${H - B}" stroke="var(--gold2)" opacity="0"/>
+      </svg><div class="ctip" hidden></div>`;
+      const svg = box.querySelector("svg"), tip = box.querySelector(".ctip"), hov = box.querySelector(".hov");
+      svg.addEventListener("pointermove", (e) => {
+        const r = svg.getBoundingClientRect(), mx = e.clientX - r.left;
+        let best = ok[0];
+        for (const p of ok) if (Math.abs(X(p.x) - mx) < Math.abs(X(best.x) - mx)) best = p;
+        hov.setAttribute("x1", X(best.x)); hov.setAttribute("x2", X(best.x)); hov.setAttribute("opacity", ".5");
+        tip.hidden = false; tip.style.left = X(best.x) + "px"; tip.style.top = Y(best.y) + "px";
+        tip.textContent = `${num(best.y)} ${label} · ${new Date(best.x).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}`;
+      });
+      svg.addEventListener("pointerleave", () => { tip.hidden = true; hov.setAttribute("opacity", "0"); });
+    };
+    draw();
+    const ro = new ResizeObserver(draw); ro.observe(box); charts.push(ro);
+  }
+
+  function ringSvg(pct, label) {
+    const r = 26, c = 2 * Math.PI * r, p = Math.max(0, Math.min(100, pct || 0));
+    const shown = p >= 100 ? "✓" : p >= 10 ? Math.round(p) + "%" : p > 0 && p < 1 ? "<1%" : Math.round(p) + "%";
+    return `<svg viewBox="0 0 64 64" role="img" aria-label="${esc(label)}">
+      <circle cx="32" cy="32" r="${r}" fill="none" stroke="var(--line)" stroke-width="7"/>
+      <circle cx="32" cy="32" r="${r}" fill="none" stroke="${p >= 100 ? "var(--good)" : "var(--gold)"}" stroke-width="7" stroke-linecap="round"
+        stroke-dasharray="${(c * Math.max(p, 1.5) / 100).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 32 32)"/>
+      <text x="32" y="37" text-anchor="middle">${shown}</text></svg>`;
+  }
   function req(label, cur, goal, src) {
     if (!goal) return "";
-    const known = cur != null;
-    const pct = known ? Math.min(100, (cur / goal) * 100) : 0;
-    const done = known && cur >= goal;
-    return `<div class="req"><div class="row"><span>${esc(label)}</span>
-      <span>${known ? `<b>${num(cur)}</b> / ${num(goal)}${done ? " ✓" : ` · ${pct > 0 && pct < 0.01 ? "under 0.01" : pct < 1 ? pct.toFixed(2) : Math.round(pct)}%`}` : `? / ${num(goal)}`}</span></div>
-      <div class="bar${done ? " done" : ""}"><i style="width:${pct}%"></i></div>
-      ${src ? `<div class="src">${src}</div>` : ""}</div>`;
+    const known = cur != null, pct = known ? Math.min(100, (cur / goal) * 100) : 0, done = known && cur >= goal;
+    const p = !known ? "" : done ? " ✓" : ` · ${pct > 0 && pct < 0.01 ? "under 0.01" : pct < 1 ? pct.toFixed(2) : Math.round(pct)}%`;
+    return `<div class="req"><div class="row"><span>${esc(label)}</span><span>${known ? `<b>${num(cur)}</b> / ${num(goal)}${p}` : `– / ${num(goal)}`}</span></div>
+      <div class="bar-t${done ? " done" : ""}"><i style="width:${pct}%"></i></div>${src ? `<div class="src">${src}</div>` : ""}</div>`;
   }
-
   function renderYpp(L) {
-    const y = L.ypp, th = y.thresholds || {}, st = y.studio || {};
-    const sv = y.shorts_views_90_days || {};
-    const studioSrc = st.as_of ? `From YouTube Studio, ${esc(st.as_of)} (typed into config.json)` :
-      "Only YouTube Studio has this. Type it into config.json (studio_numbers) to show it here.";
+    const y = L.ypp, th = y.thresholds || {}, st = y.studio || {}, sv = y.shorts_views_90_days || {};
+    const studioSrc = st.as_of ? `From YouTube Studio, ${esc(st.as_of)}` : "Only YouTube Studio has this. Add it to config.json to show it here.";
     const svCur = st.shorts_views_90_days != null ? st.shorts_views_90_days : sv.value;
-    const svSrc = st.shorts_views_90_days != null ? studioSrc :
-      sv.method === "history" ? "Public view counts over the last 90 days. YouTube's own count (Studio > Earn) can be lower."
-        : "At least this many: views on Shorts posted in the last 90 days. Studio > Earn has the official number.";
-    const tier = (name, t, extra) => `<div class="card"><h3>${name}</h3>
-      ${req("Subscribers", y.subscribers, t.subscribers, "")}
-      ${extra}
+    const svSrc = st.shorts_views_90_days != null ? studioSrc : sv.method === "history"
+      ? "From public view counts over 90 days. Studio > Earn has YouTube's own count." : "At least this many, from Shorts posted in the last 90 days. Studio > Earn has YouTube's own count.";
+    const ring = (label, cur, goal) => goal ? `<div class="ring">${ringSvg(cur == null ? 0 : (cur / goal) * 100, label)}
+      <div><b>${num(cur)} <small class="muted">/ ${short(goal)}</small></b><span>${esc(label)}</span></div></div>` : "";
+    const tier = (name, sub, t, rings) => `<div class="card tier"><h3>${name}</h3><div class="sub">${sub}</div>
+      <div class="rings">${rings}</div>
       ${req("Watch hours, last 12 months", st.watch_hours_12_months, t.watch_hours_12_months, studioSrc)}
       <div class="or">or</div>
       ${req("Shorts views, last 90 days", svCur, t.shorts_views_90_days, svSrc)}</div>`;
+    const e = th.early, f = th.full;
     $("#ypp-grid").innerHTML =
-      (th.early ? tier("Early tier (fan funding: memberships, Super Thanks)", th.early,
-        req("Public uploads, last 90 days", y.uploads_90_days, th.early.uploads_90_days, "")) : "") +
-      (th.full ? tier("Full tier (ad revenue)", th.full, "") : "");
-    $("#ypp-note").innerHTML = `You need the subscribers and uploads, plus <b>either</b> the watch hours <b>or</b> the Shorts views. ` +
-      `Thresholds from YouTube Help (support.google.com/youtube/answer/13429240); check there if YouTube changes them.`;
+      (e ? tier("Early tier", "Memberships, Super Thanks and other fan funding", e,
+        ring("Subscribers", y.subscribers, e.subscribers) + ring("Uploads in 90 days", y.uploads_90_days, e.uploads_90_days)) : "") +
+      (f ? tier("Full tier", "Ad revenue on your videos", f,
+        ring("Subscribers", y.subscribers, f.subscribers) + ring("Shorts views in 90 days", svCur, f.shorts_views_90_days)) : "");
+    $("#ypp-note").textContent = "Each tier needs the subscribers, plus either the watch hours or the Shorts views. Thresholds from YouTube Help.";
   }
 
-  const KIND = { double_down: "Build on a hit", topic: "Topic that works", packaging: "Title style",
-    viewer_question: "Viewer question", repackage: "Refresh an old video", rhythm: "Upload rhythm", funnel: "Shorts to long" };
+  function ideaChips(i, v) {
+    return `<div class="chips"><span class="chip">${esc(i.format)}</span><span class="chip">${esc(KIND[i.kind] || i.kind)}</span>
+      ${i.already_planned ? `<span class="chip plan">Already in your plan</span>` : ""}
+      ${v ? `<a class="chip" href="https://youtu.be/${encodeURIComponent(v.id)}" target="_blank" rel="noopener">Watch the video</a>` : ""}</div>`;
+  }
   function renderIdeas(I, L) {
     $("#ideas-note").textContent = I.note || "Ranked by how strongly your own numbers back each one.";
     const byId = Object.fromEntries((L.videos || []).map((v) => [v.id, v]));
-    $("#idea-list").innerHTML = (I.ideas || []).slice(0, 8).map((i) => {
-      const v = i.based_on && byId[i.based_on];
-      return `<div class="idea"><div class="score" title="Score out of 100">${i.score}</div><div>
-        <h4>${esc(i.title)}</h4>
-        <div class="chips"><span class="chip">${esc(i.format)}</span><span class="chip">${esc(KIND[i.kind] || i.kind)}</span>
-        ${i.already_planned ? `<span class="chip plan">In your plan: ${esc(i.already_planned)}</span>` : ""}
-        ${v ? `<a class="chip" href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">watch the video</a>` : ""}</div>
-        <p>${esc(i.why)}</p></div></div>`;
-    }).join("") || `<p class="muted">No ideas yet. They appear once videos have views.</p>`;
+    const all = (I.ideas || []).slice(0, 8);
+    if (!all.length) { $("#idea-list").innerHTML = `<p class="muted">Ideas appear once videos have views.</p>`; return; }
+    const [top, ...rest] = all;
+    const r = 44, c = 2 * Math.PI * r;
+    $("#idea-top").innerHTML = `<div class="featured">
+      <svg class="score-ring" viewBox="0 0 104 104" role="img" aria-label="Score ${top.score} of 100">
+        <circle cx="52" cy="52" r="${r}" fill="none" stroke="var(--line)" stroke-width="8"/>
+        <circle cx="52" cy="52" r="${r}" fill="none" stroke="var(--gold)" stroke-width="8" stroke-linecap="round"
+          stroke-dasharray="${(c * top.score / 100).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 52 52)"/>
+        <text x="52" y="60" text-anchor="middle" font-size="28">${top.score}</text></svg>
+      <div><div class="tag-top">Top pick for your next video</div><h4>${esc(top.title)}</h4>${ideaChips(top, top.based_on && byId[top.based_on])}
+      <p>${esc(top.why)}</p></div></div>`;
+    $("#idea-list").innerHTML = rest.map((i) => `<div class="card idea"><div class="score" title="Score out of 100">${i.score}</div><div>
+      <h4>${esc(i.title)}</h4>${ideaChips(i, i.based_on && byId[i.based_on])}<p>${esc(i.why)}</p></div></div>`).join("");
   }
 
   function renderSubs(I) {
-    const S = I.subscribers;
+    const S = I && I.subscribers;
     if (!S) return;
     $("#subs-note").textContent = S.subs_per_1000_views != null
-      ? `You get about ${num(S.subs_per_1000_views)} subscribers per 1,000 views. Which video brought each subscriber is in Studio > Analytics > Audience.`
-      : "";
-    $("#sub-tips").innerHTML = S.tips.slice(0, 6).map((t) => `<div class="card tip"><h4>${esc(t.title)}</h4><p>${esc(t.why)}</p>
+      ? `About ${num(S.subs_per_1000_views)} subscribers per 1,000 views right now.` : "";
+    $("#sub-tips").innerHTML = S.tips.slice(0, 6).map((t) => `<div class="card tipc"><h4>${esc(t.title)}</h4><p>${esc(t.why)}</p>
       <ul>${t.how.map((h) => `<li>${esc(h)}</li>`).join("")}</ul></div>`).join("");
   }
 
+  function thumb(v) {
+    const u = safeImg(v.thumb);
+    return u ? `<img src="${esc(u)}" alt="" loading="lazy">` : `<span class="noimg"></span>`;
+  }
   function renderWorking(L) {
-    const vs = (L.videos || []).filter((v) => v.views > 0);
-    const rate = (v) => v.gain_7d_known && v.age_days > 7 ? v.gain_7d / 7 : v.views_per_day;
-    $("#top5").innerHTML = vs.sort((a, b) => rate(b) - rate(a)).slice(0, 5).map((v) =>
-      `<li><a href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a>
-       ${v.is_short ? '<span class="tag">Short</span>' : ""}<br><span class="n">${num(rate(v))} views a day · ${num(v.views)} total</span></li>`).join("")
-      || '<li class="muted">No views yet.</li>';
-    const f = L.formats;
-    const row = (name, s) => `<tr><td>${name}</td><td>${s.count}</td><td>${num(s.views)}</td><td>${num(s.avg_views)}</td>
-      <td>${num(s.median_views_per_day)}</td><td>${s.like_rate == null ? "–" : (s.like_rate * 100).toFixed(1) + "%"}</td></tr>`;
-    $("#formats").innerHTML = `<table class="ftable"><tr><th></th><th>Videos</th><th>Views</th><th>Avg</th><th>Usual/day</th><th>Likes per view</th></tr>
-      ${row("Shorts", f.shorts)}${row("Long videos", f.long)}</table>`;
+    const vs = (L.videos || []).filter((v) => v.views > 0).sort((a, b) => rate(b) - rate(a)).slice(0, 5);
+    const max = Math.max(1, ...vs.map(rate));
+    $("#top5").innerHTML = vs.map((v) => `<li>${thumb(v)}<div>
+      <a class="t" href="https://youtu.be/${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a>
+      <span class="n">${v.is_short ? "Short" : "Long video"} · ${num(rate(v))} views a day · ${num(v.views)} total</span>
+      <div class="meter"><i style="width:${(rate(v) / max) * 100}%"></i></div></div></li>`).join("") || `<li class="muted">No views yet.</li>`;
+    const f = L.formats, tot = Math.max(1, f.shorts.views + f.long.views), sp = (f.shorts.views / tot) * 100;
+    const block = (name, s) => `<div class="fmt"><div class="name">${name}</div><div class="nums">
+      <div><b>${num(s.count)}</b><span>videos</span></div><div><b>${short(s.views)}</b><span>views</span></div>
+      <div><b>${num(s.avg_views)}</b><span>avg per video</span></div></div></div>`;
+    $("#formats").innerHTML = `<div><div class="share"><i style="width:${sp}%;background:var(--gold)"></i><i style="width:${100 - sp}%;background:var(--rose)"></i></div>
+      <div class="share-l"><span>Shorts ${Math.round(sp)}% of views</span><span>Long ${Math.round(100 - sp)}%</span></div></div>
+      ${block("Shorts", f.shorts)}${block("Long videos", f.long)}`;
   }
 
-  let sortKey = "published", sortDir = -1, filt = "all";
+  let sortKey = "views", sortDir = -1, filt = "all", q = "";
   function renderTable(L) {
     let vs = (L.videos || []).slice();
     if (filt !== "all") vs = vs.filter((v) => (filt === "short") === v.is_short);
+    if (q) vs = vs.filter((v) => v.title.toLowerCase().includes(q));
     vs.sort((a, b) => {
       const x = a[sortKey], y = b[sortKey];
       if (typeof x === "string") return sortDir * x.localeCompare(y);
       return sortDir * ((x == null ? -1 : x) - (y == null ? -1 : y));
     });
+    document.querySelectorAll("#vtable th").forEach((th) => th.classList.toggle("sorted", th.dataset.k === sortKey));
     $("#vtable tbody").innerHTML = vs.map((v) => `<tr>
-      <td><div class="vid">${v.thumb ? `<img src="${esc(v.thumb)}" alt="" loading="lazy">` : "<img alt=''>"}
-        <a href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a>${v.is_short ? '<span class="tag">Short</span>' : ""}</div></td>
+      <td><div class="vid">${thumb(v)}<span><a href="https://youtu.be/${encodeURIComponent(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a>${v.is_short ? '<span class="tag">Short</span>' : ""}</span></div></td>
       <td class="num">${day(v.published)}</td><td class="num">${num(v.views)}</td>
       <td class="num">${v.gain_7d == null ? "–" : "+" + num(v.gain_7d)}</td><td class="num">${num(v.views_per_day)}</td>
-      <td class="num">${num(v.likes)}</td><td class="num">${num(v.comments)}</td></tr>`).join("");
+      <td class="num">${num(v.likes)}</td><td class="num">${num(v.comments)}</td></tr>`).join("")
+      || `<tr><td colspan="7" class="muted">No videos match.</td></tr>`;
   }
 
   async function main() {
-    const [status, L, I, H, cfg] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"),
-      get("history.json"), fetch("config.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))]);
-    if (cfg.site_title) { document.title = cfg.site_title; $("#title").textContent = cfg.site_title; }
-    if (status && !status.ok) banner(status.at ? `<b>Last update didn't work</b> (${esc(when(status.at))}): ${esc(status.message)}` : esc(status.message));
+    mandala();
+    const [status, L, I, H] = await Promise.all([get("status.json"), get("latest.json"), get("ideas.json"), get("history.json")]);
+    if (status && !status.ok) banner(status.at ? `<b>The last update didn't work</b> (${esc(ago(status.at))}): ${esc(status.message)}` : esc(status.message));
     if (status && status.sample) banner(`<b>Sample data.</b> ${esc(status.message)}`);
     if (!L) {
       $("#updated").textContent = "No data yet";
+      $("#headline").textContent = "Waiting for the first update";
       if (!status) banner("No data yet. Follow SETUP.md, then run the <b>Update channel stats</b> workflow once.");
       return;
     }
-    const c = L.channel;
-    $("#title").textContent = c.title + " · Dashboard";
-    document.title = c.title + " · Dashboard";
-    const h = $("#handle"); h.textContent = c.handle || "YouTube"; h.href = c.handle ? `https://www.youtube.com/${c.handle}` : `https://www.youtube.com/channel/${c.id}`;
-    $("#updated").textContent = "Updated " + when(L.generated_at);
-    const av = $("#avatar");
-    if (c.avatar && /^https:\/\//.test(c.avatar)) av.style.backgroundImage = `url("${c.avatar}")`; else av.textContent = (c.title || "?").slice(0, 1);
+    const c = L.channel, g = L.gains, f = L.formats;
+    document.title = `${c.title} · Channel Dashboard`;
+    $("#brand").textContent = c.title;
+    $("#updated").textContent = "Updated " + ago(L.generated_at);
+    $("#updated").title = new Date(L.generated_at).toLocaleString();
+    const av = $("#avatar"), au = safeImg(c.avatar);
+    if (au) av.style.backgroundImage = `url("${au}")`; else av.textContent = (c.title || "?").slice(0, 1);
 
-    const g = L.gains, shorts = L.formats.shorts, longs = L.formats.long;
+    const best = (L.videos || []).filter((v) => v.views > 0).sort((a, b) => rate(b) - rate(a))[0];
+    $("#kicker").innerHTML = `<a href="https://www.youtube.com/${encodeURIComponent(c.handle || "")}" target="_blank" rel="noopener">${esc(c.handle || c.title)}</a> · Channel dashboard`;
+    $("#headline").textContent = best ? `“${best.title}” is your strongest video right now` : `${c.title} is just getting started`;
+    $("#lede").textContent = best
+      ? `It's getting about ${num(rate(best))} views a day. Across ${num(f.shorts.count + f.long.count)} videos the channel has ${num(c.views)} views and ${num(c.subscribers)} subscribers.`
+      : `Across ${num(f.shorts.count + f.long.count)} videos the channel has ${num(c.views)} views and ${num(c.subscribers)} subscribers.`;
+
+    const dl = (d, label) => d == null ? `${label}: not enough history yet` : `<span class="${d > 0 ? "up" : d < 0 ? "down" : ""}">${d > 0 ? "+" : ""}${num(d)}</span> ${label}`;
     const lastUp = L.last_upload ? Math.floor((Date.now() - new Date(L.last_upload)) / 864e5) : null;
-    $("#tiles").innerHTML = [
-      ["Subscribers", c.subscribers == null ? "Hidden" : num(c.subscribers), `${delta(g.subscribers["24h"], "in 24 h")} · ${delta(g.subscribers["7d"], "in 7 days")}`],
-      ["Total views", num(c.views), `${delta(g.views["24h"], "in 24 h")} · ${delta(g.views["7d"], "in 7 days")}`],
-      ["Public videos", num(shorts.count + longs.count), `${shorts.count} Shorts · ${longs.count} long`],
+    $("#stats").innerHTML = [
+      ["Subscribers", c.subscribers == null ? "Hidden" : num(c.subscribers), `${dl(g.subscribers["24h"], "in 24 h")}<br>${dl(g.subscribers["7d"], "in 7 days")}`],
+      ["Total views", num(c.views), `${dl(g.views["24h"], "in 24 h")}<br>${dl(g.views["7d"], "in 7 days")}`],
+      ["Public videos", num(f.shorts.count + f.long.count), `${f.shorts.count} Shorts · ${f.long.count} long`],
       ["Last upload", lastUp == null ? "–" : lastUp === 0 ? "Today" : `${lastUp} day${lastUp === 1 ? "" : "s"} ago`, `${L.ypp.uploads_90_days} uploads in the last 90 days`],
-    ].map(([l, v, d]) => `<div class="tile"><div class="label">${l}</div><div class="value">${v}</div><div class="delta">${d}</div></div>`).join("");
+    ].map(([l, v, d]) => `<div class="stat"><div class="label">${l}</div><div class="value">${v}</div><div class="delta">${d}</div></div>`).join("");
 
     const pts = (H && H.channel) || [];
+    $("#subs-now").textContent = num(c.subscribers) + " now";
+    $("#views-now").textContent = num(c.views) + " now";
     lineChart("#chart-subs", pts.map((p) => ({ x: Date.parse(p.t), y: p.subs })), "subscribers");
     lineChart("#chart-views", pts.map((p) => ({ x: Date.parse(p.t), y: p.views })), "views");
     renderYpp(L);
     if (I) { renderIdeas(I, L); renderSubs(I); }
     renderWorking(L);
+    $("#vcount").textContent = `${num(L.videos.length)} videos · click a column to sort`;
     renderTable(L);
-    document.querySelectorAll("#vtable th").forEach((th) => th.addEventListener("click", () => {
-      const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderTable(L);
-    }));
+    document.querySelectorAll("#vtable th").forEach((th) => {
+      th.tabIndex = 0;
+      const go = () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === "title" ? 1 : -1); sortKey = k; renderTable(L); };
+      th.addEventListener("click", go);
+      th.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    });
     document.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
       document.querySelectorAll(".filters button").forEach((x) => x.classList.toggle("on", x === b));
       filt = b.dataset.f; renderTable(L);
     }));
-    const qs = (L.comments || []).filter((q) => q.text.includes("?")).slice(0, 8);
+    $("#search").addEventListener("input", (e) => { q = e.target.value.trim().toLowerCase(); renderTable(L); });
+
+    const qs = (L.comments || []).filter((x) => (x.text || "").trim().length > 3).sort((a, b) => b.likes - a.likes).slice(0, 6);
     if (qs.length) {
       $("#questions").hidden = false;
-      $("#qlist").innerHTML = qs.map((q) => `<div class="q">${esc(q.text)}<div class="on">on “${esc(q.video_title)}”${q.likes ? ` · ${q.likes} likes` : ""}</div></div>`).join("");
+      $("#qlist").innerHTML = qs.map((x) => `<div class="card quote">“${esc(x.text.trim())}”
+        <small>on ${esc(x.video_title)}${x.likes ? ` · ${x.likes} like${x.likes === 1 ? "" : "s"}` : ""}</small></div>`).join("");
     }
   }
   main();
-})();
+}
