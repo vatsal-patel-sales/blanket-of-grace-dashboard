@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:56:56Z",
+ "generated_at": "2026-12-25T06:11:43Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 2,
-  "views": 522,
+  "views": 588,
   "video_count": 43,
   "views_reported": 52
  },
@@ -29,11 +29,11 @@
  "formats": {
   "shorts": {
    "count": 40,
-   "views": 513,
-   "avg_views": 12.8,
+   "views": 579,
+   "avg_views": 14.5,
    "median_views_per_day": 1.0,
-   "likes": 26,
-   "like_rate": 0.0507
+   "likes": 27,
+   "like_rate": 0.0466
   },
   "long": {
    "count": 3,
@@ -48,7 +48,7 @@
   "subscribers": 2,
   "uploads_90_days": 43,
   "shorts_views_90_days": {
-   "value": 513,
+   "value": 579,
    "method": "lower_bound"
   },
   "studio": {
@@ -448,7 +448,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/a9yhCzJMC3w/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.07,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -465,7 +465,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/kqBMf2OauNM/mqdefault.jpg",
-   "age_days": 0.06,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -482,7 +482,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/2lQPrq41LIw/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -499,7 +499,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/q5KAutmvsVY/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -516,7 +516,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/qCN3-CQdoyk/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -533,7 +533,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/mP4tL7krTho/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -550,7 +550,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/vvLrNDP985g/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -567,7 +567,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/ydzLWvbFdkQ/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -584,7 +584,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/F_dtBalKjW0/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -601,7 +601,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/UvxBN123kNQ/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -618,7 +618,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/w_NhO0A-lGw/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -635,7 +635,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/n3wPLlqtWNw/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -652,7 +652,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/zbwrsq4kb3k/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 1.0,
    "gain_24h": null,
    "gain_7d": 1,
@@ -669,7 +669,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/3fLq3iN_RWg/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -686,7 +686,7 @@
    "comments": 0,
    "tags": [],
    "thumb": "https://i.ytimg.com/vi/hc0jdaBidwY/mqdefault.jpg",
-   "age_days": 0.07,
+   "age_days": 0.08,
    "views_per_day": 3.0,
    "gain_24h": null,
    "gain_7d": 3,
@@ -710,7 +710,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/aZto6jKIaj0/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -734,7 +734,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/dg8ydzlvQ4w/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -758,7 +758,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/yv7UW-XuJvU/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -770,7 +770,7 @@
    "published": "2026-12-25T03:16:32Z",
    "duration_s": 40,
    "is_short": true,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -782,10 +782,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/t0NNzoL_32U/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 0.0,
+   "age_days": 0.12,
+   "views_per_day": 2.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 2,
    "gain_7d_known": true
   },
   {
@@ -806,7 +806,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/yYxx9UR1zfE/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -830,7 +830,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/qSqvonKtk8M/mqdefault.jpg",
-   "age_days": 0.11,
+   "age_days": 0.12,
    "views_per_day": 27.0,
    "gain_24h": null,
    "gain_7d": 27,
@@ -842,7 +842,7 @@
    "published": "2026-12-25T03:16:20Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 220,
+   "views": 257,
    "likes": 7,
    "comments": 0,
    "tags": [
@@ -854,10 +854,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 220.0,
+   "age_days": 0.12,
+   "views_per_day": 257.0,
    "gain_24h": null,
-   "gain_7d": 220,
+   "gain_7d": 257,
    "gain_7d_known": true
   },
   {
@@ -866,8 +866,8 @@
    "published": "2026-12-25T03:16:17Z",
    "duration_s": 34,
    "is_short": true,
-   "views": 50,
-   "likes": 4,
+   "views": 62,
+   "likes": 5,
    "comments": 0,
    "tags": [
     "kainchi dham",
@@ -878,10 +878,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/IUw4Sk7LPeI/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 50.0,
+   "age_days": 0.12,
+   "views_per_day": 62.0,
    "gain_24h": null,
-   "gain_7d": 50,
+   "gain_7d": 62,
    "gain_7d_known": true
   },
   {
@@ -890,7 +890,7 @@
    "published": "2026-12-25T03:16:13Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 19,
+   "views": 22,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -902,10 +902,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/LUMbjjp3h7M/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 19.0,
+   "age_days": 0.12,
+   "views_per_day": 22.0,
    "gain_24h": null,
-   "gain_7d": 19,
+   "gain_7d": 22,
    "gain_7d_known": true
   },
   {
@@ -914,7 +914,7 @@
    "published": "2026-12-25T03:11:22Z",
    "duration_s": 35,
    "is_short": true,
-   "views": 33,
+   "views": 41,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -926,10 +926,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/xr54uEB4l_w/mqdefault.jpg",
-   "age_days": 0.11,
-   "views_per_day": 33.0,
+   "age_days": 0.13,
+   "views_per_day": 41.0,
    "gain_24h": null,
-   "gain_7d": 33,
+   "gain_7d": 41,
    "gain_7d_known": true
   },
   {
@@ -950,7 +950,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/5puzeNxUbqU/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 48.0,
    "gain_24h": null,
    "gain_7d": 48,
@@ -974,7 +974,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/mc2Jj9BDPXc/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 16.0,
    "gain_24h": null,
    "gain_7d": 16,
@@ -986,7 +986,7 @@
    "published": "2026-12-25T03:08:21Z",
    "duration_s": 45,
    "is_short": true,
-   "views": 17,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -998,10 +998,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/ehcsjrScXLg/mqdefault.jpg",
-   "age_days": 0.12,
-   "views_per_day": 17.0,
+   "age_days": 0.13,
+   "views_per_day": 21.0,
    "gain_24h": null,
-   "gain_7d": 17,
+   "gain_7d": 21,
    "gain_7d_known": true
   },
   {
@@ -1022,7 +1022,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 40.0,
    "gain_24h": null,
    "gain_7d": 40,
@@ -1046,7 +1046,7 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/OGv18pJs7ao/mqdefault.jpg",
-   "age_days": 0.12,
+   "age_days": 0.13,
    "views_per_day": 24.0,
    "gain_24h": null,
    "gain_7d": 24,
@@ -1072,7 +1072,7 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/E_jH2R-Du2M/mqdefault.jpg",
-   "age_days": 0.13,
+   "age_days": 0.14,
    "views_per_day": 4.0,
    "gain_24h": null,
    "gain_7d": 4,
@@ -1099,7 +1099,7 @@
     "documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/BrHnBDZqOfU/mqdefault.jpg",
-   "age_days": 0.13,
+   "age_days": 0.14,
    "views_per_day": 5.0,
    "gain_24h": null,
    "gain_7d": 5,
