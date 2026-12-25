@@ -53,8 +53,12 @@ class Client:
     def token(self):
         if not self._token:
             cid, secret, refresh = self._creds
-            r = _post(TOKEN_URL, {"client_id": cid, "client_secret": secret,
-                                       "refresh_token": refresh, "grant_type": "refresh_token"})
+            try:
+                r = _post(TOKEN_URL, {"client_id": cid, "client_secret": secret,
+                                           "refresh_token": refresh, "grant_type": "refresh_token"})
+            except AnalyticsError as e:
+                raise AnalyticsError(f"Google sign-in failed ({e}). Check that the client ID, client secret "
+                                     "and refresh token all come from the same OAuth client.") from None
             self._token = r.get("access_token")
             if not self._token:
                 raise AnalyticsError("Google sign-in didn't give an access token")
@@ -76,7 +80,8 @@ def fetch(client, today):
     """Returns the audience record saved as data/audience.json."""
     d = lambda days: (today - dt.timedelta(days=days)).isoformat()
     end = today.isoformat()
-    out = {"countries_90_days": [], "countries_lifetime": [], "errors": []}
+    client.token()  # sign in first: if Google says no, stop here with one clear error
+    out = {"errors": []}
 
     def safe(key, fn):
         try:

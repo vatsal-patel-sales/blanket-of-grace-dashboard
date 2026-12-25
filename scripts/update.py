@@ -498,7 +498,7 @@ def update_audience(data_dir, now, cfg):
     try:
         res = analytics.fetch(analytics.Client(*creds), now.date())
     except analytics.AnalyticsError as e:
-        res = {"errors": [str(e)]}
+        res = {"errors": [str(e)], "sign_in_failed": True}
     old = load_json(path, {}) or {}
     for k in ("countries_90_days", "countries_lifetime", "watch_hours_12_months", "shorts_views_90_days"):
         if k not in res and k in old:  # keep the last good numbers for anything that failed this time
