@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Channel Dashboard</title>
+<meta name="claude:search" content="A YouTube channel dashboard showing subscribers, views, charts over time, progress toward the YouTube Partner Program, ranked next-video ideas and tips for turning viewers into subscribers. Warm orange and cream design with stat tiles, progress bars and a sortable video table.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div id="avatar" class="avatar"></div>
+    <div>
+      <h1 id="title">Channel Dashboard</h1>
+      <div class="sub"><a id="handle" href="#" target="_blank" rel="noopener"></a> · <span id="updated">Loading…</span></div>
+    </div>
+  </div>
+  <nav>
+    <a href="#overview">Overview</a><a href="#ypp">Monetization</a><a href="#ideas">Next videos</a>
+    <a href="#subs">Get subscribers</a><a href="#videos">All videos</a>
+  </nav>
+</header>
+
+<div id="banner" class="banner" hidden></div>
+
+<main>
+  <section id="overview">
+    <div class="tiles" id="tiles"></div>
+    <div class="charts">
+      <div class="card"><h3>Subscribers over time</h3><div id="chart-subs" class="chart"></div></div>
+      <div class="card"><h3>Total views over time</h3><div id="chart-views" class="chart"></div></div>
+    </div>
+  </section>
+
+  <section id="ypp">
+    <h2>Road to monetization (YouTube Partner Program)</h2>
+    <p class="muted" id="ypp-note"></p>
+    <div class="ypp-grid" id="ypp-grid"></div>
+  </section>
+
+  <section id="ideas">
+    <h2>Next video ideas</h2>
+    <p class="muted" id="ideas-note"></p>
+    <div id="idea-list" class="ideas"></div>
+  </section>
+
+  <section id="working">
+    <h2>What's working right now</h2>
+    <div class="two">
+      <div class="card"><h3>Top 5 by views per day</h3><ol id="top5" class="top5"></ol></div>
+      <div class="card"><h3>Shorts vs long videos</h3><div id="formats"></div></div>
+    </div>
+  </section>
+
+  <section id="subs">
+    <h2>Turn viewers into subscribers</h2>
+    <p class="muted" id="subs-note"></p>
+    <div id="sub-tips" class="tips"></div>
+  </section>
+
+  <section id="videos">
+    <h2>All public videos</h2>
+    <div class="filters">
+      <button data-f="all" class="on">All</button><button data-f="short">Shorts</button><button data-f="long">Long videos</button>
+    </div>
+    <div class="table-wrap"><table id="vtable">
+      <thead><tr>
+        <th data-k="title">Video</th><th data-k="published">Posted</th><th data-k="views" class="num">Views</th>
+        <th data-k="gain_7d" class="num">+7 days</th><th data-k="views_per_day" class="num">Per day</th>
+        <th data-k="likes" class="num">Likes</th><th data-k="comments" class="num">Comments</th>
+      </tr></thead><tbody></tbody>
+    </table></div>
+  </section>
+
+  <section id="questions" hidden>
+    <h2>What viewers are asking</h2>
+    <div id="qlist"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Numbers come from the public YouTube Data API and update on a schedule. YouTube rounds subscriber counts above 1,000.
+  Watch hours, revenue and where subscribers came from are only in YouTube Studio.</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

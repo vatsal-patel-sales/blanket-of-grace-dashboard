@@ -1,0 +1,34 @@
+{
+  "channel_handle": "@BlanketofGrace",
+  "channel_id": "",
+  "site_title": "Blanket of Grace: Channel Dashboard",
+  "timezone": "America/Toronto",
+  "comments_from_top_videos": 8,
+  "studio_numbers": {
+    "_note": "Watch hours are only in YouTube Studio. Copy them from Studio > Earn (or Analytics) and update the date. Leave a value as null if you don't know it.",
+    "watch_hours_12_months": null,
+    "shorts_views_90_days": null,
+    "as_of": null
+  },
+  "planned_titles": [
+    "Why the World's Most Famous People Went Looking for Neem Karoli Baba",
+    "Steve Jobs Went to Kainchi Dham. He Was Too Late.",
+    "Why Steve Jobs Sent Mark Zuckerberg to an Indian Temple",
+    "Virat Kohli's Visits to Neem Karoli Baba's Ashrams",
+    "Anushka Sharma's Family and Neem Karoli Baba",
+    "Julia Roberts Saw One Photo of Neem Karoli Baba",
+    "So, How Will You Serve Me in America? The Promise of Krishna Das",
+    "The Harvard Professor Who Became Ram Dass",
+    "The Californian Who Introduced Ram Dass to Neem Karoli Baba",
+    "The Author of Emotional Intelligence Met Neem Karoli Baba",
+    "Apple Employee Number 12 Went to Kainchi With Steve Jobs",
+    "The Grammy-Nominated Musician Whose Guru Was Neem Karoli Baba",
+    "Gurmeet Choudhary at Kainchi Dham: A Divine Experience",
+    "Singer Vishal Mishra Sang at Kainchi Dham"
+  ],
+  "ypp": {
+    "_source": "YouTube Help: Overview of the expanded YouTube Partner Program, support.google.com/youtube/answer/13429240",
+    "early": {"subscribers": 500, "uploads_90_days": 3, "watch_hours_12_months": 3000, "shorts_views_90_days": 3000000},
+    "full": {"subscribers": 1000, "watch_hours_12_months": 4000, "shorts_views_90_days": 10000000}
+  }
+}
