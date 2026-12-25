@@ -94,6 +94,36 @@ class UpdateTests(unittest.TestCase):
             with open(os.path.join(self.data, name), encoding="utf-8") as f:
                 self.assertNotIn(fake, f.read())
 
+    def test_quota_counts_by_pacific_day(self):
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import update
+        p = os.path.join(self.tmp, "quota.json")
+        t1 = update.parse_time("2026-12-25T07:30:00Z")  # 11:30 PM Dec 24 Pacific
+        t2 = update.parse_time("2026-12-25T09:00:00Z")  # 1 AM Dec 25 Pacific
+        update.update_quota(p, t1, 11, ok=True)
+        update.update_quota(p, t1, 11, ok=True)
+        q = update.update_quota(p, t2, 3, ok=False)
+        self.assertEqual(q["limit"], 10000)
+        self.assertEqual(q["days"]["2026-12-24"], {"workflow_units": 22, "runs": 2, "failed_runs": 0})
+        self.assertEqual(q["days"]["2026-12-25"], {"workflow_units": 3, "runs": 1, "failed_runs": 1})
+
+    def test_wobbling_counts_never_go_down(self):
+        run(self.data, FIXTURE, now="2026-12-25T05:00:00Z")
+        v1 = load(self.data, "latest.json")["channel"]["views"]
+        lower = self.grown_fixture(-1, 0)  # YouTube answers one view lower on every video
+        run(self.data, lower, now="2026-12-25T05:30:00Z")
+        L = load(self.data, "latest.json")
+        self.assertGreaterEqual(L["channel"]["views"], v1)
+        pts = load(self.data, "history.json")["channel"]
+        self.assertEqual([p["views"] for p in pts], sorted(p["views"] for p in pts))
+
+    def test_runs_minutes_apart_keep_one_point(self):
+        run(self.data, FIXTURE, now="2026-12-25T05:00:00Z")
+        run(self.data, FIXTURE, now="2026-12-25T05:05:00Z")
+        run(self.data, FIXTURE, now="2026-12-25T05:30:00Z")
+        pts = load(self.data, "history.json")["channel"]
+        self.assertEqual([p["t"][11:16] for p in pts], ["05:05", "05:30"])
+
 
 if __name__ == "__main__":
     unittest.main()
