@@ -217,6 +217,10 @@ def fetch(api, cfg, previous):
         "views": int(st.get("viewCount", 0)),
         "video_count": int(st.get("videoCount", 0)),
     }
+    # YouTube updates the channel's total view count more slowly than each video's count,
+    # so use whichever is higher and keep the reported one too.
+    channel["views_reported"] = channel["views"]
+    channel["views"] = max(channel["views"], sum(v["views"] for v in videos))
 
     comments = []
     n = int(cfg.get("comments_from_top_videos", 8) or 0)

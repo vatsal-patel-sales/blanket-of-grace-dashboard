@@ -71,14 +71,20 @@ def fnum(x):
 
 
 def score_from_lift(lift, bonus=0):
-    s = 45 + 22 * math.log2(max(lift, 0.05)) + bonus
-    return int(max(5, min(99, round(s))))
+    s = 45 + 12 * math.log2(max(lift, 0.05)) + bonus
+    return int(max(5, min(95, round(s))))
 
 
 def generate(latest, cfg, now):
     vids = [v for v in latest.get("videos", []) if v.get("title")]
     out = []
-    planned = [(t, terms(t)) for t in cfg.get("planned_titles", [])]
+    uploaded = [terms(v.get("title", "")) for v in latest.get("videos", [])]
+
+    def is_uploaded(pt):
+        # A planned title that is already on the channel is no longer "in your plan".
+        return any(len(pt & u) / max(len(pt | u), 1) >= 0.5 for u in uploaded)
+
+    planned = [(t, terms(t)) for t in cfg.get("planned_titles", []) if not is_uploaded(terms(t))]
     total_views = sum(v["views"] for v in vids)
     try:
         hist_days = (now - parse_time(latest["history_since"])).days
@@ -87,13 +93,20 @@ def generate(latest, cfg, now):
 
     for v in vids:
         v["_rate"] = recent_rate(v)
+    def usual(xs):
+        # The median, unless most videos have almost no views; then the average, so one hit
+        # doesn't look 50 times better than "usual".
+        if not xs:
+            return 0.0
+        return max(median(xs), sum(xs) / len(xs) / 2)
+
     base = {
-        True: median([v["_rate"] for v in vids if v["is_short"]]),
-        False: median([v["_rate"] for v in vids if not v["is_short"]]),
+        True: usual([v["_rate"] for v in vids if v["is_short"]]),
+        False: usual([v["_rate"] for v in vids if not v["is_short"]]),
     }
 
     def lift(v):
-        return (v["_rate"] + 0.5) / (base[v["is_short"]] + 0.5)
+        return (v["_rate"] + 1) / (base[v["is_short"]] + 1)
 
     for v in vids:
         v["_lift"] = lift(v)
