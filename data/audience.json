@@ -1,11 +1,9 @@
 {
+ "errors": [
+  "Google sign-in failed (HTTP 401 invalid_client). Check that the client ID, client secret and refresh token all come from the same OAuth client."
+ ],
+ "sign_in_failed": true,
  "countries_90_days": [],
  "countries_lifetime": [],
- "errors": [
-  "countries_90_days: HTTP 401 invalid_client",
-  "countries_lifetime: HTTP 401 invalid_client",
-  "watch_hours_12_months: HTTP 401 invalid_client",
-  "shorts_views_90_days: HTTP 401 invalid_client"
- ],
- "at": "2026-12-25T07:16:20Z"
+ "at": "2026-12-25T07:19:01Z"
 }
