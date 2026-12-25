@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T19:01:35Z",
+ "generated_at": "2026-12-25T21:50:50Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 28.39,
-  "long_views_per_day": 16.0
+  "shorts_views_per_day": 29.5,
+  "long_views_per_day": 25.0
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 493 views, about 493 a day, against a usual 28.4 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 519 views, about 519 a day, against a usual 29.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 447 views, about 447 a day, against a usual 28.4 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 466 views, about 466 a day, against a usual 29.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 406 views, about 406 a day, against a usual 28.4 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 409 views, about 409 a day, against a usual 29.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -38,7 +38,7 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 2,839 views and your long videos 140. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 2,950 views and your long videos 164. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
@@ -46,37 +46,37 @@
    "kind": "topic",
    "title": "More about “baba ram”",
    "format": "Short or long",
-   "score": 67,
-   "why": "2 videos mention “baba ram” and do 3.5x your usual, with 351 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.",
+   "score": 66,
+   "why": "2 videos mention “baba ram” and do 3.4x your usual, with 351 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.",
    "based_on": "OGv18pJs7ao",
-   "already_planned": null
-  },
-  {
-   "kind": "topic",
-   "title": "More about “baba krishna”",
-   "format": "Short or long",
-   "score": 53,
-   "why": "2 videos mention “baba krishna” and do 1.6x your usual, with 172 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.",
-   "based_on": "mc2Jj9BDPXc",
    "already_planned": null
   },
   {
    "kind": "packaging",
    "title": "Title style that works for you: titles that ask a question (end with ?)",
    "format": "Any",
-   "score": 51,
-   "why": "Your 2 titles that ask a question (end with ?) average 2.2x the views per day of the other 55. Try it on the next upload.",
+   "score": 50,
+   "why": "Your 2 titles that ask a question (end with ?) average 2.1x the views per day of the other 55. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
+  },
+  {
+   "kind": "topic",
+   "title": "More about “krishna das”",
+   "format": "Short or long",
+   "score": 38,
+   "why": "2 videos mention “krishna das” and do 1.6x your usual, with 175 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.",
+   "based_on": "mc2Jj9BDPXc",
+   "already_planned": "So, How Will You Serve Me in America? The Promise of Krishna Das"
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 1.68,
+  "subs_per_1000_views": 1.61,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 1.7 subscribers per 1,000 views (5 subs, 2,979 views). 95% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 1.6 subscribers per 1,000 views (5 subs, 3,114 views). 95% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -85,7 +85,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Ram Naam: What Neem Karoli Baba Devotees Practise”",
-    "why": "It has 493 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 519 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
