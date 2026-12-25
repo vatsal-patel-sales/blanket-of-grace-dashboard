@@ -124,6 +124,43 @@ class UpdateTests(unittest.TestCase):
         pts = load(self.data, "history.json")["channel"]
         self.assertEqual([p["t"][11:16] for p in pts], ["05:05", "05:30"])
 
+    def test_audience_from_analytics_keeps_secrets_out(self):
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import update, analytics, io, contextlib
+        secret = "1//REFRESH_SECRET_FAKE"
+        def fake_post(url, form):
+            self.assertEqual(form["refresh_token"], secret)
+            return {"access_token": "ya29.FAKE_ACCESS"}
+        def fake_open(req):
+            q = req.full_url
+            if "dimensions=country" in q:
+                return {"columnHeaders": [{"name": "country"}, {"name": "views"}, {"name": "estimatedMinutesWatched"}, {"name": "subscribersGained"}],
+                        "rows": [["IN", 300, 900, 1], ["CA", 120, 400, 1]]}
+            if "creatorContentType" in q:
+                return {"columnHeaders": [{"name": "creatorContentType"}, {"name": "views"}], "rows": [["SHORTS", 480], ["VIDEO_ON_DEMAND", 20]]}
+            return {"columnHeaders": [{"name": "estimatedMinutesWatched"}], "rows": [[1500]]}
+        analytics._post, analytics._open = fake_post, fake_open
+        os.makedirs(self.data, exist_ok=True)
+        env = {"GOOGLE_CLIENT_ID": "id.apps.googleusercontent.com", "GOOGLE_CLIENT_SECRET": "GOCSPX-FAKE", "GOOGLE_REFRESH_TOKEN": secret}
+        old = {k: os.environ.get(k) for k in env}
+        os.environ.update(env)
+        try:
+            cfg = {}
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                res = update.update_audience(self.data, update.parse_time("2026-12-25T06:00:00Z"), cfg)
+        finally:
+            for k, v in old.items():
+                os.environ.pop(k) if v is None else os.environ.__setitem__(k, v)
+        self.assertEqual(res["countries_90_days"][0]["code"], "IN")
+        self.assertEqual(res["watch_hours_12_months"], 25.0)
+        self.assertEqual(res["shorts_views_90_days"], 480)
+        self.assertEqual(cfg["studio_numbers"]["watch_hours_12_months"], 25.0)
+        saved = open(os.path.join(self.data, "audience.json")).read()
+        for s in (secret, "GOCSPX-FAKE", "ya29.FAKE_ACCESS"):
+            self.assertNotIn(s, saved)
+            self.assertNotIn(s, out.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()
