@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <header class="bar">
@@ -20,7 +20,7 @@
     <span class="brand-name" id="brand">Blanket of Grace</span>
   </a>
   <nav class="links">
-    <a href="#growth">Growth</a><a href="#ypp">Monetization</a><a href="#quota">API quota</a>
+    <a href="#growth">Growth</a><a href="#ypp">Monetization</a><a href="#where">Viewers</a><a href="#quota">API quota</a>
     <a href="#ideas">Next videos</a>
     <a href="#subs">Subscribers</a><a href="#videos">Videos</a><a href="maharajji.html">Maharaj-ji</a>
   </nav>
@@ -72,9 +72,30 @@
     <div class="grid2" id="ypp-grid"></div>
   </section>
 
+  <section id="where">
+    <div class="sec-head"><h2>Where your viewers are</h2>
+      <div class="filters" id="where-period" role="group" aria-label="Viewer period"><button type="button" class="on" data-p="countries_90_days">Last 90 days</button><button type="button" data-p="countries_lifetime">All time</button></div></div>
+    <div class="grid2 wide-left" id="where-grid"></div>
+    <p class="muted small" id="where-note"></p>
+  </section>
+
   <section id="quota" hidden>
     <div class="sec-head"><h2>YouTube API quota today</h2><p class="muted" id="quota-note"></p></div>
     <div class="grid2" id="quota-grid"></div>
+  </section>
+
+  <!-- Make videos: insert inside <main>, e.g. just before <section id="ideas">. Owner-only: the button opens a
+       request form in the PRIVATE studio repo, so only Vatsal (signed in to GitHub) can send it. No keys here. -->
+  <section id="studio">
+    <div class="sec-head"><h2>Make videos with Claude</h2><p class="muted">Owner only. Opens your private studio on GitHub; press Create there.</p></div>
+    <form class="card studio-form" id="studio-form">
+      <label>Topic<input id="studio-topic" type="text" required maxlength="200" placeholder="Stories of Maharaj-ji's blanket"></label>
+      <label>How many Shorts
+        <select id="studio-count"><option>1</option><option>3</option><option selected>5</option><option>10</option></select></label>
+      <label class="wide">Notes for Claude (optional)<textarea id="studio-notes" rows="3" maxlength="1500" placeholder="People to include, a tone, facts to check"></textarea></label>
+      <div class="wide studio-actions"><button type="submit" class="studio-go">Send to Claude</button>
+        <a class="muted small" href="https://github.com/vatsal-patel-sales/blanket-of-grace-studio/issues" target="_blank" rel="noopener">See requests and finished videos</a></div>
+    </form>
   </section>
 
   <section id="ideas">
@@ -104,7 +125,7 @@
   <section id="videos">
     <div class="sec-head"><h2>All public videos</h2><p class="muted" id="vcount"></p></div>
     <div class="tools">
-      <div class="filters" role="group" aria-label="Filter videos">
+      <div class="filters" id="vfilters" role="group" aria-label="Filter videos">
         <button data-f="all" class="on">All</button><button data-f="short">Shorts</button><button data-f="long">Long videos</button>
       </div>
       <input id="search" type="search" placeholder="Search titles" aria-label="Search video titles">
@@ -123,8 +144,10 @@
   <p class="om">Ram Ram</p>
   <p>Numbers come from the public YouTube Data API and refresh every 3 hours. YouTube rounds subscriber counts above 1,000.
   Watch hours, revenue and where subscribers came from are only in YouTube Studio.</p>
+  <p><a href="privacy.html">Privacy policy</a></p>
   <p class="copy">© 2026 Vatsal Patel · Blanket of Grace. All rights reserved.</p>
 </footer>
-<script src="assets/app.js?v=7"></script>
+<script src="assets/app.js?v=8"></script>
+<script src="assets/studio.js?v=8"></script>
 </body>
 </html>

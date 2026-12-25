@@ -52,3 +52,33 @@ After about a minute it shows a green tick, and your site is at:
   Each run uses about 10 to 20 of the 10,000 free API units per day.
 - **If something breaks**: the site shows a yellow note with the reason, and keeps the last good numbers.
   The **Actions** tab shows each run.
+
+## Viewer countries and real watch hours (one-time Google sign-in, about 15 minutes)
+
+The site reads YouTube Analytics with a read-only sign-in that lives only in GitHub's secrets.
+Never paste these values into a chat, a file or the website.
+
+1. Open https://console.cloud.google.com and pick the project that has your YouTube API key.
+2. **APIs & Services > Library**, search **YouTube Analytics API**, press **Enable**.
+3. **Google Auth Platform > Branding** (called OAuth consent screen on older pages): app name
+   `Blanket of Grace dashboard`, your email for support and contact. Save.
+4. **Audience**: user type **External**, then press **Publish app** so it shows **In production**.
+   (Left in Testing, the sign-in stops working after 7 days.)
+5. **Clients > Create client**: type **Web application**, name `dashboard`.
+   Under **Authorized redirect URIs** add `https://developers.google.com/oauthplayground`. Create.
+   Keep the **Client ID** and **Client secret** window open.
+6. Open https://developers.google.com/oauthplayground, press the gear (top right), tick
+   **Use your own OAuth credentials** and paste the Client ID and Client secret.
+7. On the left, in the box under the list, type `https://www.googleapis.com/auth/yt-analytics.readonly`
+   and press **Authorize APIs**. Sign in with the Google account that owns Blanket of Grace and pick the channel.
+   If Google says the app isn't verified, press **Advanced**, then **Go to Blanket of Grace dashboard**
+   (it's your own app). Allow read-only access.
+8. Press **Exchange authorization code for tokens** and copy the **Refresh token**.
+9. In GitHub: your repo > **Settings > Secrets and variables > Actions > New repository secret**. Add three:
+   - `GOOGLE_CLIENT_ID`: the Client ID
+   - `GOOGLE_CLIENT_SECRET`: the Client secret
+   - `GOOGLE_REFRESH_TOKEN`: the refresh token
+10. **Actions > Update channel stats > Run workflow**. The "Where your viewers are" section and the
+    watch-hours ring fill in a minute later.
+
+To stop it at any time: delete the three secrets, or remove the app's access at https://myaccount.google.com/permissions.
