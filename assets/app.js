@@ -158,7 +158,7 @@
           <div><b>${num(used)} <small class="muted">/ ${num(limit)}</small></b><span>${num(limit - used)} units left</span></div></div></div>
         <div class="req"><div class="row"><span>Automatic updates</span><span><b>${num(d.workflow_units)}</b> units · ${num(d.runs)} run${d.runs === 1 ? "" : "s"}</span></div></div>
         <div class="req"><div class="row"><span>Refresh button</span><span>${live && live.cap ? `<b>${num(liveUnits)}</b> of its own ${num(live.cap)} cap` : "not set up yet"}</span></div></div>
-        <div class="src">About ${num(perRun)} units per update, so you're using well under 1% of the daily limit.</div></div>
+        <div class="src">About ${num(perRun)} units per update. At one update every 6 minutes, that's about 240 updates a day.</div></div>
       <div class="card tier"><h3>Last 7 days</h3><div class="sub">Units spent by the automatic updates</div>
         ${days.map((k) => `<div class="req"><div class="row"><span>${esc(new Date(k + "T12:00:00").toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }))}</span>
           <span><b>${num(Q.days[k].workflow_units)}</b>${Q.days[k].failed_runs ? ` · ${Q.days[k].failed_runs} failed` : ""}</span></div>
@@ -497,8 +497,8 @@
       document.querySelectorAll("#where-period button").forEach((x) => x.classList.toggle("on", x === b));
       WHERE = b.dataset.p; renderWhere(SAVED.A);
     }));
-    // Quietly pick up the scheduled updates while the page stays open.
-    setInterval(() => { if (!document.hidden) load(); }, 10 * 60 * 1000);
+    // Quietly pick up the 6-minute updates while the page stays open.
+    setInterval(() => { if (!document.hidden) load(); }, 3 * 60 * 1000);
   }
   setup();
   load();
