@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T12:21:17Z",
+ "generated_at": "2026-12-26T13:14:54Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 16.51,
-  "long_views_per_day": 33.08
+  "shorts_views_per_day": 14.1,
+  "long_views_per_day": 20.24
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 381.6 a day, against a usual 16.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 371.6 a day, against a usual 14.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 505 views, about 366.4 a day, against a usual 16.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 505 views, about 356.7 a day, against a usual 14.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,8 +29,17 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 410 views, about 297.4 a day, against a usual 16.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 410 views, about 289.6 a day, against a usual 14.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
+   "already_planned": null
+  },
+  {
+   "kind": "topic",
+   "title": "More about “baba ram”",
+   "format": "Short or long",
+   "score": 73,
+   "why": "2 videos mention “baba ram” and do 5.1x your usual, with 373 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.",
+   "based_on": "OGv18pJs7ao",
    "already_planned": null
   },
   {
@@ -38,45 +47,27 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 3,166 views and your long videos 658. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 3,172 views and your long videos 673. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
-   "already_planned": null
-  },
-  {
-   "kind": "topic",
-   "title": "More about “baba ram”",
-   "format": "Short or long",
-   "score": 71,
-   "why": "2 videos mention “baba ram” and do 4.6x your usual, with 373 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.",
-   "based_on": "OGv18pJs7ao",
    "already_planned": null
   },
   {
    "kind": "packaging",
    "title": "Title style that works for you: titles that start with Why or How",
    "format": "Any",
-   "score": 50,
-   "why": "Your 2 titles that start with Why or How average 2.1x the views per day of the other 81. Try it on the next upload.",
+   "score": 52,
+   "why": "Your 2 titles that start with Why or How average 2.3x the views per day of the other 95. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
-  },
-  {
-   "kind": "topic",
-   "title": "More about “krishna das”",
-   "format": "Short or long",
-   "score": 43,
-   "why": "2 videos mention “krishna das” and do 2.1x your usual, with 179 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.",
-   "based_on": "mc2Jj9BDPXc",
-   "already_planned": "So, How Will You Serve Me in America? The Promise of Krishna Das"
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 1.57,
+  "subs_per_1000_views": 1.56,
   "tips": [
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 1.6 subscribers per 1,000 views (6 subs, 3,824 views). 83% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 1.6 subscribers per 1,000 views (6 subs, 3,845 views). 82% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
@@ -103,7 +94,7 @@
    {
     "score": 78,
     "title": "Add an end screen with a Subscribe button to every long video",
-    "why": "You have 13 long videos. End screens only work on long videos, and the last 20 seconds is when viewers decide what's next.",
+    "why": "You have 17 long videos. End screens only work on long videos, and the last 20 seconds is when viewers decide what's next.",
     "how": [
      "Studio > Content > the video > Editor > End screen.",
      "Add: Subscribe element, plus your playlist or the next Part."
@@ -121,7 +112,7 @@
    {
     "score": 70,
     "title": "Keep a steady upload rhythm",
-    "why": "You've posted 83 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
+    "why": "You've posted 97 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
     "how": [
      "Pick a rhythm you can keep: for example 1 long video a week and 1 Short a day.",
      "Schedule them ahead in Studio so the rhythm doesn't depend on a busy day."
