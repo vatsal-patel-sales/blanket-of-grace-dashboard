@@ -42,19 +42,19 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 523 views, about 497.8 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 523 views, about 497.7 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 477 views, about 454 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 477 views, about 453.9 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 409 views, about 389.2 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 409 views, about 389.1 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Link every Short to a long video (Related video)** · Setting on each Short · score 72  
    Your Shorts have 3,027 views and your long videos 330. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.
 5. **More about “baba ram”** · Short or long · score 71  
    2 videos mention “baba ram” and do 4.4x your usual, with 362 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
-6. **Title style that works for you: titles that start with Why or How** · Any · score 48  
+6. **More about “baba krishna”** · Short or long · score 58  
+   2 videos mention “baba krishna” and do 2.1x your usual, with 178 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.
+7. **Title style that works for you: titles that start with Why or How** · Any · score 48  
    Your 2 titles that start with Why or How average 1.9x the views per day of the other 81. Try it on the next upload.
-7. **More about “krishna das”** · Short or long · score 43 (in your plan: So, How Will You Serve Me in America? The Promise of Krishna Das)  
-   2 videos mention “krishna das” and do 2.1x your usual, with 178 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.
 
 ## Turn viewers into subscribers
 
