@@ -2,7 +2,7 @@ name: Update channel stats
 
 on:
   schedule:
-    - cron: "23 */3 * * *"   # every 3 hours (times are UTC)
+    - cron: "*/6 * * * *"    # every 6 minutes (GitHub may start a timed run a few minutes late)
   workflow_dispatch:          # lets you press "Run workflow" by hand
   push:
     branches: [main]
