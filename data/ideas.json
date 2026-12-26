@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T22:14:20Z",
+ "generated_at": "2026-12-26T22:47:53Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 13.83,
-  "long_views_per_day": 26.75
+  "shorts_views_per_day": 13.79,
+  "long_views_per_day": 26.58
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 293.8 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 290 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 506 views, about 282.6 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 506 views, about 279 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 419 views, about 234 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 419 views, about 231 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -38,7 +38,7 @@
    "title": "Link every Short to a long video (Related video)",
    "format": "Setting on each Short",
    "score": 72,
-   "why": "Your Shorts have 3,628 views and your long videos 1,269. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
+   "why": "Your Shorts have 3,644 views and your long videos 1,270. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.",
    "based_on": null,
    "already_planned": null
   },
@@ -53,20 +53,20 @@
   },
   {
    "kind": "viewer_question",
-   "title": "Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”",
-   "format": "Short",
-   "score": 58,
-   "why": "A viewer asked this under “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.",
-   "based_on": "m-iIbjlaEII",
-   "already_planned": null
-  },
-  {
-   "kind": "viewer_question",
    "title": "Answer a viewer: “आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।”",
    "format": "Short",
    "score": 58,
    "why": "A viewer asked this under “नीम करोली बाबा ने ट्रेन रोकी, पर अपने लिए कुछ नहीं माँगा”. Answering with a Short (and pinning a reply) shows people you listen.",
    "based_on": "RuN5DMoAb0k",
+   "already_planned": null
+  },
+  {
+   "kind": "viewer_question",
+   "title": "Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”",
+   "format": "Short",
+   "score": 58,
+   "why": "A viewer asked this under “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.",
+   "based_on": "m-iIbjlaEII",
    "already_planned": null
   },
   {
@@ -83,7 +83,7 @@
    "title": "Title style that works for you: titles that start with Why or How",
    "format": "Any",
    "score": 48,
-   "why": "Your 2 titles that start with Why or How average 1.9x the views per day of the other 96. Try it on the next upload.",
+   "why": "Your 2 titles that start with Why or How average 1.8x the views per day of the other 96. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   }
@@ -94,7 +94,7 @@
    {
     "score": 90,
     "title": "Send Shorts viewers to a long video",
-    "why": "Right now you get about 2.0 subscribers per 1,000 views (10 subs, 4,897 views). 74% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
+    "why": "Right now you get about 2.0 subscribers per 1,000 views (10 subs, 4,914 views). 74% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.",
     "how": [
      "In Studio, open each Short > Details > Related video, and pick the long video on the same story.",
      "End each Short's narration with one line like: “The full story is in the documentary, linked above.”"
