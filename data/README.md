@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 26, 2026 at 04:41 PM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 26, 2026 at 05:14 PM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 10 | +5 | not enough history yet |
-| Views | 4,846 | +1,867 | not enough history yet |
+| Views | 4,897 | +1,783 | not enough history yet |
 
-80 Shorts (3,606 views) and 18 long videos (1,240 views). 98 public uploads in the last 90 days.
+80 Shorts (3,628 views) and 18 long videos (1,269 views). 98 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 26, 2026 at 04:41 PM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 10 | 500 (2%) | 1,000 (1%) |
 | Uploads, last 90 days | 98 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 3,606 | 3,000,000 (0.12%) | 10,000,000 |
+| or Shorts views, 90 days | 3,628 | 3,000,000 (0.12%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -42,27 +42,27 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 297.6 a day, against a usual 13.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 293.8 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 506 views, about 286.2 a day, against a usual 13.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 506 views, about 282.6 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 419 views, about 237 a day, against a usual 13.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 419 views, about 234 a day, against a usual 13.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Link every Short to a long video (Related video)** · Setting on each Short · score 72  
-   Your Shorts have 3,606 views and your long videos 1,240. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.
+   Your Shorts have 3,628 views and your long videos 1,269. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.
 5. **More about “baba ram”** · Short or long · score 69  
-   2 videos mention “baba ram” and do 4.0x your usual, with 375 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
-6. **Answer a viewer: “आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।”** · Short · score 58  
+   2 videos mention “baba ram” and do 3.9x your usual, with 375 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
+6. **Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”** · Short · score 58  
+   A viewer asked this under “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.
+7. **Answer a viewer: “आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।”** · Short · score 58  
    A viewer asked this under “नीम करोली बाबा ने ट्रेन रोकी, पर अपने लिए कुछ नहीं माँगा”. Answering with a Short (and pinning a reply) shows people you listen.
-7. **Answer a viewer: “क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़”** · Short · score 58  
+8. **Answer a viewer: “क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़”** · Short · score 58  
    A viewer asked this under “नीम करोली बाबा और वह ट्रेन जो हिली तक नहीं | महाराज जी को यह नाम कैसे मिला”. Answering with a Short (and pinning a reply) shows people you listen.
-8. **Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”** · Short · score 58  
-   A viewer asked this under “Kainchi Dham: Neem Karoli Baba's Temple Built With Ram Naam”. Answering with a Short (and pinning a reply) shows people you listen.
 
 ## Turn viewers into subscribers
 
-About 2.06 subscribers per 1,000 views right now.
+About 2.04 subscribers per 1,000 views right now.
 
-- **Send Shorts viewers to a long video**: Right now you get about 2.1 subscribers per 1,000 views (10 subs, 4,846 views). 74% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
+- **Send Shorts viewers to a long video**: Right now you get about 2.0 subscribers per 1,000 views (10 subs, 4,897 views). 74% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
   - In Studio, open each Short > Details > Related video, and pick the long video on the same story.
   - End each Short's narration with one line like: “The full story is in the documentary, linked above.”
 - **Pin a comment on your most-watched video: “Ram Naam: What Neem Karoli Baba Devotees Practise”**: It has 526 views, the most on the channel, so it's where the most people could subscribe.
@@ -80,8 +80,8 @@ About 2.06 subscribers per 1,000 views right now.
 
 ## What viewers are asking
 
+- "Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week." (on Kainchi Dham: Neem Karoli Baba Came Back After 20 Years)
 - "आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।" (on नीम करोली बाबा ने ट्रेन रोकी, पर अपने लिए कुछ नहीं माँगा)
 - "क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़्ते महाराज जी की एक सच्ची कथा के लिए ब्लैंकेट ऑफ़ ग्रेस को स" (on नीम करोली बाबा और वह ट्रेन जो हिली तक नहीं / महाराज जी को यह नाम कैसे मिला)
 - "Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week." (on Kainchi Dham: Neem Karoli Baba's Temple Built With Ram Naam)
 - "आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।" (on नीम करोली बाबा को यह नाम कैसे मिला)
-- "आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।" (on नीम करोली बाबा: क्या ट्रेन चलाना मेरे हाथ में है?)
