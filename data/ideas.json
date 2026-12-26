@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T04:28:45Z",
+ "generated_at": "2026-12-26T04:29:20Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 20.63,
+  "shorts_views_per_day": 20.62,
   "long_views_per_day": 12.52
  },
  "ideas": [
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 523 views, about 498 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 523 views, about 497.8 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 477 views, about 454.2 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 477 views, about 454 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 409 views, about 389.4 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 409 views, about 389.2 a day, against a usual 20.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -52,15 +52,6 @@
    "already_planned": null
   },
   {
-   "kind": "topic",
-   "title": "More about “baba krishna”",
-   "format": "Short or long",
-   "score": 58,
-   "why": "2 videos mention “baba krishna” and do 2.1x your usual, with 178 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.",
-   "based_on": "mc2Jj9BDPXc",
-   "already_planned": null
-  },
-  {
    "kind": "packaging",
    "title": "Title style that works for you: titles that start with Why or How",
    "format": "Any",
@@ -68,6 +59,15 @@
    "why": "Your 2 titles that start with Why or How average 1.9x the views per day of the other 81. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
+  },
+  {
+   "kind": "topic",
+   "title": "More about “krishna das”",
+   "format": "Short or long",
+   "score": 43,
+   "why": "2 videos mention “krishna das” and do 2.1x your usual, with 178 views together. Best one: “Neem Karoli Baba to Krishna Das: How Will You Serve Me?”.",
+   "based_on": "mc2Jj9BDPXc",
+   "already_planned": "So, How Will You Serve Me in America? The Promise of Krishna Das"
   }
  ],
  "subscribers": {
