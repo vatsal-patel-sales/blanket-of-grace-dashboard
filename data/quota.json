@@ -1,7 +1,7 @@
 {
  "limit": 10000,
  "resets": "midnight Pacific time",
- "updated_at": "2026-12-27T12:09:44Z",
+ "updated_at": "2026-12-27T12:57:04Z",
  "last_run_units": 15,
  "days": {
   "2026-12-24": {
@@ -20,8 +20,8 @@
    "failed_runs": 0
   },
   "2026-12-27": {
-   "workflow_units": 105,
-   "runs": 7,
+   "workflow_units": 120,
+   "runs": 8,
    "failed_runs": 0
   }
  }
