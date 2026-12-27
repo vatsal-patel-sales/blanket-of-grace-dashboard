@@ -1,13 +1,13 @@
 # Blanket of Grace: channel report
 
-Updated Dec 27, 2026 at 12:06 PM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 27, 2026 at 12:37 PM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
-| Subscribers | 11 | +4 | not enough history yet |
-| Views | 6,173 | +1,908 | not enough history yet |
+| Subscribers | 11 | +5 | not enough history yet |
+| Views | 6,173 | +1,846 | not enough history yet |
 
 91 Shorts (4,238 views) and 20 long videos (1,935 views). 111 public uploads in the last 90 days.
 
@@ -42,11 +42,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 204.2 a day, against a usual 11.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 202.5 a day, against a usual 11.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 507 views, about 196.8 a day, against a usual 11.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 507 views, about 195.2 a day, against a usual 11.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 164.6 a day, against a usual 11.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 163.2 a day, against a usual 11.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Link every Short to a long video (Related video)** · Setting on each Short · score 72  
    Your Shorts have 4,238 views and your long videos 1,935. Watch hours only come from long videos, so send Shorts viewers there. In Studio, open a Short, then Details > Related video.
 5. **More about “baba ram”** · Short or long · score 65  
