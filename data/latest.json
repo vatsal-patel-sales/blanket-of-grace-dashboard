@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:56:48Z",
+ "generated_at": "2026-12-27T07:47:56Z",
  "history_since": "2026-12-25T04:46:02Z",
  "channel": {
   "id": "UC1l91fLgMl-c0_RAtOGcN6Q",
@@ -8,7 +8,7 @@
   "description": "Calm, carefully sourced documentaries about Neem Karoli Baba (Maharaj-ji), Kainchi Dham and the devotees who carried his practice into the world: the Hanuman Chalisa, Ram naam, seva and feeding people. Every teaching is credited to its source. Stories of miracles are told as devotees tell them. Narrated with an AI voice. Ram Ram.\n\nFollow Blanket of Grace:\nInstagram: https://www.instagram.com/blanketofgrace_\nFacebook: https://www.facebook.com/profile.php?id=61564547197762\nTikTok: https://www.tiktok.com/@blanketofgrace\n",
   "avatar": "https://yt3.ggpht.com/Miejipwy3my9YejH-uquaNwNRdp83Ujq4TfisFaiAkk1Skoe4RfkKaW7DD8JCyzVmfJt8jEiyys=s240-c-k-c0x00ffffff-no-rj",
   "subscribers": 11,
-  "views": 5287,
+  "views": 5401,
   "video_count": 107,
   "views_reported": 5006
  },
@@ -20,7 +20,7 @@
    "90d": null
   },
   "views": {
-   "24h": 1918,
+   "24h": 1887,
    "7d": null,
    "28d": null,
    "90d": null
@@ -29,26 +29,26 @@
  "formats": {
   "shorts": {
    "count": 91,
-   "views": 3814,
-   "avg_views": 41.9,
-   "median_views_per_day": 3.66,
-   "likes": 133,
-   "like_rate": 0.0349
+   "views": 3853,
+   "avg_views": 42.3,
+   "median_views_per_day": 3.57,
+   "likes": 131,
+   "like_rate": 0.034
   },
   "long": {
    "count": 20,
-   "views": 1473,
-   "avg_views": 73.7,
-   "median_views_per_day": 22.22,
-   "likes": 24,
-   "like_rate": 0.0163
+   "views": 1548,
+   "avg_views": 77.4,
+   "median_views_per_day": 21.72,
+   "likes": 25,
+   "like_rate": 0.0161
   }
  },
  "ypp": {
   "subscribers": 11,
   "uploads_90_days": 111,
   "shorts_views_90_days": {
-   "value": 3814,
+   "value": 3853,
    "method": "lower_bound"
   },
   "studio": {
@@ -101,7 +101,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/wmEURj6zuhw/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -113,7 +113,7 @@
    "published": "2026-12-27T03:30:37Z",
    "duration_s": 37,
    "is_short": true,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -134,10 +134,10 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/KF2C6hlrYlY/mqdefault.jpg",
-   "age_days": 0.14,
-   "views_per_day": 0.0,
+   "age_days": 0.18,
+   "views_per_day": 1.0,
    "gain_24h": null,
-   "gain_7d": 0,
+   "gain_7d": 1,
    "gain_7d_known": true
   },
   {
@@ -167,7 +167,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/N6-X8tGUsVQ/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -200,7 +200,7 @@
     "kainchi dham"
    ],
    "thumb": "https://i.ytimg.com/vi/bpAqNS3VYQw/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -233,7 +233,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/TVw_DqfJOlI/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -266,7 +266,7 @@
     "jai hanuman"
    ],
    "thumb": "https://i.ytimg.com/vi/HlwCLxzVInU/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -279,7 +279,7 @@
    "duration_s": 34,
    "is_short": true,
    "views": 24,
-   "likes": 2,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "सेंट्रल जेल",
@@ -299,7 +299,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/kGVm5EXop7I/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 24.0,
    "gain_24h": null,
    "gain_7d": 24,
@@ -332,7 +332,7 @@
     "jai hanuman"
    ],
    "thumb": "https://i.ytimg.com/vi/0FMGBRsQTrw/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 11.0,
    "gain_24h": null,
    "gain_7d": 11,
@@ -365,7 +365,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/r9uQc7J75Mc/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -378,7 +378,7 @@
    "duration_s": 39,
    "is_short": true,
    "views": 2,
-   "likes": 1,
+   "likes": 0,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -398,7 +398,7 @@
     "jai hanuman"
    ],
    "thumb": "https://i.ytimg.com/vi/RI_Dz896iEc/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -431,7 +431,7 @@
     "jai hanuman"
    ],
    "thumb": "https://i.ytimg.com/vi/WpFxA4e8Gns/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 8.0,
    "gain_24h": null,
    "gain_7d": 8,
@@ -464,7 +464,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/Ik8gqT9z6Q4/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 23.0,
    "gain_24h": null,
    "gain_7d": 23,
@@ -477,8 +477,8 @@
    "duration_s": 35,
    "is_short": true,
    "views": 4,
-   "likes": 1,
-   "comments": 1,
+   "likes": 0,
+   "comments": 0,
    "tags": [
     "हनुमानगढ़",
     "hanuman garhi nainital",
@@ -497,7 +497,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/we8A_yz1Q20/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 4.0,
    "gain_24h": null,
    "gain_7d": 4,
@@ -510,7 +510,7 @@
    "duration_s": 34,
    "is_short": true,
    "views": 16,
-   "likes": 1,
+   "likes": 0,
    "comments": 0,
    "tags": [
     "जय जगदीश हरे",
@@ -530,7 +530,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/lW6inrS-Kfc/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 16.0,
    "gain_24h": null,
    "gain_7d": 16,
@@ -563,7 +563,7 @@
     "कैंची धाम"
    ],
    "thumb": "https://i.ytimg.com/vi/YsuFox32IPE/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 0.0,
    "gain_24h": null,
    "gain_7d": 0,
@@ -575,8 +575,8 @@
    "published": "2026-12-27T03:30:00Z",
    "duration_s": 38,
    "is_short": true,
-   "views": 54,
-   "likes": 6,
+   "views": 86,
+   "likes": 8,
    "comments": 0,
    "tags": [
     "neem karoli baba",
@@ -596,10 +596,10 @@
     "jai hanuman"
    ],
    "thumb": "https://i.ytimg.com/vi/cHS0IXhgd0E/mqdefault.jpg",
-   "age_days": 0.14,
-   "views_per_day": 54.0,
+   "age_days": 0.18,
+   "views_per_day": 86.0,
    "gain_24h": null,
-   "gain_7d": 54,
+   "gain_7d": 86,
    "gain_7d_known": true
   },
   {
@@ -629,7 +629,7 @@
     "राम नाम"
    ],
    "thumb": "https://i.ytimg.com/vi/tUPCCqQ5TbI/mqdefault.jpg",
-   "age_days": 0.14,
+   "age_days": 0.18,
    "views_per_day": 2.0,
    "gain_24h": null,
    "gain_7d": 2,
@@ -641,8 +641,8 @@
    "published": "2026-12-26T14:00:35Z",
    "duration_s": 581,
    "is_short": false,
-   "views": 1,
-   "likes": 0,
+   "views": 3,
+   "likes": 1,
    "comments": 0,
    "tags": [
     "hanuman has saved us",
@@ -662,10 +662,10 @@
     "neem karoli baba miracles"
    ],
    "thumb": "https://i.ytimg.com/vi/FiwQIv5JVoU/mqdefault.jpg",
-   "age_days": 0.71,
-   "views_per_day": 1.0,
-   "gain_24h": 1,
-   "gain_7d": 1,
+   "age_days": 0.74,
+   "views_per_day": 3.0,
+   "gain_24h": 3,
+   "gain_7d": 3,
    "gain_7d_known": true
   },
   {
@@ -695,7 +695,7 @@
     "neem karoli baba shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/RuN5DMoAb0k/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 71.0,
    "gain_24h": 1,
    "gain_7d": 71,
@@ -728,7 +728,7 @@
     "neem karoli baba shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/qNamVAbL4TQ/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 16.0,
    "gain_24h": 1,
    "gain_7d": 16,
@@ -761,7 +761,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/gzM6uUabJOk/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 41.0,
    "gain_24h": 0,
    "gain_7d": 41,
@@ -794,7 +794,7 @@
     "hanuman ansh"
    ],
    "thumb": "https://i.ytimg.com/vi/Cf6KsCAXAc0/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 50.0,
    "gain_24h": 4,
    "gain_7d": 50,
@@ -827,7 +827,7 @@
     "blanket of grace"
    ],
    "thumb": "https://i.ytimg.com/vi/fmqPULe8J2I/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 3.0,
    "gain_24h": 0,
    "gain_7d": 3,
@@ -860,7 +860,7 @@
     "neem karoli baba shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/CNExL21RdHQ/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 5.0,
    "gain_24h": 1,
    "gain_7d": 5,
@@ -893,7 +893,7 @@
     "blanket of grace"
    ],
    "thumb": "https://i.ytimg.com/vi/tT0p4w_pWbA/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 132.0,
    "gain_24h": 9,
    "gain_7d": 132,
@@ -926,7 +926,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/m-iIbjlaEII/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 64.0,
    "gain_24h": 2,
    "gain_7d": 64,
@@ -959,7 +959,7 @@
     "neem karoli baba story"
    ],
    "thumb": "https://i.ytimg.com/vi/rDuWtm4PCRc/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 3.0,
    "gain_24h": 0,
    "gain_7d": 3,
@@ -992,7 +992,7 @@
     "neem karoli baba shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/K6RfPVPWhng/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 33.0,
    "gain_24h": 5,
    "gain_7d": 33,
@@ -1025,7 +1025,7 @@
     "neem karoli baba chamatkar"
    ],
    "thumb": "https://i.ytimg.com/vi/ott-YpYSCAk/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1058,7 +1058,7 @@
     "neem karoli baba chamatkar"
    ],
    "thumb": "https://i.ytimg.com/vi/ZmQOJ8RiOpk/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 3.0,
    "gain_24h": 0,
    "gain_7d": 3,
@@ -1091,7 +1091,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/XicfSjSDM7U/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 6.0,
    "gain_24h": 2,
    "gain_7d": 6,
@@ -1124,7 +1124,7 @@
     "blanket of grace"
    ],
    "thumb": "https://i.ytimg.com/vi/LyX2oywlZUY/mqdefault.jpg",
-   "age_days": 0.75,
+   "age_days": 0.78,
    "views_per_day": 13.0,
    "gain_24h": 2,
    "gain_7d": 13,
@@ -1157,7 +1157,7 @@
     "विनय चालीसा"
    ],
    "thumb": "https://i.ytimg.com/vi/QaVf_7wfVcU/mqdefault.jpg",
-   "age_days": 1.29,
+   "age_days": 1.33,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1190,8 +1190,8 @@
     "विनय चालीसा"
    ],
    "thumb": "https://i.ytimg.com/vi/XVWkNLd3Ckw/mqdefault.jpg",
-   "age_days": 1.29,
-   "views_per_day": 3.09,
+   "age_days": 1.33,
+   "views_per_day": 3.01,
    "gain_24h": 0,
    "gain_7d": 4,
    "gain_7d_known": true
@@ -1223,8 +1223,8 @@
     "15 जून कैंची धाम"
    ],
    "thumb": "https://i.ytimg.com/vi/lMGBwqlvDms/mqdefault.jpg",
-   "age_days": 1.3,
-   "views_per_day": 6.16,
+   "age_days": 1.33,
+   "views_per_day": 6.0,
    "gain_24h": 0,
    "gain_7d": 8,
    "gain_7d_known": true
@@ -1256,8 +1256,8 @@
     "dada mukerjee"
    ],
    "thumb": "https://i.ytimg.com/vi/8DlTEPZnIgU/mqdefault.jpg",
-   "age_days": 1.3,
-   "views_per_day": 0.77,
+   "age_days": 1.34,
+   "views_per_day": 0.75,
    "gain_24h": 0,
    "gain_7d": 1,
    "gain_7d_known": true
@@ -1289,7 +1289,7 @@
     "dada mukerjee"
    ],
    "thumb": "https://i.ytimg.com/vi/FtDAgjP4lMo/mqdefault.jpg",
-   "age_days": 1.3,
+   "age_days": 1.34,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1322,7 +1322,7 @@
     "dada mukerjee"
    ],
    "thumb": "https://i.ytimg.com/vi/atLWKFkQy4c/mqdefault.jpg",
-   "age_days": 1.3,
+   "age_days": 1.34,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1355,7 +1355,7 @@
     "दादा मुखर्जी"
    ],
    "thumb": "https://i.ytimg.com/vi/plCFVQ6NL-4/mqdefault.jpg",
-   "age_days": 1.3,
+   "age_days": 1.34,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1388,8 +1388,8 @@
     "वृंदावन"
    ],
    "thumb": "https://i.ytimg.com/vi/34v0VJiCdFw/mqdefault.jpg",
-   "age_days": 1.3,
-   "views_per_day": 14.58,
+   "age_days": 1.34,
+   "views_per_day": 14.19,
    "gain_24h": 0,
    "gain_7d": 19,
    "gain_7d_known": true
@@ -1421,8 +1421,8 @@
     "miracle of love"
    ],
    "thumb": "https://i.ytimg.com/vi/l-r_YfC8GkE/mqdefault.jpg",
-   "age_days": 1.3,
-   "views_per_day": 6.13,
+   "age_days": 1.34,
+   "views_per_day": 5.97,
    "gain_24h": 0,
    "gain_7d": 8,
    "gain_7d_known": true
@@ -1454,8 +1454,8 @@
     "ram dass"
    ],
    "thumb": "https://i.ytimg.com/vi/QGnZlZwQe58/mqdefault.jpg",
-   "age_days": 1.31,
-   "views_per_day": 7.66,
+   "age_days": 1.34,
+   "views_per_day": 7.45,
    "gain_24h": 0,
    "gain_7d": 10,
    "gain_7d_known": true
@@ -1487,8 +1487,8 @@
     "ganga maa"
    ],
    "thumb": "https://i.ytimg.com/vi/ojac4TxobWI/mqdefault.jpg",
-   "age_days": 1.33,
-   "views_per_day": 9.05,
+   "age_days": 1.36,
+   "views_per_day": 8.81,
    "gain_24h": 0,
    "gain_7d": 12,
    "gain_7d_known": true
@@ -1520,8 +1520,8 @@
     "kainchi dham"
    ],
    "thumb": "https://i.ytimg.com/vi/ZlhXQberFY8/mqdefault.jpg",
-   "age_days": 1.33,
-   "views_per_day": 21.85,
+   "age_days": 1.36,
+   "views_per_day": 21.28,
    "gain_24h": 6,
    "gain_7d": 29,
    "gain_7d_known": true
@@ -1553,8 +1553,8 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/5IVQs7f0tLI/mqdefault.jpg",
-   "age_days": 1.33,
-   "views_per_day": 22.59,
+   "age_days": 1.36,
+   "views_per_day": 22.0,
    "gain_24h": 3,
    "gain_7d": 30,
    "gain_7d_known": true
@@ -1565,7 +1565,7 @@
    "published": "2026-12-25T23:02:35Z",
    "duration_s": 415,
    "is_short": false,
-   "views": 127,
+   "views": 134,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -1586,10 +1586,10 @@
     "vrindavan hanuman mandir"
    ],
    "thumb": "https://i.ytimg.com/vi/1ZF4ojoF5js/mqdefault.jpg",
-   "age_days": 1.33,
-   "views_per_day": 95.54,
-   "gain_24h": 13,
-   "gain_7d": 127,
+   "age_days": 1.36,
+   "views_per_day": 98.18,
+   "gain_24h": 20,
+   "gain_7d": 134,
    "gain_7d_known": true
   },
   {
@@ -1598,7 +1598,7 @@
    "published": "2026-12-25T22:24:39Z",
    "duration_s": 730,
    "is_short": false,
-   "views": 9,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -1619,10 +1619,10 @@
     "neeb karori baba"
    ],
    "thumb": "https://i.ytimg.com/vi/AUkZC_qeP4I/mqdefault.jpg",
-   "age_days": 1.36,
-   "views_per_day": 6.64,
-   "gain_24h": 3,
-   "gain_7d": 9,
+   "age_days": 1.39,
+   "views_per_day": 7.19,
+   "gain_24h": 4,
+   "gain_7d": 10,
    "gain_7d_known": true
   },
   {
@@ -1652,8 +1652,8 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/mmZ6z83uz4E/mqdefault.jpg",
-   "age_days": 1.36,
-   "views_per_day": 1.47,
+   "age_days": 1.39,
+   "views_per_day": 1.44,
    "gain_24h": 0,
    "gain_7d": 2,
    "gain_7d_known": true
@@ -1685,7 +1685,7 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/T52QVlFrB9E/mqdefault.jpg",
-   "age_days": 1.36,
+   "age_days": 1.39,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1718,7 +1718,7 @@
     "kainchi dham neem karoli baba"
    ],
    "thumb": "https://i.ytimg.com/vi/kB0AqP1N83k/mqdefault.jpg",
-   "age_days": 1.36,
+   "age_days": 1.39,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1751,8 +1751,8 @@
     "kainchi dham neem karoli baba"
    ],
    "thumb": "https://i.ytimg.com/vi/7mAjwN_YWCA/mqdefault.jpg",
-   "age_days": 1.36,
-   "views_per_day": 4.42,
+   "age_days": 1.39,
+   "views_per_day": 4.3,
    "gain_24h": 1,
    "gain_7d": 6,
    "gain_7d_known": true
@@ -1784,8 +1784,8 @@
     "kainchi dham neem karoli baba"
    ],
    "thumb": "https://i.ytimg.com/vi/q10r-MdqZkg/mqdefault.jpg",
-   "age_days": 1.36,
-   "views_per_day": 2.21,
+   "age_days": 1.4,
+   "views_per_day": 2.15,
    "gain_24h": 0,
    "gain_7d": 3,
    "gain_7d_known": true
@@ -1817,7 +1817,7 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/CLM9j08cVBI/mqdefault.jpg",
-   "age_days": 1.36,
+   "age_days": 1.4,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -1850,8 +1850,8 @@
     "kainchi dham neem karoli baba"
    ],
    "thumb": "https://i.ytimg.com/vi/tnASIDDsTMY/mqdefault.jpg",
-   "age_days": 1.37,
-   "views_per_day": 3.66,
+   "age_days": 1.4,
+   "views_per_day": 3.57,
    "gain_24h": 0,
    "gain_7d": 5,
    "gain_7d_known": true
@@ -1883,8 +1883,8 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/YC_JsH9RBj8/mqdefault.jpg",
-   "age_days": 1.37,
-   "views_per_day": 0.73,
+   "age_days": 1.4,
+   "views_per_day": 0.71,
    "gain_24h": 0,
    "gain_7d": 1,
    "gain_7d_known": true
@@ -1916,8 +1916,8 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/lQYP61zT3Ew/mqdefault.jpg",
-   "age_days": 1.37,
-   "views_per_day": 0.73,
+   "age_days": 1.4,
+   "views_per_day": 0.71,
    "gain_24h": 1,
    "gain_7d": 1,
    "gain_7d_known": true
@@ -1949,8 +1949,8 @@
     "neem karoli baba ki kahani"
    ],
    "thumb": "https://i.ytimg.com/vi/FoikPKhM7gA/mqdefault.jpg",
-   "age_days": 1.37,
-   "views_per_day": 0.73,
+   "age_days": 1.4,
+   "views_per_day": 0.71,
    "gain_24h": 0,
    "gain_7d": 1,
    "gain_7d_known": true
@@ -1961,7 +1961,7 @@
    "published": "2026-12-25T22:02:36Z",
    "duration_s": 429,
    "is_short": false,
-   "views": 133,
+   "views": 143,
    "likes": 4,
    "comments": 0,
    "tags": [
@@ -1982,10 +1982,10 @@
     "नीम करोली बाबा"
    ],
    "thumb": "https://i.ytimg.com/vi/l6PbMKLH6tA/mqdefault.jpg",
-   "age_days": 1.37,
-   "views_per_day": 97.01,
-   "gain_24h": 6,
-   "gain_7d": 133,
+   "age_days": 1.41,
+   "views_per_day": 101.67,
+   "gain_24h": 16,
+   "gain_7d": 143,
    "gain_7d_known": true
   },
   {
@@ -1994,7 +1994,7 @@
    "published": "2026-12-25T08:52:15Z",
    "duration_s": 997,
    "is_short": false,
-   "views": 113,
+   "views": 114,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -2015,10 +2015,10 @@
     "हनुमान जी"
    ],
    "thumb": "https://i.ytimg.com/vi/A1JBGKtT-84/mqdefault.jpg",
-   "age_days": 1.92,
-   "views_per_day": 58.86,
-   "gain_24h": 4,
-   "gain_7d": 113,
+   "age_days": 1.96,
+   "views_per_day": 58.3,
+   "gain_24h": 5,
+   "gain_7d": 114,
    "gain_7d_known": true
   },
   {
@@ -2027,7 +2027,7 @@
    "published": "2026-12-25T08:47:13Z",
    "duration_s": 1035,
    "is_short": false,
-   "views": 134,
+   "views": 142,
    "likes": 4,
    "comments": 0,
    "tags": [
@@ -2048,10 +2048,10 @@
     "हनुमान जी"
    ],
    "thumb": "https://i.ytimg.com/vi/e0e77j5RsWo/mqdefault.jpg",
-   "age_days": 1.92,
-   "views_per_day": 69.67,
-   "gain_24h": 20,
-   "gain_7d": 134,
+   "age_days": 1.96,
+   "views_per_day": 72.49,
+   "gain_24h": 28,
+   "gain_7d": 142,
    "gain_7d_known": true
   },
   {
@@ -2060,7 +2060,7 @@
    "published": "2026-12-25T08:47:09Z",
    "duration_s": 958,
    "is_short": false,
-   "views": 109,
+   "views": 114,
    "likes": 2,
    "comments": 0,
    "tags": [
@@ -2081,10 +2081,10 @@
     "harvard psychologist india"
    ],
    "thumb": "https://i.ytimg.com/vi/S5HLeyTAzug/mqdefault.jpg",
-   "age_days": 1.92,
-   "views_per_day": 56.67,
-   "gain_24h": 25,
-   "gain_7d": 109,
+   "age_days": 1.96,
+   "views_per_day": 58.2,
+   "gain_24h": 30,
+   "gain_7d": 114,
    "gain_7d_known": true
   },
   {
@@ -2093,7 +2093,7 @@
    "published": "2026-12-25T08:47:05Z",
    "duration_s": 926,
    "is_short": false,
-   "views": 39,
+   "views": 42,
    "likes": 4,
    "comments": 1,
    "tags": [
@@ -2114,10 +2114,10 @@
     "neem karoli baba documentary"
    ],
    "thumb": "https://i.ytimg.com/vi/LshuK2qveBU/mqdefault.jpg",
-   "age_days": 1.92,
-   "views_per_day": 20.28,
-   "gain_24h": 4,
-   "gain_7d": 39,
+   "age_days": 1.96,
+   "views_per_day": 21.44,
+   "gain_24h": 7,
+   "gain_7d": 42,
    "gain_7d_known": true
   },
   {
@@ -2147,8 +2147,8 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/VpTVebAkzLY/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 2.05,
+   "age_days": 1.99,
+   "views_per_day": 2.01,
    "gain_24h": 1,
    "gain_7d": 4,
    "gain_7d_known": true
@@ -2180,8 +2180,8 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/1AWFucp5NIM/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 3.58,
+   "age_days": 1.99,
+   "views_per_day": 3.51,
    "gain_24h": 1,
    "gain_7d": 7,
    "gain_7d_known": true
@@ -2192,7 +2192,7 @@
    "published": "2026-12-25T07:59:45Z",
    "duration_s": 45,
    "is_short": true,
-   "views": 8,
+   "views": 10,
    "likes": 1,
    "comments": 0,
    "tags": [
@@ -2213,10 +2213,10 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/nmoZUJIzmFk/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 4.09,
-   "gain_24h": 0,
-   "gain_7d": 8,
+   "age_days": 1.99,
+   "views_per_day": 5.02,
+   "gain_24h": 2,
+   "gain_7d": 10,
    "gain_7d_known": true
   },
   {
@@ -2225,7 +2225,7 @@
    "published": "2026-12-25T07:59:20Z",
    "duration_s": 38,
    "is_short": true,
-   "views": 18,
+   "views": 20,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -2246,10 +2246,10 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/VZR_vHrzVYA/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 9.2,
-   "gain_24h": 7,
-   "gain_7d": 18,
+   "age_days": 1.99,
+   "views_per_day": 10.04,
+   "gain_24h": 9,
+   "gain_7d": 20,
    "gain_7d_known": true
   },
   {
@@ -2279,8 +2279,8 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/orGZsCar9Ws/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 2.56,
+   "age_days": 1.99,
+   "views_per_day": 2.51,
    "gain_24h": 1,
    "gain_7d": 5,
    "gain_7d_known": true
@@ -2312,8 +2312,8 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/IK7ux7EbvW8/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 1.53,
+   "age_days": 1.99,
+   "views_per_day": 1.51,
    "gain_24h": 0,
    "gain_7d": 3,
    "gain_7d_known": true
@@ -2345,8 +2345,8 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/VhaT0PvJpCk/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 1.02,
+   "age_days": 1.99,
+   "views_per_day": 1.0,
    "gain_24h": 0,
    "gain_7d": 2,
    "gain_7d_known": true
@@ -2378,7 +2378,7 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/SZcM5NlViTA/mqdefault.jpg",
-   "age_days": 1.96,
+   "age_days": 1.99,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -2390,7 +2390,7 @@
    "published": "2026-12-25T07:57:11Z",
    "duration_s": 40,
    "is_short": true,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "tags": [
@@ -2411,10 +2411,10 @@
     "spiritual india"
    ],
    "thumb": "https://i.ytimg.com/vi/ht0kpy3yYq0/mqdefault.jpg",
-   "age_days": 1.96,
-   "views_per_day": 2.04,
-   "gain_24h": 0,
-   "gain_7d": 4,
+   "age_days": 1.99,
+   "views_per_day": 2.51,
+   "gain_24h": 1,
+   "gain_7d": 5,
    "gain_7d_known": true
   },
   {
@@ -2444,7 +2444,7 @@
     "bhakti"
    ],
    "thumb": "https://i.ytimg.com/vi/HKBWq6j7RZM/mqdefault.jpg",
-   "age_days": 1.96,
+   "age_days": 2.0,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -2456,7 +2456,7 @@
    "published": "2026-12-25T05:54:23Z",
    "duration_s": 945,
    "is_short": false,
-   "views": 561,
+   "views": 599,
    "likes": 6,
    "comments": 0,
    "tags": [
@@ -2477,10 +2477,10 @@
     "daniel goleman"
    ],
    "thumb": "https://i.ytimg.com/vi/BaocMUgcv1k/mqdefault.jpg",
-   "age_days": 2.04,
-   "views_per_day": 274.55,
-   "gain_24h": 55,
-   "gain_7d": 561,
+   "age_days": 2.08,
+   "views_per_day": 288.14,
+   "gain_24h": 93,
+   "gain_7d": 599,
    "gain_7d_known": true
   },
   {
@@ -2510,8 +2510,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/aPuqXWReUGI/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 0.49,
+   "age_days": 2.09,
+   "views_per_day": 0.48,
    "gain_24h": 0,
    "gain_7d": 1,
    "gain_7d_known": true
@@ -2543,8 +2543,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/Oi7Vj4VxgJE/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 4.87,
+   "age_days": 2.09,
+   "views_per_day": 4.79,
    "gain_24h": 1,
    "gain_7d": 10,
    "gain_7d_known": true
@@ -2576,8 +2576,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/Qg61JpmyM5o/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 4.87,
+   "age_days": 2.09,
+   "views_per_day": 4.79,
    "gain_24h": 0,
    "gain_7d": 10,
    "gain_7d_known": true
@@ -2609,8 +2609,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/vJOvVUMqamc/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 1.46,
+   "age_days": 2.09,
+   "views_per_day": 1.44,
    "gain_24h": 0,
    "gain_7d": 3,
    "gain_7d_known": true
@@ -2642,8 +2642,8 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/a9WvUT2VrP4/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 0.97,
+   "age_days": 2.09,
+   "views_per_day": 0.96,
    "gain_24h": 0,
    "gain_7d": 2,
    "gain_7d_known": true
@@ -2675,8 +2675,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/coMlpODHHI0/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 4.38,
+   "age_days": 2.09,
+   "views_per_day": 4.31,
    "gain_24h": 3,
    "gain_7d": 9,
    "gain_7d_known": true
@@ -2708,8 +2708,8 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/wAdNA7yLblc/mqdefault.jpg",
-   "age_days": 2.05,
-   "views_per_day": 3.41,
+   "age_days": 2.09,
+   "views_per_day": 3.35,
    "gain_24h": 0,
    "gain_7d": 7,
    "gain_7d_known": true
@@ -2741,7 +2741,7 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/nUsLO0jhc0g/mqdefault.jpg",
-   "age_days": 2.06,
+   "age_days": 2.09,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -2774,8 +2774,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/L1bIgkFNzh8/mqdefault.jpg",
-   "age_days": 2.06,
-   "views_per_day": 28.22,
+   "age_days": 2.09,
+   "views_per_day": 27.74,
    "gain_24h": 4,
    "gain_7d": 58,
    "gain_7d_known": true
@@ -2807,8 +2807,8 @@
     "jai shree ram"
    ],
    "thumb": "https://i.ytimg.com/vi/_gCMRgg7AoU/mqdefault.jpg",
-   "age_days": 2.06,
-   "views_per_day": 7.29,
+   "age_days": 2.09,
+   "views_per_day": 7.17,
    "gain_24h": 1,
    "gain_7d": 15,
    "gain_7d_known": true
@@ -2840,8 +2840,8 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/a9yhCzJMC3w/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 12.82,
+   "age_days": 2.14,
+   "views_per_day": 12.61,
    "gain_24h": 0,
    "gain_7d": 27,
    "gain_7d_known": true
@@ -2873,8 +2873,8 @@
     "नीम करौली बाबा"
    ],
    "thumb": "https://i.ytimg.com/vi/kqBMf2OauNM/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 9.49,
+   "age_days": 2.14,
+   "views_per_day": 9.34,
    "gain_24h": 0,
    "gain_7d": 20,
    "gain_7d_known": true
@@ -2906,8 +2906,8 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/2lQPrq41LIw/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 1.42,
+   "age_days": 2.14,
+   "views_per_day": 1.4,
    "gain_24h": 0,
    "gain_7d": 3,
    "gain_7d_known": true
@@ -2939,8 +2939,8 @@
     "kainchi dham nainital"
    ],
    "thumb": "https://i.ytimg.com/vi/qCN3-CQdoyk/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 0.95,
+   "age_days": 2.14,
+   "views_per_day": 0.93,
    "gain_24h": 0,
    "gain_7d": 2,
    "gain_7d_known": true
@@ -2972,7 +2972,7 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/mP4tL7krTho/mqdefault.jpg",
-   "age_days": 2.11,
+   "age_days": 2.14,
    "views_per_day": 0.47,
    "gain_24h": 0,
    "gain_7d": 1,
@@ -3005,8 +3005,8 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/ydzLWvbFdkQ/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 7.58,
+   "age_days": 2.15,
+   "views_per_day": 7.46,
    "gain_24h": 2,
    "gain_7d": 16,
    "gain_7d_known": true
@@ -3038,8 +3038,8 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/F_dtBalKjW0/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 32.7,
+   "age_days": 2.15,
+   "views_per_day": 32.16,
    "gain_24h": 6,
    "gain_7d": 69,
    "gain_7d_known": true
@@ -3071,8 +3071,8 @@
     "hanuman ji"
    ],
    "thumb": "https://i.ytimg.com/vi/w_NhO0A-lGw/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 10.9,
+   "age_days": 2.15,
+   "views_per_day": 10.72,
    "gain_24h": 0,
    "gain_7d": 23,
    "gain_7d_known": true
@@ -3104,8 +3104,8 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/n3wPLlqtWNw/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 2.84,
+   "age_days": 2.15,
+   "views_per_day": 2.8,
    "gain_24h": 0,
    "gain_7d": 6,
    "gain_7d_known": true
@@ -3137,8 +3137,8 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/zbwrsq4kb3k/mqdefault.jpg",
-   "age_days": 2.11,
-   "views_per_day": 2.37,
+   "age_days": 2.15,
+   "views_per_day": 2.33,
    "gain_24h": 0,
    "gain_7d": 5,
    "gain_7d_known": true
@@ -3170,7 +3170,7 @@
     "neem karoli baba ashram"
    ],
    "thumb": "https://i.ytimg.com/vi/3fLq3iN_RWg/mqdefault.jpg",
-   "age_days": 2.11,
+   "age_days": 2.15,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -3203,7 +3203,7 @@
     "neem karoli baba shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/aZto6jKIaj0/mqdefault.jpg",
-   "age_days": 2.15,
+   "age_days": 2.19,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -3236,7 +3236,7 @@
     "kainchi dham nainital"
    ],
    "thumb": "https://i.ytimg.com/vi/dg8ydzlvQ4w/mqdefault.jpg",
-   "age_days": 2.15,
+   "age_days": 2.19,
    "views_per_day": 0.0,
    "gain_24h": 0,
    "gain_7d": 0,
@@ -3269,8 +3269,8 @@
     "neem karoli baba shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/yv7UW-XuJvU/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 4.18,
+   "age_days": 2.19,
+   "views_per_day": 4.11,
    "gain_24h": 0,
    "gain_7d": 9,
    "gain_7d_known": true
@@ -3302,8 +3302,8 @@
     "neem karoli baba story"
    ],
    "thumb": "https://i.ytimg.com/vi/t0NNzoL_32U/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 9.75,
+   "age_days": 2.19,
+   "views_per_day": 9.6,
    "gain_24h": 0,
    "gain_7d": 21,
    "gain_7d_known": true
@@ -3335,8 +3335,8 @@
     "kainchi dham nainital"
    ],
    "thumb": "https://i.ytimg.com/vi/yYxx9UR1zfE/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 2.32,
+   "age_days": 2.19,
+   "views_per_day": 2.28,
    "gain_24h": 0,
    "gain_7d": 5,
    "gain_7d_known": true
@@ -3359,8 +3359,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/qSqvonKtk8M/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 244.3,
+   "age_days": 2.19,
+   "views_per_day": 240.34,
    "gain_24h": 0,
    "gain_7d": 526,
    "gain_7d_known": true
@@ -3383,8 +3383,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/lnnFA-UloI4/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 235.47,
+   "age_days": 2.19,
+   "views_per_day": 231.65,
    "gain_24h": 1,
    "gain_7d": 507,
    "gain_7d_known": true
@@ -3407,8 +3407,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/IUw4Sk7LPeI/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 82.21,
+   "age_days": 2.19,
+   "views_per_day": 80.87,
    "gain_24h": 0,
    "gain_7d": 177,
    "gain_7d_known": true
@@ -3419,7 +3419,7 @@
    "published": "2026-12-25T03:16:13Z",
    "duration_s": 33,
    "is_short": true,
-   "views": 420,
+   "views": 421,
    "likes": 6,
    "comments": 0,
    "tags": [
@@ -3431,10 +3431,10 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/LUMbjjp3h7M/mqdefault.jpg",
-   "age_days": 2.15,
-   "views_per_day": 195.06,
-   "gain_24h": 1,
-   "gain_7d": 420,
+   "age_days": 2.19,
+   "views_per_day": 192.35,
+   "gain_24h": 2,
+   "gain_7d": 421,
    "gain_7d_known": true
   },
   {
@@ -3455,8 +3455,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/xr54uEB4l_w/mqdefault.jpg",
-   "age_days": 2.16,
-   "views_per_day": 44.05,
+   "age_days": 2.19,
+   "views_per_day": 43.34,
    "gain_24h": 0,
    "gain_7d": 95,
    "gain_7d_known": true
@@ -3479,8 +3479,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/5puzeNxUbqU/mqdefault.jpg",
-   "age_days": 2.16,
-   "views_per_day": 33.38,
+   "age_days": 2.19,
+   "views_per_day": 32.83,
    "gain_24h": 0,
    "gain_7d": 72,
    "gain_7d_known": true
@@ -3503,8 +3503,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/mc2Jj9BDPXc/mqdefault.jpg",
-   "age_days": 2.16,
-   "views_per_day": 77.39,
+   "age_days": 2.19,
+   "views_per_day": 76.14,
    "gain_24h": 1,
    "gain_7d": 167,
    "gain_7d_known": true
@@ -3527,8 +3527,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/ehcsjrScXLg/mqdefault.jpg",
-   "age_days": 2.16,
-   "views_per_day": 191.32,
+   "age_days": 2.19,
+   "views_per_day": 188.23,
    "gain_24h": 1,
    "gain_7d": 413,
    "gain_7d_known": true
@@ -3551,8 +3551,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/C_BV7v8RQUQ/mqdefault.jpg",
-   "age_days": 2.16,
-   "views_per_day": 45.39,
+   "age_days": 2.19,
+   "views_per_day": 44.66,
    "gain_24h": 0,
    "gain_7d": 98,
    "gain_7d_known": true
@@ -3575,8 +3575,8 @@
     "shorts"
    ],
    "thumb": "https://i.ytimg.com/vi/OGv18pJs7ao/mqdefault.jpg",
-   "age_days": 2.16,
-   "views_per_day": 169.95,
+   "age_days": 2.2,
+   "views_per_day": 167.2,
    "gain_24h": 0,
    "gain_7d": 367,
    "gain_7d_known": true
@@ -3608,8 +3608,8 @@
     "maharajji"
    ],
    "thumb": "https://i.ytimg.com/vi/E_jH2R-Du2M/mqdefault.jpg",
-   "age_days": 2.17,
-   "views_per_day": 30.36,
+   "age_days": 2.21,
+   "views_per_day": 29.88,
    "gain_24h": 3,
    "gain_7d": 66,
    "gain_7d_known": true
@@ -3641,8 +3641,8 @@
     "neem karoli baba teachings"
    ],
    "thumb": "https://i.ytimg.com/vi/BrHnBDZqOfU/mqdefault.jpg",
-   "age_days": 2.17,
-   "views_per_day": 24.84,
+   "age_days": 2.21,
+   "views_per_day": 24.44,
    "gain_24h": 6,
    "gain_7d": 54,
    "gain_7d_known": true
@@ -3692,18 +3692,18 @@
    "published": "2026-12-26T18:16:45Z"
   },
   {
-   "video_id": "gzM6uUabJOk",
-   "video_title": "Kainchi Dham: Neem Karoli Baba's Temple Built With Ram Naam",
-   "text": "Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.",
-   "likes": 0,
-   "published": "2026-12-26T18:19:11Z"
-  },
-  {
    "video_id": "LshuK2qveBU",
    "video_title": "Devotees Tell of Neem Karoli Baba and the Bullet",
    "text": "Jai shree Ram 🎉",
    "likes": 0,
    "published": "2026-12-26T21:21:14Z"
+  },
+  {
+   "video_id": "gzM6uUabJOk",
+   "video_title": "Kainchi Dham: Neem Karoli Baba's Temple Built With Ram Naam",
+   "text": "Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.",
+   "likes": 0,
+   "published": "2026-12-26T18:19:11Z"
   },
   {
    "video_id": "K6RfPVPWhng",
