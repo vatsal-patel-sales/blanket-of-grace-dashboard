@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 28, 2026 at 12:37 AM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 28, 2026 at 01:34 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 12 | +2 | not enough history yet |
-| Views | 6,850 | +1,705 | not enough history yet |
+| Views | 6,886 | +1,676 | not enough history yet |
 
-102 Shorts (4,443 views) and 22 long videos (2,407 views). 124 public uploads in the last 90 days.
+102 Shorts (4,458 views) and 22 long videos (2,428 views). 124 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 28, 2026 at 12:37 AM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 12 | 500 (2%) | 1,000 (1%) |
 | Uploads, last 90 days | 124 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 4,443 | 3,000,000 (0.15%) | 10,000,000 |
+| or Shorts views, 90 days | 4,458 | 3,000,000 (0.15%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -32,9 +32,9 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 | [Neem Karoli Baba's 15 Winters in a Professor's Home](https://youtu.be/LUMbjjp3h7M) | Short | 424 | 424 | 6 |
 | [Neem Karoli Baba and the Doctor Who Fought Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 416 | 416 | 9 |
 | [Neem Karoli Baba and Ram Dass: “She Died of Spleen”](https://youtu.be/OGv18pJs7ao) | Short | 381 | 381 | 9 |
-| [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 286 | 286 | 5 |
-| [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 226 | 226 | 2 |
-| [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 198 | 198 | 4 |
+| [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 288 | 288 | 5 |
+| [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 231 | 231 | 2 |
+| [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 202 | 202 | 4 |
 | [How Kainchi Dham Began](https://youtu.be/IUw4Sk7LPeI) | Short | 177 | 177 | 13 |
 
 ## Next video ideas
@@ -42,11 +42,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 169.8 a day, against a usual 9.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 167.7 a day, against a usual 9.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 509 views, about 164.3 a day, against a usual 9.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 509 views, about 162.2 a day, against a usual 9.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Cut 3 Shorts from “Neem Karoli Baba: Why Famous People Went Looking for Him”** · Shorts · score 95  
-   “Neem Karoli Baba: Why Famous People Went Looking for Him” has 866 views, about 289.8 a day, against a usual 20.5 a day for your long videos. Shorts from its strongest moments bring new viewers back to it.
+   “Neem Karoli Baba: Why Famous People Went Looking for Him” has 866 views, about 286 a day, against a usual 20.6 a day for your long videos. Shorts from its strongest moments bring new viewers back to it.
 4. **More about “baba ram”** · Short or long · score 66  
    2 videos mention “baba ram” and do 3.4x your usual, with 395 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
 5. **Answer a viewer: “आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।”** · Short · score 58  
@@ -60,9 +60,9 @@ _Early data: the channel has few views so far, so treat these ideas as hints, no
 
 ## Turn viewers into subscribers
 
-About 1.75 subscribers per 1,000 views right now.
+About 1.74 subscribers per 1,000 views right now.
 
-- **Send Shorts viewers to a long video**: Right now you get about 1.8 subscribers per 1,000 views (12 subs, 6,850 views). 65% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
+- **Send Shorts viewers to a long video**: Right now you get about 1.7 subscribers per 1,000 views (12 subs, 6,886 views). 65% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
   - In Studio, open each Short > Details > Related video, and pick the long video on the same story.
   - End each Short's narration with one line like: “The full story is in the documentary, linked above.”
 - **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 866 views, the most on the channel, so it's where the most people could subscribe.
