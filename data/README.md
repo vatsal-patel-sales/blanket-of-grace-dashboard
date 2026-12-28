@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 28, 2026 at 04:59 PM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 28, 2026 at 05:41 PM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 13 | +2 | not enough history yet |
-| Views | 7,745 | +1,195 | not enough history yet |
+| Views | 7,756 | +1,186 | not enough history yet |
 
-102 Shorts (4,666 views) and 22 long videos (3,079 views). 124 public uploads in the last 90 days.
+102 Shorts (4,668 views) and 22 long videos (3,088 views). 124 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 28, 2026 at 04:59 PM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 13 | 500 (3%) | 1,000 (1%) |
 | Uploads, last 90 days | 124 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 4,666 | 3,000,000 (0.16%) | 10,000,000 |
+| or Shorts views, 90 days | 4,668 | 3,000,000 (0.16%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -42,11 +42,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 139.2 a day, against a usual 7.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 138.1 a day, against a usual 7.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 136.8 a day, against a usual 7.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 135.7 a day, against a usual 7.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 112.2 a day, against a usual 7.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 111.3 a day, against a usual 7.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **More about “baba ram”** · Short or long · score 67  
    2 videos mention “baba ram” and do 3.5x your usual, with 398 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
 5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
@@ -62,7 +62,7 @@ _Early data: the channel has few views so far, so treat these ideas as hints, no
 
 About 1.68 subscribers per 1,000 views right now.
 
-- **Send Shorts viewers to a long video**: Right now you get about 1.7 subscribers per 1,000 views (13 subs, 7,745 views). 60% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
+- **Send Shorts viewers to a long video**: Right now you get about 1.7 subscribers per 1,000 views (13 subs, 7,756 views). 60% of your views are on Shorts, and Shorts viewers swipe on fast, so most never see your channel. People who watch a long video are far more likely to subscribe.
   - In Studio, open each Short > Details > Related video, and pick the long video on the same story.
   - End each Short's narration with one line like: “The full story is in the documentary, linked above.”
 - **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 952 views, the most on the channel, so it's where the most people could subscribe.
