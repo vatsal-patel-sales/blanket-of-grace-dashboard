@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 29, 2026 at 06:25 PM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 29, 2026 at 06:59 PM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 15 | +2 | not enough history yet |
-| Views | 8,475 | +682 | not enough history yet |
+| Views | 8,479 | +686 | not enough history yet |
 
-106 Shorts (4,815 views) and 22 long videos (3,660 views). 128 public uploads in the last 90 days.
+106 Shorts (4,818 views) and 22 long videos (3,661 views). 128 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 29, 2026 at 06:25 PM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 15 | 500 (3%) | 1,000 (2%) |
 | Uploads, last 90 days | 128 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 4,815 | 3,000,000 (0.16%) | 10,000,000 |
+| or Shorts views, 90 days | 4,818 | 3,000,000 (0.16%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -42,13 +42,13 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 108.7 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 108.2 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 106.8 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 106.3 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 87.6 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 87.2 a day, against a usual 5.9 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **More about “baba ram”** · Short or long · score 67  
-   2 videos mention “baba ram” and do 3.6x your usual, with 399 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
+   2 videos mention “baba ram” and do 3.5x your usual, with 399 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
 5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
    A viewer asked this under “Kainchi Dham: The Promise Neem Karoli Baba Kept After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.
 6. **Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”** · Short · score 58  
