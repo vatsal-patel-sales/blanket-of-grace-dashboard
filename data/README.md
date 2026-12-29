@@ -1,24 +1,24 @@
 # Blanket of Grace: channel report
 
-Updated Dec 28, 2026 at 10:30 PM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 29, 2026 at 12:31 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 14 | +2 | not enough history yet |
-| Views | 7,848 | +1,087 | not enough history yet |
+| Views | 7,888 | +1,107 | not enough history yet |
 
-105 Shorts (4,689 views) and 22 long videos (3,159 views). 127 public uploads in the last 90 days.
+106 Shorts (4,695 views) and 22 long videos (3,193 views). 128 public uploads in the last 90 days.
 
 ## Road to monetization
 
 | Need | You | Early tier | Full tier |
 |---|---|---|---|
 | Subscribers | 14 | 500 (3%) | 1,000 (1%) |
-| Uploads, last 90 days | 127 | 3 (done) | – |
+| Uploads, last 90 days | 128 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 4,689 | 3,000,000 (0.16%) | 10,000,000 |
+| or Shorts views, 90 days | 4,695 | 3,000,000 (0.16%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -33,20 +33,20 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 | [Neem Karoli Baba and the Doctor Who Fought Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 418 | 418 | 9 |
 | [Neem Karoli Baba and Ram Dass: “She Died of Spleen”](https://youtu.be/OGv18pJs7ao) | Short | 382 | 382 | 9 |
 | [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 340 | 340 | 5 |
-| [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 307 | 307 | 4 |
-| [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 305 | 305 | 3 |
-| [नीम करौली बाबा की अंतिम यात्रा: कैंची धाम से वृंदावन तक / Neem Karoli Baba](https://youtu.be/1ZF4ojoF5js) | Long | 207 | 207 | 0 |
+| [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 310 | 310 | 4 |
+| [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 306 | 306 | 3 |
+| [नीम करौली बाबा की अंतिम यात्रा: कैंची धाम से वृंदावन तक / Neem Karoli Baba](https://youtu.be/1ZF4ojoF5js) | Long | 213 | 213 | 0 |
 
 ## Next video ideas
 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 131.2 a day, against a usual 7.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 128.5 a day, against a usual 6.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 128.9 a day, against a usual 7.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 126.3 a day, against a usual 6.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 105.7 a day, against a usual 7.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 103.6 a day, against a usual 6.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **More about “baba ram”** · Short or long · score 67  
    2 videos mention “baba ram” and do 3.6x your usual, with 399 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
 5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
@@ -55,12 +55,12 @@ _Early data: the channel has few views so far, so treat these ideas as hints, no
    A viewer asked this under “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.
 7. **Answer a viewer: “आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।”** · Short · score 58  
    A viewer asked this under “नीम करोली बाबा ने ट्रेन रोकी, पर अपने लिए कुछ नहीं माँगा”. Answering with a Short (and pinning a reply) shows people you listen.
-8. **Title style that works for you: titles that start with Why or How** · Any · score 45  
-   Your 2 titles that start with Why or How average 1.6x the views per day of the other 125. Try it on the next upload.
+8. **Title style that works for you: titles that start with Why or How** · Any · score 46  
+   Your 2 titles that start with Why or How average 1.6x the views per day of the other 126. Try it on the next upload.
 
 ## Turn viewers into subscribers
 
-About 1.78 subscribers per 1,000 views right now.
+About 1.77 subscribers per 1,000 views right now.
 
 - **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 952 views, the most on the channel, so it's where the most people could subscribe.
   - Post a comment that points to the next story (for example the playlist) and pin it.
@@ -74,7 +74,7 @@ About 1.78 subscribers per 1,000 views right now.
 - **Make it a series people want to follow**: People subscribe to get the next one. A clear series with a rhythm gives them a reason.
   - Put a promise in the channel banner and description, like “New Maharaj-ji story every Sunday”, and keep it.
   - Group videos in playlists (you have the documentary series one) and link the playlist in every description.
-- **Keep a steady upload rhythm**: You've posted 127 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.
+- **Keep a steady upload rhythm**: You've posted 128 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.
   - Pick a rhythm you can keep: for example 1 long video a week and 1 Short a day.
   - Schedule them ahead in Studio so the rhythm doesn't depend on a busy day.
 
