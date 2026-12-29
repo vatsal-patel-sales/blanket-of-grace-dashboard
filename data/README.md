@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 29, 2026 at 03:54 AM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 29, 2026 at 04:42 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 14 | +2 | not enough history yet |
-| Views | 7,981 | +1,055 | not enough history yet |
+| Views | 8,006 | +1,021 | not enough history yet |
 
-106 Shorts (4,711 views) and 22 long videos (3,270 views). 128 public uploads in the last 90 days.
+106 Shorts (4,715 views) and 22 long videos (3,291 views). 128 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 29, 2026 at 03:54 AM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 14 | 500 (3%) | 1,000 (1%) |
 | Uploads, last 90 days | 128 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 4,711 | 3,000,000 (0.16%) | 10,000,000 |
+| or Shorts views, 90 days | 4,715 | 3,000,000 (0.16%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -33,7 +33,7 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 | [Neem Karoli Baba and the Doctor Who Fought Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 418 | 418 | 9 |
 | [Neem Karoli Baba and Ram Dass: “She Died of Spleen”](https://youtu.be/OGv18pJs7ao) | Short | 382 | 382 | 9 |
 | [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 340 | 340 | 5 |
-| [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 315 | 315 | 4 |
+| [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 325 | 325 | 4 |
 | [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 306 | 306 | 3 |
 | [नीम करौली बाबा की अंतिम यात्रा: कैंची धाम से वृंदावन तक / Neem Karoli Baba](https://youtu.be/1ZF4ojoF5js) | Long | 216 | 216 | 0 |
 
@@ -42,11 +42,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 124.2 a day, against a usual 6.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 123.2 a day, against a usual 6.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 122.1 a day, against a usual 6.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 121.1 a day, against a usual 6.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 100.1 a day, against a usual 6.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 99.3 a day, against a usual 6.5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **More about “baba ram”** · Short or long · score 67  
    2 videos mention “baba ram” and do 3.6x your usual, with 399 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
 5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
