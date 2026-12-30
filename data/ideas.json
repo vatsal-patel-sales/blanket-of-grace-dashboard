@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T02:39:38Z",
+ "generated_at": "2026-12-30T03:34:08Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 5.72,
+  "shorts_views_per_day": 5.67,
   "long_views_per_day": 26.98
  },
  "ideas": [
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 105.7 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 104.9 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 103.9 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 103.2 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 85.2 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 84.6 a day, against a usual 5.7 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -77,6 +77,24 @@
    "why": "Your 2 titles that start with Why or How average 1.6x the views per day of the other 126. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
+  },
+  {
+   "kind": "repackage",
+   "title": "New title and thumbnail for “Neem Karoli Baba: Love Everyone, Serve Everyone”",
+   "format": "Update",
+   "score": 30,
+   "why": "It has 0 views after 5 days, about 0 a day vs a usual 5.7. A new title or thumbnail is a cheap test before making new videos.",
+   "based_on": "aZto6jKIaj0",
+   "already_planned": null
+  },
+  {
+   "kind": "repackage",
+   "title": "New title and thumbnail for “Neem Karoli Baba: The Saint in the Checked Blanket”",
+   "format": "Update",
+   "score": 30,
+   "why": "It has 2 views after 5 days, about 0.4 a day vs a usual 5.7. A new title or thumbnail is a cheap test before making new videos.",
+   "based_on": "dg8ydzlvQ4w",
+   "already_planned": null
   }
  ],
  "subscribers": {
@@ -85,7 +103,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”",
-    "why": "It has 953 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 954 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
