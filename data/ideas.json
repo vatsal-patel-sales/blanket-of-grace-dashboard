@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T21:52:28Z",
+ "generated_at": "2026-12-30T22:27:32Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 4.83,
-  "long_views_per_day": 24.76
+  "shorts_views_per_day": 4.81,
+  "long_views_per_day": 24.66
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 91.1 a day, against a usual 4.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 90.7 a day, against a usual 4.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 89.5 a day, against a usual 4.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 89.2 a day, against a usual 4.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 73.4 a day, against a usual 4.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 73.1 a day, against a usual 4.8 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -80,20 +80,20 @@
   },
   {
    "kind": "repackage",
-   "title": "New title and thumbnail for “Neem Karoli Baba, a Flood and the Hanuman That Stayed”",
+   "title": "New title and thumbnail for “नीम करौली बाबा: 11 साल में विवाह, सालों तक लापता, फिर घर वापसी”",
    "format": "Update",
    "score": 30,
-   "why": "It has 0 views after 5 days, about 0 a day vs a usual 4.8. A new title or thumbnail is a cheap test before making new videos.",
-   "based_on": "SZcM5NlViTA",
+   "why": "It has 12 views after 5 days, about 2.4 a day vs a usual 24.7. A new title or thumbnail is a cheap test before making new videos.",
+   "based_on": "AUkZC_qeP4I",
    "already_planned": null
   },
   {
    "kind": "repackage",
-   "title": "New title and thumbnail for “Neem Karoli Baba’s 1,600-Pound Hanuman in New Mexico”",
+   "title": "New title and thumbnail for “कैंची धाम की दीवारों में छिपा राम नाम”",
    "format": "Update",
    "score": 30,
    "why": "It has 0 views after 5 days, about 0 a day vs a usual 4.8. A new title or thumbnail is a cheap test before making new videos.",
-   "based_on": "HKBWq6j7RZM",
+   "based_on": "T52QVlFrB9E",
    "already_planned": null
   }
  ],
