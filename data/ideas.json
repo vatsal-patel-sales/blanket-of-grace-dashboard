@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T13:20:55Z",
+ "generated_at": "2026-12-30T14:18:01Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 5.11,
-  "long_views_per_day": 25.77
+  "shorts_views_per_day": 5.08,
+  "long_views_per_day": 25.95
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 97 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 96.3 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 95.4 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 94.7 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 78.2 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 77.7 a day, against a usual 5.1 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -98,7 +98,7 @@
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 1.84,
+  "subs_per_1000_views": 1.83,
   "tips": [
    {
     "score": 85,
