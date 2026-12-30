@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T15:09:09Z",
+ "generated_at": "2026-12-30T15:55:28Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 5.04,
-  "long_views_per_day": 25.87
+  "shorts_views_per_day": 5.02,
+  "long_views_per_day": 25.71
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 95.7 a day, against a usual 5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 95.2 a day, against a usual 5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 94.1 a day, against a usual 5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 93.5 a day, against a usual 5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 77.2 a day, against a usual 5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 76.7 a day, against a usual 5 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -62,11 +62,11 @@
   },
   {
    "kind": "viewer_question",
-   "title": "Answer a viewer: “आप उस पेड़ के नीचे शांत रह पाते? पूरी फ़िल्म का लिंक डिस्क्रिप्शन में है। हर हफ़्ते एक सच्ची कथा के लिए सब्सक्राइब कीजिए।”",
+   "title": "Answer a viewer: “क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़”",
    "format": "Short",
    "score": 58,
-   "why": "A viewer asked this under “नीम करोली बाबा ने ट्रेन रोकी, पर अपने लिए कुछ नहीं माँगा”. Answering with a Short (and pinning a reply) shows people you listen.",
-   "based_on": "RuN5DMoAb0k",
+   "why": "A viewer asked this under “नीम करोली बाबा और वह ट्रेन जो हिली तक नहीं | महाराज जी को यह नाम कैसे मिला”. Answering with a Short (and pinning a reply) shows people you listen.",
+   "based_on": "Cf6KsCAXAc0",
    "already_planned": null
   },
   {
@@ -74,7 +74,7 @@
    "title": "Title style that works for you: titles that start with Why or How",
    "format": "Any",
    "score": 46,
-   "why": "Your 2 titles that start with Why or How average 1.7x the views per day of the other 126. Try it on the next upload.",
+   "why": "Your 2 titles that start with Why or How average 1.6x the views per day of the other 126. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   },
@@ -98,7 +98,7 @@
   }
  ],
  "subscribers": {
-  "subs_per_1000_views": 1.83,
+  "subs_per_1000_views": 1.71,
   "tips": [
    {
     "score": 85,
