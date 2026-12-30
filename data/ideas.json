@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T23:06:03Z",
+ "generated_at": "2026-12-30T23:41:10Z",
  "note": "Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow.",
  "baseline": {
-  "shorts_views_per_day": 4.57,
-  "long_views_per_day": 24.63
+  "shorts_views_per_day": 4.62,
+  "long_views_per_day": 24.7
  },
  "ideas": [
   {
@@ -11,7 +11,7 @@
    "title": "Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 90.3 a day, against a usual 4.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 89.9 a day, against a usual 4.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "qSqvonKtk8M",
    "already_planned": null
   },
@@ -20,7 +20,7 @@
    "title": "Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 88.7 a day, against a usual 4.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 88.4 a day, against a usual 4.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "lnnFA-UloI4",
    "already_planned": null
   },
@@ -29,7 +29,7 @@
    "title": "Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short",
    "format": "Long video + Short",
    "score": 95,
-   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 72.8 a day, against a usual 4.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
+   "why": "“Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 72.5 a day, against a usual 4.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.",
    "based_on": "LUMbjjp3h7M",
    "already_planned": null
   },
@@ -74,7 +74,7 @@
    "title": "Title style that works for you: titles that start with Why or How",
    "format": "Any",
    "score": 46,
-   "why": "Your 2 titles that start with Why or How average 1.7x the views per day of the other 131. Try it on the next upload.",
+   "why": "Your 2 titles that start with Why or How average 1.7x the views per day of the other 129. Try it on the next upload.",
    "based_on": null,
    "already_planned": null
   },
@@ -83,17 +83,17 @@
    "title": "New title and thumbnail for “नीम करौली बाबा: 11 साल में विवाह, सालों तक लापता, फिर घर वापसी”",
    "format": "Update",
    "score": 30,
-   "why": "It has 12 views after 5 days, about 2.4 a day vs a usual 24.6. A new title or thumbnail is a cheap test before making new videos.",
+   "why": "It has 12 views after 5 days, about 2.4 a day vs a usual 24.7. A new title or thumbnail is a cheap test before making new videos.",
    "based_on": "AUkZC_qeP4I",
    "already_planned": null
   },
   {
    "kind": "repackage",
-   "title": "New title and thumbnail for “कैंची धाम की दीवारों में छिपा राम नाम”",
+   "title": "New title and thumbnail for “नीम करौली बाबा, रात ग्यारह बजे का बंद दरवाज़ा: दादा मुखर्जी ने क्या देखा? | 1961”",
    "format": "Update",
    "score": 30,
    "why": "It has 0 views after 5 days, about 0 a day vs a usual 4.6. A new title or thumbnail is a cheap test before making new videos.",
-   "based_on": "T52QVlFrB9E",
+   "based_on": "FtDAgjP4lMo",
    "already_planned": null
   }
  ],
@@ -103,7 +103,7 @@
    {
     "score": 85,
     "title": "Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”",
-    "why": "It has 959 views, the most on the channel, so it's where the most people could subscribe.",
+    "why": "It has 960 views, the most on the channel, so it's where the most people could subscribe.",
     "how": [
      "Post a comment that points to the next story (for example the playlist) and pin it.",
      "Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week."
@@ -139,7 +139,7 @@
    {
     "score": 70,
     "title": "Keep a steady upload rhythm",
-    "why": "You've posted 133 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
+    "why": "You've posted 131 public videos in the last 30 days. Steady uploads give new viewers more to binge, and binge-watchers subscribe.",
     "how": [
      "Pick a rhythm you can keep: for example 1 long video a week and 1 Short a day.",
      "Schedule them ahead in Studio so the rhythm doesn't depend on a busy day."
