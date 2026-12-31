@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Dec 31, 2026 at 03:39 AM America/Toronto. This page refreshes every 3 hours.
+Updated Dec 31, 2026 at 04:31 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 16 | +1 | not enough history yet |
-| Views | 9,087 | +504 | not enough history yet |
+| Views | 9,099 | +486 | not enough history yet |
 
-134 Shorts (4,961 views) and 22 long videos (4,126 views). 156 public uploads in the last 90 days.
+134 Shorts (4,970 views) and 22 long videos (4,129 views). 156 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Dec 31, 2026 at 03:39 AM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 16 | 500 (3%) | 1,000 (2%) |
 | Uploads, last 90 days | 156 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 4,961 | 3,000,000 (0.17%) | 10,000,000 |
+| or Shorts views, 90 days | 4,970 | 3,000,000 (0.17%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -26,7 +26,7 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 
 | Video | Type | Views | +7 days | Likes |
 |---|---|---|---|---|
-| [Neem Karoli Baba: Why Famous People Went Looking for Him](https://youtu.be/BaocMUgcv1k) | Long | 963 | 963 | 7 |
+| [Neem Karoli Baba: Why Famous People Went Looking for Him](https://youtu.be/BaocMUgcv1k) | Long | 964 | 964 | 7 |
 | [Ram Naam: What Neem Karoli Baba Devotees Practise](https://youtu.be/qSqvonKtk8M) | Short | 526 | 526 | 37 |
 | [Married at 11: The Early Life of Neem Karoli Baba](https://youtu.be/lnnFA-UloI4) | Short | 517 | 517 | 10 |
 | [Neem Karoli Baba's 15 Winters in a Professor's Home](https://youtu.be/LUMbjjp3h7M) | Short | 424 | 424 | 6 |
@@ -42,11 +42,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 _Early data: the channel has few views so far, so treat these ideas as hints, not proof. They get sharper as views and history grow._
 
 1. **Build on “Ram Naam: What Neem Karoli Baba Devotees Practise”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 84.5 a day, against a usual 3.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Ram Naam: What Neem Karoli Baba Devotees Practise” has 526 views, about 84 a day, against a usual 3.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Married at 11: The Early Life of Neem Karoli Baba”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 83.1 a day, against a usual 3.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Married at 11: The Early Life of Neem Karoli Baba” has 517 views, about 82.6 a day, against a usual 3.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “Neem Karoli Baba's 15 Winters in a Professor's Home”: a long version, then a follow-up Short** · Long video + Short · score 95  
-   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 68.1 a day, against a usual 3.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba's 15 Winters in a Professor's Home” has 424 views, about 67.7 a day, against a usual 3.6 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **More about “baba ram”** · Short or long · score 70  
    2 videos mention “baba ram” and do 4.3x your usual, with 401 views together. Best one: “Neem Karoli Baba and Ram Dass: “She Died of Spleen””.
 5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
@@ -56,13 +56,13 @@ _Early data: the channel has few views so far, so treat these ideas as hints, no
 7. **Answer a viewer: “क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़”** · Short · score 58  
    A viewer asked this under “नीम करोली बाबा और वह ट्रेन जो हिली तक नहीं | महाराज जी को यह नाम कैसे मिला”. Answering with a Short (and pinning a reply) shows people you listen.
 8. **Title style that works for you: titles that start with Why or How** · Any · score 49  
-   Your 2 titles that start with Why or How average 2.0x the views per day of the other 154. Try it on the next upload.
+   Your 2 titles that start with Why or How average 1.9x the views per day of the other 154. Try it on the next upload.
 
 ## Turn viewers into subscribers
 
 About 1.76 subscribers per 1,000 views right now.
 
-- **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 963 views, the most on the channel, so it's where the most people could subscribe.
+- **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 964 views, the most on the channel, so it's where the most people could subscribe.
   - Post a comment that points to the next story (for example the playlist) and pin it.
   - Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week.
 - **Ask once, at the right moment, in the video itself**: A subscribe request works best right after you've given the viewer something, not in the first seconds.
