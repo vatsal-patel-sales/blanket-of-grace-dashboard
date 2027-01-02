@@ -1,21 +1,21 @@
 # Blanket of Grace: channel report
 
-Updated Jan 02, 2027 at 06:21 AM America/Toronto. This page refreshes every 3 hours.
+Updated Jan 02, 2027 at 06:54 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
-| Subscribers | 16 | +0 | +10 |
-| Views | 9,460 | +109 | +5,668 |
+| Subscribers | 17 | +1 | +11 |
+| Views | 9,462 | +110 | +5,662 |
 
-134 Shorts (5,110 views) and 22 long videos (4,350 views). 156 public uploads in the last 90 days.
+134 Shorts (5,110 views) and 22 long videos (4,352 views). 156 public uploads in the last 90 days.
 
 ## Road to monetization
 
 | Need | You | Early tier | Full tier |
 |---|---|---|---|
-| Subscribers | 16 | 500 (3%) | 1,000 (2%) |
+| Subscribers | 17 | 500 (3%) | 1,000 (2%) |
 | Uploads, last 90 days | 156 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
 | or Shorts views, 90 days | 5,110 | 3,000,000 (0.17%) | 10,000,000 |
@@ -40,9 +40,9 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 ## Next video ideas
 
 1. **Build on “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 22.9 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 22.8 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.”: a long version, then a follow-up Short** · Long video + Short · score 93  
-   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 22.1 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 22 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो”: a long version, then a follow-up Short** · Long video + Short · score 93  
    “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 21.6 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Post a new Short: 2 days since your last upload** · Short · score 67  
@@ -58,7 +58,7 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 
 ## Turn viewers into subscribers
 
-About 1.69 subscribers per 1,000 views right now.
+About 1.8 subscribers per 1,000 views right now.
 
 - **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 970 views, the most on the channel, so it's where the most people could subscribe.
   - Post a comment that points to the next story (for example the playlist) and pin it.
