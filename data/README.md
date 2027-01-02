@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Jan 01, 2027 at 07:17 PM America/Toronto. This page refreshes every 3 hours.
+Updated Jan 01, 2027 at 08:25 PM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 16 | +0 | +11 |
-| Views | 9,424 | +124 | +6,201 |
+| Views | 9,427 | +127 | +6,165 |
 
-134 Shorts (5,094 views) and 22 long videos (4,330 views). 156 public uploads in the last 90 days.
+134 Shorts (5,096 views) and 22 long videos (4,331 views). 156 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Jan 01, 2027 at 07:17 PM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 16 | 500 (3%) | 1,000 (2%) |
 | Uploads, last 90 days | 156 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 5,094 | 3,000,000 (0.17%) | 10,000,000 |
+| or Shorts views, 90 days | 5,096 | 3,000,000 (0.17%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -34,17 +34,17 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 | [Neem Karoli Baba and the Doctor Who Fought Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 418 | 6 | 9 |
 | [नीम करोली बाबा की तीन थपकी और वह तार / गुरु कहाँ जा सकता है?](https://youtu.be/lypNyH1EXAk) | Long | 400 | 400 | 6 |
 | [Neem Karoli Baba and Ram Dass: “She Died of Spleen”](https://youtu.be/OGv18pJs7ao) | Short | 384 | 17 | 9 |
-| [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 362 | 248 | 5 |
+| [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 363 | 249 | 5 |
 | [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 333 | 249 | 3 |
 
 ## Next video ideas
 
 1. **Build on “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 24.7 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 24.5 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 23.6 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
-3. **Build on “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 23.4 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 23.5 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+3. **Build on “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो”: a long version, then a follow-up Short** · Long video + Short · score 93  
+   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 23.2 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **More about “dham neem”** · Short or long · score 60  
    3 videos mention “dham neem” and do 2.4x your usual, with 199 views together. Best one: “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”.
 5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
