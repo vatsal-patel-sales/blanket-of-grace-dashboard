@@ -1,13 +1,13 @@
 # Blanket of Grace: channel report
 
-Updated Jan 02, 2027 at 01:46 AM America/Toronto. This page refreshes every 3 hours.
+Updated Jan 02, 2027 at 02:39 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 16 | +0 | +10 |
-| Views | 9,440 | +115 | +6,071 |
+| Views | 9,440 | +115 | +5,926 |
 
 134 Shorts (5,104 views) and 22 long videos (4,336 views). 156 public uploads in the last 90 days.
 
@@ -40,11 +40,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 ## Next video ideas
 
 1. **Build on “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 23.6 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 23.5 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 22.7 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 22.6 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो”: a long version, then a follow-up Short** · Long video + Short · score 93  
-   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 22.3 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 22.2 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Post a new Short: 2 days since your last upload** · Short · score 67  
    Your last upload was 2 days ago. A steady rhythm helps YouTube keep showing the channel.
 5. **More about “dham neem”** · Short or long · score 60  
