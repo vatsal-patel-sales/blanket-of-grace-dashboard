@@ -1,15 +1,15 @@
 # Blanket of Grace: channel report
 
-Updated Jan 02, 2027 at 06:54 AM America/Toronto. This page refreshes every 3 hours.
+Updated Jan 02, 2027 at 07:32 AM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
 | | Now | Last 24 h | Last 7 days |
 |---|---|---|---|
 | Subscribers | 17 | +1 | +11 |
-| Views | 9,462 | +110 | +5,662 |
+| Views | 9,467 | +115 | +5,643 |
 
-134 Shorts (5,110 views) and 22 long videos (4,352 views). 156 public uploads in the last 90 days.
+134 Shorts (5,112 views) and 22 long videos (4,355 views). 156 public uploads in the last 90 days.
 
 ## Road to monetization
 
@@ -18,7 +18,7 @@ Updated Jan 02, 2027 at 06:54 AM America/Toronto. This page refreshes every 3 ho
 | Subscribers | 17 | 500 (3%) | 1,000 (2%) |
 | Uploads, last 90 days | 156 | 3 (done) | – |
 | Watch hours, 12 months | in Studio | 3,000 | 4,000 |
-| or Shorts views, 90 days | 5,110 | 3,000,000 (0.17%) | 10,000,000 |
+| or Shorts views, 90 days | 5,112 | 3,000,000 (0.17%) | 10,000,000 |
 
 Watch hours only show in YouTube Studio; type them into config.json to see them here.
 
@@ -26,13 +26,13 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 
 | Video | Type | Views | +7 days | Likes |
 |---|---|---|---|---|
-| [Neem Karoli Baba: Why Famous People Went Looking for Him](https://youtu.be/BaocMUgcv1k) | Long | 970 | 464 | 7 |
+| [Neem Karoli Baba: Why Famous People Went Looking for Him](https://youtu.be/BaocMUgcv1k) | Long | 971 | 465 | 7 |
 | [Ram Naam: What Neem Karoli Baba Devotees Practise](https://youtu.be/qSqvonKtk8M) | Short | 526 | 0 | 37 |
 | [Married at 11: The Early Life of Neem Karoli Baba](https://youtu.be/lnnFA-UloI4) | Short | 517 | 11 | 10 |
 | [कैंची धाम की कहानी: नीम करौली बाबा ने कहा, "बीस साल बाद" / Kainchi Dham](https://youtu.be/l6PbMKLH6tA) | Long | 442 | 315 | 6 |
 | [Neem Karoli Baba's 15 Winters in a Professor's Home](https://youtu.be/LUMbjjp3h7M) | Short | 424 | 5 | 6 |
 | [Neem Karoli Baba and the Doctor Who Fought Smallpox](https://youtu.be/ehcsjrScXLg) | Short | 418 | 6 | 9 |
-| [नीम करोली बाबा की तीन थपकी और वह तार / गुरु कहाँ जा सकता है?](https://youtu.be/lypNyH1EXAk) | Long | 401 | 401 | 6 |
+| [नीम करोली बाबा की तीन थपकी और वह तार / गुरु कहाँ जा सकता है?](https://youtu.be/lypNyH1EXAk) | Long | 403 | 403 | 6 |
 | [Neem Karoli Baba and Ram Dass: “She Died of Spleen”](https://youtu.be/OGv18pJs7ao) | Short | 384 | 17 | 9 |
 | [नीम करोली बाबा और हार्वर्ड के प्रोफ़ेसर: राम दास की ज़ुबानी](https://youtu.be/e0e77j5RsWo) | Long | 365 | 251 | 5 |
 | [Neem Karoli Baba and the Harvard Psychologist: Ram Dass Tells It](https://youtu.be/S5HLeyTAzug) | Long | 335 | 251 | 3 |
@@ -40,11 +40,11 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 ## Next video ideas
 
 1. **Build on “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 22.8 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 22.7 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.”: a long version, then a follow-up Short** · Long video + Short · score 93  
-   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 22 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 21.9 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो”: a long version, then a follow-up Short** · Long video + Short · score 93  
-   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 21.6 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 21.5 a day, against a usual 1.2 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 4. **Post a new Short: 2 days since your last upload** · Short · score 67  
    Your last upload was 2 days ago. A steady rhythm helps YouTube keep showing the channel.
 5. **More about “dham neem”** · Short or long · score 60  
@@ -60,7 +60,7 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 
 About 1.8 subscribers per 1,000 views right now.
 
-- **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 970 views, the most on the channel, so it's where the most people could subscribe.
+- **Pin a comment on your most-watched video: “Neem Karoli Baba: Why Famous People Went Looking for Him”**: It has 971 views, the most on the channel, so it's where the most people could subscribe.
   - Post a comment that points to the next story (for example the playlist) and pin it.
   - Keep it about the viewer: what they'll get if they subscribe, like a new Maharaj-ji story each week.
 - **Ask once, at the right moment, in the video itself**: A subscribe request works best right after you've given the viewer something, not in the first seconds.
