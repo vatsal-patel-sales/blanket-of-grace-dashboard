@@ -1,6 +1,6 @@
 # Blanket of Grace: channel report
 
-Updated Jan 01, 2027 at 09:59 PM America/Toronto. This page refreshes every 3 hours.
+Updated Jan 01, 2027 at 10:44 PM America/Toronto. This page refreshes every 3 hours.
 
 ## Channel
 
@@ -40,21 +40,21 @@ Watch hours only show in YouTube Studio; type them into config.json to see them 
 ## Next video ideas
 
 1. **Build on “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 24.2 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Asked, What Do You Want? He Said, Nothing.” has 145 views, about 24.1 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 2. **Build on “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.”: a long version, then a follow-up Short** · Long video + Short · score 94  
-   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 23.2 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+   “Neem Karoli Baba Disappeared. In His Place Sat Hanuman.” has 153 views, about 23.1 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
 3. **Build on “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो”: a long version, then a follow-up Short** · Long video + Short · score 93  
-   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 22.9 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
-4. **More about “dham neem”** · Short or long · score 60  
+   “नीम करोली बाबा का कंबल गिरा, तो बोले: रहने दो” has 137 views, about 22.8 a day, against a usual 1.3 a day for your Shorts. A long version turns that interest into watch hours, which count toward YPP, and a follow-up Short on a new angle keeps new viewers coming.
+4. **Post a new Short: 2 days since your last upload** · Short · score 67  
+   Your last upload was 2 days ago. A steady rhythm helps YouTube keep showing the channel.
+5. **More about “dham neem”** · Short or long · score 60  
    3 videos mention “dham neem” and do 2.4x your usual, with 199 views together. Best one: “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”.
-5. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
+6. **Answer a viewer: “What are you waiting for right now, the way Purnanand waited twenty years? Share it below if you like. Subscribe to Blanket of Grace for a t”** · Short · score 58  
    A viewer asked this under “Kainchi Dham: The Promise Neem Karoli Baba Kept After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.
-6. **Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”** · Short · score 58  
+7. **Answer a viewer: “Have you been to Kainchi Dham? Tell us below. Full film in the description. Subscribe for a true Maharaj-ji story every week.”** · Short · score 58  
    A viewer asked this under “Kainchi Dham: Neem Karoli Baba Came Back After 20 Years”. Answering with a Short (and pinning a reply) shows people you listen.
-7. **Answer a viewer: “क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़”** · Short · score 58  
+8. **Answer a viewer: “क्या कभी आपको भी कहीं से लौटा दिया गया, जैसे महाराज जी को उस ट्रेन से? उस वक़्त आपको किस बात ने सँभाला? और बताइए, अगली कथा कौन सी हो। हर हफ़”** · Short · score 58  
    A viewer asked this under “नीम करोली बाबा और वह ट्रेन जो हिली तक नहीं | महाराज जी को यह नाम कैसे मिला”. Answering with a Short (and pinning a reply) shows people you listen.
-8. **More about “baba said”** · Short or long · score 53  
-   3 videos mention “baba said” and do 1.6x your usual, with 73 views together. Best one: “A Rock Fell Behind Him. Neem Karoli Baba Said, Hanuman Saved Us.”.
 
 ## Turn viewers into subscribers
 
